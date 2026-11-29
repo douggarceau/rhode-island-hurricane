@@ -132,6 +132,36 @@
    "town": "National",
    "date": "2026-11-29",
    "rank": 3
+  },
+  {
+   "h": "A Library Bazaar With Santa, a Grinch and 30 Vendors",
+   "sum": "The North Providence Library holiday bazaar runs Saturday, Dec. 5, from 9 a.m. to 3 p.m.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=north-providence-library-holiday-bazaar-2026-12-05",
+   "story": "north-providence-library-holiday-bazaar-2026-12-05",
+   "town": "North Providence",
+   "date": "2026-11-29",
+   "rank": 5
+  },
+  {
+   "h": "Very Merry Dickens Carolers Sing a Cappella in Island Cemetery",
+   "sum": "Professional singers perform Christmas music in four-part harmony on Sunday, Dec. 13, in Newport.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=very-merry-dickens-carolers-island-cemetery-2026-12-13",
+   "story": "very-merry-dickens-carolers-island-cemetery-2026-12-13",
+   "town": "Newport",
+   "date": "2026-11-29",
+   "rank": 5
+  },
+  {
+   "h": "Christmas With the Celts Comes to the Greenwich Odeum",
+   "sum": "The touring Irish holiday show plays East Greenwich on Sunday, Dec. 20, from 7 to 9 p.m.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=christmas-with-the-celts-greenwich-odeum-2026-12-20",
+   "story": "christmas-with-the-celts-greenwich-odeum-2026-12-20",
+   "town": "East Greenwich",
+   "date": "2026-11-29",
+   "rank": 5
   }
  ]
 }
