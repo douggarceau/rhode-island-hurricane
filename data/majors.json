@@ -727,29 +727,6 @@
    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
   },
   {
-   "employer_id": "electric_boat",
-   "requisition_id": "2026-20995",
-   "title": "Pipefitter - Entry Level and Skilled",
-   "city": "North Kingstown",
-   "state": "RI",
-   "address": "Quonset Point",
-   "skill_level": "entry_training",
-   "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid beginner training; no prior trade experience required; heights/confined spaces.",
-   "pay": null,
-   "employment_type": "full_time",
-   "hours_per_week": null,
-   "shift": "All-shift availability required",
-   "work_arrangement": "on_site",
-   "posted_date": null,
-   "closing_date": null,
-   "status": "official_listing_available",
-   "application_instructions": "Open the official listing and use its Apply link.",
-   "source_url": "https://www.gd.com/careers/pipefitter-entry-level-and-skilled-north-kingstown-ri-us-2026-20995-eb-opportunity/",
-   "checked_on": "2026-11-12",
-   "employer_stated_openings": 50,
-   "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
-  },
-  {
    "employer_id": "citizens",
    "requisition_id": "50088",
    "title": "Citizens Teller",
@@ -1054,8 +1031,8 @@
   "excluded_listings": 5
  },
  "listing_check": {
-  "date": "2026-11-29",
-  "removed": 0,
+  "date": "2026-11-30",
+  "removed": 1,
   "unverified": 0,
   "held": false
  }

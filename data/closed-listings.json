@@ -3595,6 +3595,251 @@
     "reason": "Official indexed listing found; direct job page returned 403.",
     "checked_on": "2026-11-12"
    }
+  },
+  {
+   "date": "2026-11-30",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "electric_boat",
+    "requisition_id": "2026-20995",
+    "title": "Pipefitter - Entry Level and Skilled",
+    "city": "North Kingstown",
+    "state": "RI",
+    "address": "Quonset Point",
+    "skill_level": "entry_training",
+    "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid beginner training; no prior trade experience required; heights/confined spaces.",
+    "pay": null,
+    "employment_type": "full_time",
+    "hours_per_week": null,
+    "shift": "All-shift availability required",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://www.gd.com/careers/pipefitter-entry-level-and-skilled-north-kingstown-ri-us-2026-20995-eb-opportunity/",
+    "checked_on": "2026-11-12",
+    "employer_stated_openings": 50,
+    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Workday: posting removed",
+   "item": [
+    "CVS Health",
+    "Principal AI/Automation Solutions Architect",
+    "4",
+    "Applied AI / customer solutions",
+    "CT - Work from home",
+    1,
+    "Remote / office options; inspect source",
+    "Role posting",
+    "$144,200.00 - $288,400.00",
+    "10+ years of experience in solution architecture, software engineering, enterprise architecture, or technology consulting with demonstrated ownership of large-scale technical initiatives, architecture",
+    "2026-11-30",
+    "2026-10-28",
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Principal-AI-Automation-Solutions-Architect_R1073478",
+    "",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Workday: posting removed",
+   "item": [
+    "CVS Health",
+    "Lead Director - Artificial Intelligence, Machine Learning and Data Engineering",
+    "5",
+    "AI software / engineering",
+    "CT - Work from home",
+    1,
+    "Remote / office options; inspect source",
+    "Role posting",
+    "$144,200.00 - $288,400.00",
+    "Bachelor’s degree from accredited university or equivalent work experience (HS diploma + 4 years relevant experience).",
+    "2026-11-30",
+    "2026-11-05",
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director--AI-ML---Data-Engineering_R0885076",
+    "",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Workday: posting removed",
+   "item": [
+    "CVS Health",
+    "myPBM Transformation & AI strategy - Distinguished Engineer",
+    "4",
+    "AI software / engineering",
+    "TX - Richardson",
+    2,
+    "Remote/Hybrid",
+    "Role posting",
+    "$175,100.00 - $334,750.00",
+    "15+ years of technology leadership experience across software engineering, enterprise architecture, digital transformation, or platform engineering.",
+    "2026-11-30",
+    "2026-11-03",
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Richardson/myPBM-Transformation---AI-strategy---Distinguished-Engineer_R1034003",
+    "",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Perplexity",
+    "Member of Technical Staff (Software Engineer, Training Infrastructure)",
+    "2",
+    "AI infrastructure / MLOps",
+    "San Francisco",
+    3,
+    "Not published",
+    "Role posting",
+    "$220K – $405K • Offers Equity",
+    "2+ years of experience developing and shipping distributed systems for compute-intensive workloads, with a focus on reliability, scalability, and performance.",
+    "",
+    "2026-10-31T00:46:49.637+00:00",
+    "https://jobs.ashbyhq.com/Perplexity/2a5aa5f6-596b-45c3-84db-ac0b96363f93/application",
+    "Doctoral background mentioned; check required versus preferred",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Perplexity",
+    "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+    "4",
+    "AI safety / security / governance",
+    "San Francisco; Washington D.C.",
+    3,
+    "Not published",
+    "Role posting",
+    "$220K – $405K • Offers Equity",
+    "Specialist research scope and doctoral background mentioned; inferred",
+    "",
+    "2026-11-07T20:08:31.168+00:00",
+    "https://jobs.ashbyhq.com/Perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9/application",
+    "Doctoral background mentioned; check required versus preferred",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Perplexity",
+    "Engineering Manager (Agent Engine)",
+    "5",
+    "AI software / engineering",
+    "San Francisco",
+    3,
+    "Not published",
+    "Role posting",
+    "$300K – $485K • Offers Equity",
+    "8+ years of engineering experience, with at least 3 of those years as an engineering manager.",
+    "",
+    "2026-11-09T19:38:54.104+00:00",
+    "https://jobs.ashbyhq.com/Perplexity/3f0dc0ad-aa9a-4cd8-aa75-245112f3b2de/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "Search Engine Evaluator - English (Australia)",
+    0,
+    "No prior experience required",
+    "AI training & data evaluation",
+    "Melbourne; Brisbane; Perth, Western Australia; Adelaide; Canberra; Sydney; Gold Coast; Newcastle, New South Wales",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/rws/60fef2b0-65b6-4ab2-8a22-b7e88d81585b",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/60fef2b0-65b6-4ab2-8a22-b7e88d81585b"
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "Search Engine Evaluator - Tamil (India)",
+    0,
+    "No prior experience required",
+    "AI training & data evaluation",
+    "Tamil Nadu; Karnataka; Kerala; Telangana; Andra Pradesh; Bangalore; Mysore",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/rws/1d37af16-344b-40df-acba-9deafa8f2e64",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/1d37af16-344b-40df-acba-9deafa8f2e64"
+    ]
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "SupportYourApp",
+    "(English C1) Technical Support Consultant, VPS & Trading (Remote)",
+    4,
+    "6 months experience stated",
+    "Customer service & technical support",
+    "Sofia, Sofia, Bulgaria; Belgrade, Vojvodina, Serbia; Yerevan, Yerevan, Armenia; Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Santiago, Santiago, C",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Contract",
+    "",
+    "Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://apply.workable.com/supportyourapp/j/3F8DC15B97/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/supportyourapp/j/3F8DC15B97/"
+    ]
+   ]
   }
  ]
 }
