@@ -132,6 +132,26 @@
    "town": "National",
    "date": "2026-11-30",
    "rank": 3
+  },
+  {
+   "h": "Newport's Nutcracker Moves Through Rosecliff Mansion",
+   "sum": "Newport Contemporary Ballet's reimagined Nutcracker runs Dec. 1 through 4 at Rosecliff Mansion.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=newport-nutcracker-rosecliff-2026-12-04",
+   "story": "newport-nutcracker-rosecliff-2026-12-04",
+   "town": "Newport",
+   "date": "2026-11-30",
+   "rank": 5
+  },
+  {
+   "h": "Trinity Rep's A Christmas Carol Marks 50 Years",
+   "sum": "Trinity Rep's holiday classic runs at the Dowling Theater in Providence through Dec. 31.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=trinity-rep-christmas-carol-dowling-2026-12-31",
+   "story": "trinity-rep-christmas-carol-dowling-2026-12-31",
+   "town": "Providence",
+   "date": "2026-11-30",
+   "rank": 5
   }
  ]
 }
