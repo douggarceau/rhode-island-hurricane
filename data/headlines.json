@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-27T08:00:00-05:00",
+ "asof": "2026-11-30T08:00:00-05:00",
  "items": [
   {
    "h": "Cirque's 'Twas the Night Before Is Running at PPAC Through Dec. 6",
@@ -13,47 +13,6 @@
    "box": true
   },
   {
-   "h": "Newport's Jessica Hagen Gallery Opens Its 21st Holiday Show",
-   "sum": "The annual holiday exhibition opens with a reception from 5 to 7 PM on Saturday, Nov. 21, at 9A Bridge Street in Newport.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=jessica-hagen-21st-holiday-show-newport-2026",
-   "story": "jessica-hagen-21st-holiday-show-newport-2026",
-   "town": "Newport",
-   "date": "2026-11-20",
-   "rank": 3
-  },
-  {
-   "h": "RISD Museum's Barkan Ceramics Show Runs Through March 2028",
-   "sum": "More than 100 works from the Barkan Contemporary Ceramic Collection are on view now at the RISD Museum in Providence.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=risd-museum-barkan-ceramics-shared-journey-2026",
-   "story": "risd-museum-barkan-ceramics-shared-journey-2026",
-   "town": "Providence",
-   "date": "2026-11-21",
-   "rank": 3
-  },
-  {
-   "h": "Nicky Jam Brings Perreoland to Amica Saturday Night",
-   "sum": "Perreoland featuring Nicky Jam plays Amica Mutual Pavilion on Nov. 28 at 8:00 PM.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=perreoland-nicky-jam-amica-2026-11-28",
-   "story": "perreoland-nicky-jam-amica-2026-11-28",
-   "town": "Providence",
-   "date": "2026-11-25",
-   "rank": 2,
-   "lead": true
-  },
-  {
-   "h": "Gemini 4 Neon Undercuts Its Big Brother as AI Models Start Looping",
-   "sum": "Google's new mid-tier model nearly matches its flagship for half the price, and three labs bet on a stranger way to build AI.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=tech-gemini-4-neon-looped-models-week-2026-11-25",
-   "story": "tech-gemini-4-neon-looped-models-week-2026-11-25",
-   "town": "National",
-   "date": "2026-11-25",
-   "rank": 3
-  },
-  {
    "h": "Christmas Concerts in Blithewold's Manor Living Room",
    "sum": "Four weekend afternoon concerts in December bring a mezzo-soprano and a jazz pianist to the historic Bristol estate.",
    "outlet": "Rhode Island Hurricane",
@@ -62,16 +21,6 @@
    "town": "Bristol",
    "date": "2026-11-25",
    "rank": 5
-  },
-  {
-   "h": "Thanksgiving Weekend in Rhode Island: Buy the Cranberries Today",
-   "sum": "Big grocery stores close Thursday by state law; then the weekend brings a lighthouse lighting on Goat Island, Warren's festival and Nicky Jam at Amica.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=rhode-island-thanksgiving-weekend-2026-11-25",
-   "story": "rhode-island-thanksgiving-weekend-2026-11-25",
-   "town": "Rhode Island",
-   "date": "2026-11-25",
-   "rank": 2
   },
   {
    "h": "This Humanoid Has Floppy Arms on Purpose, and Factories Want It",
@@ -92,16 +41,6 @@
    "town": "National",
    "date": "2026-11-26",
    "rank": 3
-  },
-  {
-   "h": "Friday Night Lineup: Cirque at PPAC, Shaun Cassidy and Ornament",
-   "sum": "Tonight's short list of shows, lights and markets, with times and towns",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=today-and-tonight-2026-11-27",
-   "story": "today-and-tonight-2026-11-27",
-   "town": "Statewide",
-   "date": "2026-11-27",
-   "rank": 1
   },
   {
    "h": "Robert Eggers Is Bringing a Werewolf Home for Christmas",
@@ -162,6 +101,27 @@
    "town": "East Greenwich",
    "date": "2026-11-29",
    "rank": 5
+  },
+  {
+   "h": "The Del Fuegos Close the Greenwich Odeum's December Run",
+   "sum": "Boston rock band plays Dec. 18 at the 1926 East Greenwich movie palace, closing out a month of shows.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
+   "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
+   "lead": true,
+   "town": "East Greenwich",
+   "date": "2026-11-30",
+   "rank": 2
+  },
+  {
+   "h": "Monday Is Lights Night: Zoo Lights, Lewis Lights and Bingo",
+   "sum": "Three picks for tonight, plus four daytime options around the state.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-11-30",
+   "story": "today-and-tonight-2026-11-30",
+   "town": "Statewide",
+   "date": "2026-11-30",
+   "rank": 1
   }
  ]
 }
