@@ -3840,6 +3840,287 @@
      "https://apply.workable.com/supportyourapp/j/3F8DC15B97/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "electric_boat",
+    "requisition_id": "2026-21414",
+    "title": "Sheetmetal - Entry Level and Skilled",
+    "city": "North Kingstown",
+    "state": "RI",
+    "address": "Quonset Point",
+    "skill_level": "entry_training",
+    "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid training for beginners; heights/confined spaces/extreme temperatures.",
+    "pay": null,
+    "employment_type": "full_time",
+    "hours_per_week": null,
+    "shift": "All-shift availability required",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://www.gd.com/careers/sheetmetal-entry-level-and-skilled-north-kingstown-ri-us-2026-21414-eb-opportunity/",
+    "checked_on": "2026-11-12",
+    "employer_stated_openings": 50,
+    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "file": "seniorjobs.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "id": "1922134BR",
+    "employer": "Walgreens",
+    "title": "Customer Service Associate – Temporary",
+    "municipality": "Warwick",
+    "state": "RI",
+    "pay": "$16–$20.50/hour",
+    "schedule": "Part-time; flexible availability including evenings/weekends",
+    "experience_label": "Employer labels entry level; six months retail experience preferred",
+    "requirements": "English reading/writing/speaking; flexible schedule",
+    "physical_duties": "Checkout, stocking, displays, cleaning and order pickup",
+    "source_url": "https://jobs.walgreens.com/en/job/warwick/customer-service-associate-temporary/1242/102781124336",
+    "apply_url": "https://jobs.walgreens.com/en/job/warwick/customer-service-associate-temporary/1242/102781124336",
+    "source_type": "official_employer_or_authorized_ATS",
+    "status": "official_posting_present",
+    "last_checked": "2026-11-12",
+    "recruiting_phone": "not published",
+    "recruiting_email": "not published",
+    "address": "1080 Bald Hill Road",
+    "priority": 1
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "deadline 2026-11-30 passed",
+   "item": [
+    "CVS Health",
+    "Senior Data Scientist - GenAI",
+    "3",
+    "AI research / machine learning",
+    "NY - New York",
+    2,
+    "Remote",
+    "Role posting",
+    "$111,240.00 - $222,480.00",
+    "Bachelor’s degree from an accredited university or equivalent work experience (High School Diploma/GED plus 4 years of relevant experience).",
+    "2026-11-30",
+    "2026-11-05",
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NY---New-York/Senior-Data-Scientist---GenAI_R1056949",
+    "",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Design Engineer ",
+    "3",
+    "AI software / engineering",
+    "United States; San Francisco; Canada; New York; Toronto",
+    2,
+    "Remote",
+    "Role posting",
+    "$180K – $245K • Offers Equity • Multiple Ranges",
+    "6+ years of combined design and/or engineering experience, with real depth in both. We care less about your job titles and more",
+    "",
+    "2026-10-09T09:22:28.431+00:00",
+    "https://jobs.ashbyhq.com/cohere/75765a04-82cb-4d17-ac53-09b156656a7d/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Scale AI",
+    "Senior AI Product Manager",
+    "3",
+    "AI product / program leadership",
+    "New York, NY; San Francisco, CA",
+    3,
+    "Not published",
+    "Role posting",
+    "$205,600—$257,000 USD",
+    "5+ years of experience in product management, technical program management, consulting, or customer-facing technical roles.",
+    "",
+    "2026-08-04T16:48:21-04:00",
+    "https://job-boards.greenhouse.io/scaleai/jobs/4720501005",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Natera",
+    "Patient Coordinator",
+    4,
+    "2 years experience stated",
+    "Healthcare administration & support",
+    "US Remote",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "License or certification mentioned; check mandatory requirements",
+    "https://job-boards.greenhouse.io/natera/jobs/6220034004",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/natera/jobs/6220034004"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "AI Linguistic Quality  Evaluator - Malayalam (Singapore)",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "Singapore; Bukit Batok; Bukit Timah; Sembawang; Punggol; Bishan; Pasir Ris; Geylang; Choa Chu Kang; Orchard Road; Kampong Glam",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Language proficiency requirement; see title and source; Contract / freelance wording in posting; con",
+    "https://jobs.lever.co/rws/c2b05963-ec18-44aa-958c-44ad86958d25",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/c2b05963-ec18-44aa-958c-44ad86958d25"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "AI Linguistic Quality Evaluator - Bengali (Singapore)",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "Singapore; Bukit Batok; Bukit Timah; Punggol; Orchard Road; Geylang; Bishan; Pasir Ris; Choa Chu Kang; Sembawang; Kampong Glam",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Language proficiency requirement; see title and source; Contract / freelance wording in posting; con",
+    "https://jobs.lever.co/rws/065c316f-48ae-49fb-beef-37fcd70d66a7",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/065c316f-48ae-49fb-beef-37fcd70d66a7"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "AI Linguistic Quality Evaluator - Hindi (Singapore)",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "Singapore; Bukit Batok; Bukit Timah; Sembawang; Punggol; Bishan; Pasir Ris; Geylang; Choa Chu Kang; Orchard Road; Kampong Glam",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Language proficiency requirement; see title and source; Contract / freelance wording in posting; con",
+    "https://jobs.lever.co/rws/c5f67828-5e81-444d-90ab-23f78a424299",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/c5f67828-5e81-444d-90ab-23f78a424299"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "AI Linguistic  Quality Evaluator - Tamil (Singapore)",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "Languages & localization",
+    "Singapore; Bukit Batok; Bukit Timah; Kampong Glam; Geylang; Sembawang; Choa Chu Kang; Pasir Ris; Orchard Road; Punggol; Bishan",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Language proficiency requirement; see title and source; Contract / freelance wording in posting; con",
+    "https://jobs.lever.co/rws/ca1afc03-f250-4251-8ca5-62e8b5030305",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/ca1afc03-f250-4251-8ca5-62e8b5030305"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Customer Service Rep",
+    4,
+    "2 years experience stated",
+    "Customer service & technical support",
+    "Argentina; Mexico; Honduras; Peru; Costa Rica; Jamaica",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://apply.workable.com/pavago/j/F8AB6BFB99/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/F8AB6BFB99/"
+    ]
+   ]
   }
  ]
 }

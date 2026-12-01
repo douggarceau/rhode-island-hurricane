@@ -107,27 +107,6 @@
    "application_alternative": "Text JOB to 75000; search requisition 1572925. Message/data rates may apply."
   },
   {
-   "id": "1922134BR",
-   "employer": "Walgreens",
-   "title": "Customer Service Associate – Temporary",
-   "municipality": "Warwick",
-   "state": "RI",
-   "pay": "$16–$20.50/hour",
-   "schedule": "Part-time; flexible availability including evenings/weekends",
-   "experience_label": "Employer labels entry level; six months retail experience preferred",
-   "requirements": "English reading/writing/speaking; flexible schedule",
-   "physical_duties": "Checkout, stocking, displays, cleaning and order pickup",
-   "source_url": "https://jobs.walgreens.com/en/job/warwick/customer-service-associate-temporary/1242/102781124336",
-   "apply_url": "https://jobs.walgreens.com/en/job/warwick/customer-service-associate-temporary/1242/102781124336",
-   "source_type": "official_employer_or_authorized_ATS",
-   "status": "official_posting_present",
-   "last_checked": "2026-11-12",
-   "recruiting_phone": "not published",
-   "recruiting_email": "not published",
-   "address": "1080 Bald Hill Road",
-   "priority": 1
-  },
-  {
    "id": "R0000469048",
    "employer": "Target",
    "title": "Guest Advocate / Cashier",
@@ -665,8 +644,8 @@
  },
  "disclaimer": "Listings reflect public employer and official program information checked November 12, 2026. An online posting is not a guarantee of an unfilled position, interview, hiring speed, hours or benefits. Confirm details with the employer or program.",
  "listing_check": {
-  "date": "2026-11-30",
-  "removed": 0,
+  "date": "2026-12-01",
+  "removed": 1,
   "unverified": 0,
   "held": false
  }

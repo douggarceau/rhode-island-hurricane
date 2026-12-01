@@ -636,29 +636,6 @@
   },
   {
    "employer_id": "electric_boat",
-   "requisition_id": "2026-21414",
-   "title": "Sheetmetal - Entry Level and Skilled",
-   "city": "North Kingstown",
-   "state": "RI",
-   "address": "Quonset Point",
-   "skill_level": "entry_training",
-   "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid training for beginners; heights/confined spaces/extreme temperatures.",
-   "pay": null,
-   "employment_type": "full_time",
-   "hours_per_week": null,
-   "shift": "All-shift availability required",
-   "work_arrangement": "on_site",
-   "posted_date": null,
-   "closing_date": null,
-   "status": "official_listing_available",
-   "application_instructions": "Open the official listing and use its Apply link.",
-   "source_url": "https://www.gd.com/careers/sheetmetal-entry-level-and-skilled-north-kingstown-ri-us-2026-21414-eb-opportunity/",
-   "checked_on": "2026-11-12",
-   "employer_stated_openings": 50,
-   "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
-  },
-  {
-   "employer_id": "electric_boat",
    "requisition_id": "2026-21520",
    "title": "Steel Cutting & Forming Mechanic Entry Level & Skilled",
    "city": "North Kingstown",
@@ -1031,7 +1008,7 @@
   "excluded_listings": 5
  },
  "listing_check": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "removed": 1,
   "unverified": 0,
   "held": false
