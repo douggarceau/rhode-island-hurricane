@@ -29,7 +29,43 @@ def stories():
     s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
     i = s.index('const STORIES=') + len('const STORIES=')
     arr, _ = json.JSONDecoder().raw_decode(s[i:])
+    ap = os.path.join(ROOT, 'data', 'archive.json')
+    if os.path.exists(ap):  # archived stories keep their pages and stay in the sitemap
+        try:
+            arc = json.load(open(ap, encoding='utf-8'))
+        except Exception:
+            arc = []
+        have = {x.get('slug') for x in arr if isinstance(x, dict)}
+        for x in arc if isinstance(arc, list) else []:
+            if isinstance(x, dict) and x.get('slug') not in have and not retired(x.get('slug')):
+                arr.append(x); have.add(x.get('slug'))
     return [x for x in arr if x.get('slug') and x.get('title') and re.fullmatch(r'[a-z0-9-]+', x['slug'])]
+
+
+def retired(slug):
+    """An archived story whose page was taken down on purpose (noindex) stays down."""
+    p = os.path.join(ROOT, 's', str(slug), 'index.html')
+    try:
+        return os.path.exists(p) and 'noindex' in open(p, encoding='utf-8').read()
+    except Exception:
+        return False
+
+
+def seo_title(x):
+    """Search title: the story's seo_title, or its headline when it has none."""
+    return str(x.get('seo_title') or x['title']).strip()
+
+
+def seo_desc(x):
+    """Search description: the story's seo_desc, or its summary when it has none."""
+    return str(x.get('seo_desc') or x.get('dek') or NAME).strip()
+
+
+def seo_keywords(x):
+    k = x.get('keywords') or []
+    if isinstance(k, str):
+        k = k.split(',')
+    return ', '.join(dict.fromkeys(str(w).strip() for w in k if str(w).strip()))
 
 
 def font(names, size):
@@ -135,12 +171,14 @@ def article_data(x, img):
     """schema.org NewsArticle block so search engines can read the story."""
     d = {'@context': 'https://schema.org', '@type': 'NewsArticle',
          'headline': (x['title'] or '')[:110],
-         'description': x.get('dek') or NAME,
+         'description': seo_desc(x),
          'image': [f'{SITE}/{img}'],
          'mainEntityOfPage': f'{SITE}/s/{x["slug"]}/',
          'author': {'@type': 'Organization', 'name': NAME, 'url': SITE + '/'},
          'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE + '/',
                        'logo': {'@type': 'ImageObject', 'url': SITE + '/' + os.path.relpath(MASTHEAD, ROOT).replace(os.sep, '/')}}}
+    if seo_keywords(x):
+        d['keywords'] = seo_keywords(x)
     if x.get('date'):
         d['datePublished'] = d['dateModified'] = x['date']
     return json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
@@ -154,6 +192,16 @@ def article_html(x):
         out.append(f'<p><em>{e(x["dek"])}</em></p>')
     for p in x.get('body') or []:
         if not isinstance(p, str) or not p.strip():
+            continue
+        if p.startswith('#T '):  # listings table
+            try:
+                t = json.loads(p[3:])
+            except Exception:
+                continue
+            cap = f'<caption>{e(t.get("title"))}</caption>' if t.get('title') else ''
+            head = ''.join(f'<th>{e(c)}</th>' for c in t.get('head') or [])
+            rows = ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in row) + '</tr>' for row in t.get('rows') or [] if isinstance(row, list))
+            out.append(f'<table>{cap}<tr>{head}</tr>{rows}</table>')
             continue
         out.append(f'<h2>{e(p[3:])}</h2>' if p.startswith('## ') else f'<p>{e(p)}</p>')
     links = [f'<li><a href="{e(s.get("url"))}">{e(s.get("outlet") or s.get("title") or s.get("url"))}</a></li>'
@@ -197,13 +245,15 @@ def page(x, img):
     e = lambda v: html.escape(v or '', quote=True)
     url = f'{SITE}/s/{x["slug"]}/'
     dest = f'/?story={x["slug"]}'
-    desc = x.get('dek') or 'Rhode Island Hurricane'
+    desc = seo_desc(x)
+    kw = seo_keywords(x)
+    kwtag = f'<meta name="keywords" content="{e(kw)}">\n' if kw else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(x["title"])} | Rhode Island Hurricane</title>
+<title>{e(seo_title(x))} | Rhode Island Hurricane</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{url}">
+{kwtag}<link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Rhode Island Hurricane">
 <meta property="og:title" content="{e(x["title"])}">
