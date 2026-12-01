@@ -152,6 +152,26 @@
    "town": "National",
    "date": "2026-12-01",
    "rank": 3
+  },
+  {
+   "h": "Scrooge Haunts the Stadium Theatre Through Dec. 20",
+   "sum": "A Christmas Carol runs at the Stadium Theatre in Woonsocket on weekends and several weeknights from Dec. 11.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=stadium-theatre-christmas-carol-woonsocket-2026-12-11",
+   "story": "stadium-theatre-christmas-carol-woonsocket-2026-12-11",
+   "town": "Woonsocket",
+   "date": "2026-12-01",
+   "rank": 5
+  },
+  {
+   "h": "Bowen's Wharf Lights Its Holiday Tree Dec. 5",
+   "sum": "Newport's 56th annual tree lighting starts at 12:30 p.m. with the tree lit at 6 p.m. Admission is no charge.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=bowens-wharf-tree-lighting-newport-2026-12-05",
+   "story": "bowens-wharf-tree-lighting-newport-2026-12-05",
+   "town": "Newport",
+   "date": "2026-12-01",
+   "rank": 5
   }
  ]
 }
