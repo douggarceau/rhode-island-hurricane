@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rhodeislandhurricane.com/sitemap.xml
+Sitemap: https://rhodeislandhurricane.com/news-sitemap.xml
