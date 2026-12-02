@@ -1,15 +1,16 @@
 {
- "asof": "2026-12-01T08:00:00-05:00",
+ "asof": "2026-12-02T08:00:00-05:00",
  "items": [
   {
    "h": "Cirque's 'Twas the Night Before Is Running at PPAC Through Dec. 6",
-   "sum": "The holiday show is on at PPAC tonight at 7 PM.",
+   "sum": "Cirque du Soleil's holiday show runs at PPAC in Providence through Dec. 6.",
    "outlet": "Rhode Island Hurricane",
    "url": "?story=cirque-twas-the-night-before-ppac-2026",
    "story": "cirque-twas-the-night-before-ppac-2026",
    "town": "Providence",
    "date": "2026-11-25",
-   "rank": 2
+   "rank": 2,
+   "box": true
   },
   {
    "h": "Christmas Concerts in Blithewold's Manor Living Room",
@@ -112,17 +113,6 @@
    "rank": 5
   },
   {
-   "h": "The Del Fuegos and Little Feat Anchor the Greenwich Odeum's December",
-   "sum": "Two rock acts and a 1926 movie palace, with the full run in the story.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
-   "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
-   "lead": true,
-   "town": "East Greenwich",
-   "date": "2026-12-01",
-   "rank": 2
-  },
-  {
    "h": "Cliff Booth Is Back, and This Time Fincher Is Driving",
    "sum": "Brad Pitt's stuntman returns in a Tarantino-written, Fincher-directed sequel now in an IMAX-only run before it hits Netflix on Dec. 23.",
    "outlet": "Rhode Island Hurricane",
@@ -151,6 +141,45 @@
    "town": "Newport",
    "date": "2026-12-01",
    "rank": 5
+  },
+  {
+   "h": "The Del Fuegos and Little Feat Anchor the Greenwich Odeum's December",
+   "sum": "Two rock acts and a 1926 movie palace, with the full run in the story.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
+   "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
+   "lead": true,
+   "town": "East Greenwich",
+   "date": "2026-12-02",
+   "rank": 2
+  },
+  {
+   "h": "Today and Tonight: Cirque, Sara Evans and Caged Animals",
+   "sum": "Wednesday's picks from the calendar, with times from each venue's listing.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-02",
+   "story": "today-and-tonight-2026-12-02",
+   "town": "Providence",
+   "date": "2026-12-02",
+   "rank": 1
+  },
+  {
+   "h": "I-295 South Traffic Shifts Right Over the Pawtuxet Bridge in Warwick",
+   "sum": "Starting Friday, Dec. 4 at 9 p.m., all travel lanes move right over the Pawtuxet River bridge before Exit 1A.",
+   "outlet": "RI.gov",
+   "url": "https://www.ri.gov/press/view/51748",
+   "town": "Warwick",
+   "date": "2026-11-27",
+   "rank": 6
+  },
+  {
+   "h": "A Bus-On-Shoulder Lane Opens on Route 146 Monday",
+   "sum": "The Route 146 South lane runs from Mineral Spring Avenue to the I-95 interchange and goes live Dec. 7.",
+   "outlet": "RI.gov",
+   "url": "https://www.ri.gov/press/view/51755",
+   "town": "North Providence",
+   "date": "2026-11-30",
+   "rank": 6
   }
  ]
 }
