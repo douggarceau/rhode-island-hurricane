@@ -78,7 +78,7 @@
 #grRoot .gr-s{color:#B9CAD6}#grRoot .gr-n{font-style:italic}
 #grRoot .gr-g{color:#8FD694;font-weight:700}#grRoot .gr-b{color:#9FC9E8;font-weight:700}#grRoot .gr-y{color:#FFD400;font-weight:700}#grRoot .gr-r{color:#F4A6A6;font-weight:700}
 #grRoot .gr-w{color:#FFD400}
-#grRoot .gr-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+#grRoot .gr-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #grRoot .gr-scroll{overflow-x:auto}
 #grRoot table.gr-t{width:100%;border-collapse:collapse}
 #grRoot .gr-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}

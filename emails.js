@@ -58,7 +58,7 @@
 #emRoot .em-cp{padding:0 5px;margin-left:4px}
 #emRoot #emMore{display:block;margin:8px auto}
 #emRoot .em-s{color:#B9CAD6}
-#emRoot .em-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+#emRoot .em-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #emRoot table.em-t{width:100%;border-collapse:collapse}
 #emRoot .em-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:4px 6px}
 #emRoot .em-t td{vertical-align:top;border-bottom:1px solid #D4ECF51f;padding:4px 6px}

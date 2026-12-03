@@ -80,7 +80,7 @@
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-n{font-style:italic}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-st{color:#FFD400}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-ret{color:#8FD694;font-weight:700}
-:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-scroll{overflow-x:auto}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) table.sj-t{width:100%;border-collapse:collapse}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}

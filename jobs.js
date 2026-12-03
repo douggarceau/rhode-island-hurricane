@@ -54,7 +54,7 @@
 #jbRoot .jb-f button,#jbRoot #jbMore,#jbRoot #jbRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #jbRoot #jbMore{display:block;margin:8px auto}
 #jbRoot .jb-s{color:#B9CAD6}
-#jbRoot .jb-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+#jbRoot .jb-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #jbRoot #jbList{overflow-x:auto}
 #jbRoot table.jb-t{width:100%;border-collapse:collapse}
 #jbRoot .jb-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:4px 6px}

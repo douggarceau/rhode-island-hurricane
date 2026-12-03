@@ -74,7 +74,7 @@
 #mjRoot .mj-f button,#mjRoot #mjRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #mjRoot .mj-s{color:#B9CAD6}
 #mjRoot .mj-n{font-style:italic}
-#mjRoot .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+#mjRoot .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #mjRoot .mj-emp{margin:10px 0 14px;padding-top:6px;border-top:1px solid #D4ECF533}
 #mjRoot h3{margin:0 0 2px}
 #mjRoot .mj-scroll{overflow-x:auto;margin-top:4px}
