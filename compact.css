@@ -34,11 +34,11 @@ html[data-v="gov"] .wrap>.lsrow,html[data-v="ccri"] .wrap>.lsrow,html[data-v="he
 html[data-v="gov"] #view .lsrow,html[data-v="ccri"] #view .lsrow,html[data-v="help"] #view .lsrow{display:none!important}
 
 /* Events calendar: place/time line at full text color; "Today" shown inside the date box, no sticker */
-#view .cald .who>span:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){color:#D4ECF5!important;-webkit-text-fill-color:#D4ECF5!important}
-#view .cald .dt>i:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){color:#D4ECF5!important;-webkit-text-fill-color:#D4ECF5!important}
+#view .cald .who>span:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
+#view .cald .dt>i:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
 #view .cald .dt>.tflag:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){display:none!important}
 #view .cald .dt:has(.tflag)>i:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){font-size:0!important}
-#view .cald .dt:has(.tflag)>i::after{content:"Today";font-size:13px;font-style:normal;font-weight:700;color:#E9C46A;-webkit-text-fill-color:#E9C46A}
+#view .cald .dt:has(.tflag)>i::after{content:"Today";font-size:13px;font-style:normal;font-weight:700;color:#FFD400;-webkit-text-fill-color:#FFD400}
 
 /* Events calendar, packed: no boxes, one thin line between events */
 #view .cald>a.sh:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){background:none!important;background-image:none!important;box-shadow:none!important;border:0!important;border-bottom:1px solid rgba(212,236,245,.12)!important;border-radius:0!important;padding:5px 6px!important;margin:0!important;gap:2px 10px!important;min-height:0!important}
@@ -47,7 +47,7 @@ html[data-v="gov"] #view .lsrow,html[data-v="ccri"] #view .lsrow,html[data-v="he
 #view .cald>a.sh:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){grid-template-columns:1fr auto!important}
 #view .cald .who:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){gap:1px!important}
 #view .cald .who>b:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13),#view .cald .who>span:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13),#view .cald .who>i:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){margin:0!important;line-height:1.35!important}
-#view .cald .gtag:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;color:#9FB8C8!important;-webkit-text-fill-color:#9FB8C8!important;font-size:12px!important;align-self:start!important}
+#view .cald .gtag:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;color:#D9D9D9!important;-webkit-text-fill-color:#D9D9D9!important;font-size:12px!important;align-self:start!important}
 #view .dayh:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){padding:8px 6px 3px!important;margin:0!important}
 #view .rows:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13),#view .cald:not(#_q0):not(#_q1):not(#_q2):not(#_q3):not(#_q4):not(#_q5):not(#_q6):not(#_q7):not(#_q8):not(#_q9):not(#_q10):not(#_q11):not(#_q12):not(#_q13){gap:0!important}
 
