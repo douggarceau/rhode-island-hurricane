@@ -4121,6 +4121,387 @@
      "https://apply.workable.com/pavago/j/F8AB6BFB99/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "electric_boat",
+    "requisition_id": "2026-20028",
+    "title": "Welder - Entry Level",
+    "city": "North Kingstown",
+    "state": "RI",
+    "address": "Quonset Point",
+    "skill_level": "entry_training",
+    "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid beginner training; weld test after training; heights/confined spaces/extreme temperatures.",
+    "pay": null,
+    "employment_type": "full_time",
+    "hours_per_week": null,
+    "shift": "All-shift availability required",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://www.gd.com/careers/welder-entry-level-north-kingstown-ri-us-2026-20028-eb-opportunity/",
+    "checked_on": "2026-11-12",
+    "employer_stated_openings": 100,
+    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "electric_boat",
+    "requisition_id": "2026-21408",
+    "title": "Shipfitter - Entry Level and Skilled",
+    "city": "North Kingstown",
+    "state": "RI",
+    "address": "Quonset Point",
+    "skill_level": "entry_training",
+    "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid training; technical-document interpretation and basic layout ability; heights/confined spaces.",
+    "pay": null,
+    "employment_type": "full_time",
+    "hours_per_week": null,
+    "shift": "All-shift availability required",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://www.gd.com/careers/shipfitter-entry-level-and-skilled-north-kingstown-ri-us-2026-21408-eb-opportunity/",
+    "checked_on": "2026-11-12",
+    "employer_stated_openings": 50,
+    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "electric_boat",
+    "requisition_id": "2026-21407",
+    "title": "Painter - Entry Level and Skilled",
+    "city": "North Kingstown",
+    "state": "RI",
+    "address": "Quonset Point",
+    "skill_level": "entry_training",
+    "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Paid training; must obtain/maintain respiratory qualification; heights/confined spaces.",
+    "pay": null,
+    "employment_type": "full_time",
+    "hours_per_week": null,
+    "shift": "All-shift availability required",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://www.gd.com/careers/painter-entry-level-and-skilled-north-kingstown-ri-us-2026-21407-eb-opportunity/",
+    "checked_on": "2026-11-12",
+    "employer_stated_openings": 50,
+    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Arize AI",
+    "AI Sales Engineer, EMEA",
+    "2",
+    "AI business / adoption / technical content",
+    "EMEA (Remote)",
+    2,
+    "Remote",
+    "Role posting",
+    "",
+    "3+ years of experience in a customer-facing role such as sales engineer, solutions engineer, or forward deployed engineer",
+    "",
+    "2026-02-05T10:15:02-05:00",
+    "https://job-boards.greenhouse.io/arizeai/jobs/5793354004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Arize AI",
+    "DevOps Engineer",
+    "2",
+    "AI software / engineering",
+    "Remote (United States)",
+    2,
+    "Remote",
+    "Role posting",
+    "$150,000 - $185,000,",
+    "3+ years of experience as a DevOps Engineer, Cloud Engineer, Infrastructure Engineer or similar",
+    "",
+    "2026-09-21T14:32:21-04:00",
+    "https://job-boards.greenhouse.io/arizeai/jobs/6203635004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cognition",
+    "Applied AI Transformation Manager - MENA",
+    "2",
+    "Applied AI / customer solutions",
+    "Riyadh; Doha; Dubai",
+    2,
+    "Remote",
+    "Role posting",
+    "",
+    "Ideally 2+ years experience at a startup in a customer facing role preferred",
+    "",
+    "2026-07-06T16:56:24.040+00:00",
+    "https://jobs.ashbyhq.com/cognition/416528a8-2067-4bec-ac70-73d4ffa52290/application",
+    "US-person / citizenship condition mentioned",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Perplexity",
+    "AI Strategist, Legal",
+    "2",
+    "AI software / engineering",
+    "San Francisco; New York City",
+    3,
+    "Not published",
+    "Role posting",
+    "$215K – $250K • Offers Equity",
+    "3+ years of direct experience practicing law at a leading firm or in-house—litigation, transactional, or regulatory—or in legal ops / legal innovation",
+    "",
+    "2026-07-23T22:58:54.371+00:00",
+    "https://jobs.ashbyhq.com/Perplexity/fb1815de-07d9-4933-8746-979dbcb00870/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Sierra",
+    "Enterprise Sales Engineer - Majors, Public Sector",
+    "2",
+    "AI business / adoption / technical content",
+    "San Francisco, CA; US - Remote; New York, NY; Atlanta, GA; Washington, D.C.",
+    3,
+    "On-site",
+    "Role posting",
+    "$280K – $290K • Offers Equity • Offers Commission",
+    "4-6+ years experience in Sales Engineering, Solutions Engineering or customer-facing technical sales",
+    "",
+    "2026-10-23T00:25:55.694+00:00",
+    "https://jobs.ashbyhq.com/Sierra/3f887295-0d46-4861-9674-242de052ec0c/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Databricks",
+    "Senior Applied ML Engineer - ML4Sys ",
+    "3",
+    "AI software / engineering",
+    "San Francisco, California",
+    3,
+    "Not published",
+    "Role posting",
+    "$166,000—$210,250 USD",
+    "Industry Experience: 4+ years of machine learning engineering experience in high-velocity, high-growth environment.",
+    "",
+    "2026-08-03T12:11:51-04:00",
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8656900002",
+    "Doctoral background mentioned; check required versus preferred",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Inside Sales Representative",
+    4,
+    "2+ years experience stated",
+    "Sales & business development",
+    "United States",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://apply.workable.com/pavago/j/B68894B932/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/B68894B932/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Sword Health",
+    "Customer Support Representative",
+    4,
+    "1+ years experience stated",
+    "Customer service & technical support",
+    "Remote - Germany",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "€34.000 — €40.000 (period: see posting)",
+    "Language proficiency requirement; see title and source",
+    "https://job-boards.greenhouse.io/swordhealth/jobs/4397194009",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/swordhealth/jobs/4397194009"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Administrative & Bookkeeping Assistant",
+    4,
+    "2+ years experience stated",
+    "Finance, billing & compliance",
+    "Mexico; Colombia; Brazil; Costa Rica",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Degree mentioned; required/preferred distinction is in source; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Contract / freelance wording in posting; confirm engagement terms",
+    "https://apply.workable.com/pavago/j/EC123139A8/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/EC123139A8/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Bookkeeper (Property Management | Buildium & QuickBooks Online) - Remote",
+    4,
+    "2 years experience stated",
+    "Finance, billing & compliance",
+    "Colombia; Mexico; Costa Rica; Panama; Belize; Dominican Republic",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "$1,500–$2,000 per month",
+    "Degree mentioned; required/preferred distinction is in source; Assessment / qualification screening mentioned",
+    "https://apply.workable.com/pavago/j/4DC6B6B463/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/4DC6B6B463/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Welo Global / Welo Data",
+    "Junior Hebrew Linguist",
+    4,
+    "2 years experience stated",
+    "Languages & localization",
+    "Tel Aviv, Israel",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full Time",
+    "",
+    "License or certification mentioned; check mandatory requirements; Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/weloglobal/86127b53-2652-4d4a-9a2a-57c1235e95aa",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/weloglobal/86127b53-2652-4d4a-9a2a-57c1235e95aa"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Broker Dealer Operations, Associate",
+    4,
+    "2+ years in financial services or brokerage operations",
+    "Finance, billing & compliance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://www.coinbase.com/careers/positions/8248775?gh_jid=8248775",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8248775?gh_jid=8248775"
+    ]
+   ]
   }
  ]
 }
