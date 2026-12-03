@@ -12,7 +12,8 @@
  const tokG=()=>{try{for(const k of Object.keys(localStorage))if(/^sb-.*-auth-token$/.test(k)){const v=JSON.parse(localStorage.getItem(k));const t=v&&(v.access_token||(v.currentSession&&v.currentSession.access_token));if(t)return t}}catch(_){}return null};
  let PV=null;try{PV=sessionStorage.getItem('gvPreview')}catch(_){}
  const isMem=()=>PV?PV==='member':window.SS_MEMBER===true;const userOn=()=>PV?PV!=='visitor':!!window.SS_USER;const PC={};
- const prem=path=>PC[path]||(PC[path]=fetch('data/premium/'+path+'?'+Math.floor(Date.now()/6e5)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).catch(e=>{delete PC[path];throw e}));
+ const premGet=path=>{const tk=tokG(),q='?'+Math.floor(Date.now()/6e5),loc=()=>fetch('data/premium/'+path+q).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});if(!tk)return loc();return fetch(SBU+'/storage/v1/object/authenticated/premium/'+path,{headers:{apikey:SBK,Authorization:'Bearer '+tk},cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).catch(loc)};
+ const prem=path=>PC[path]||(PC[path]=premGet(path).catch(e=>{delete PC[path];throw e}));
  /* blurred previews use made-up placeholder values only: blur is visual, so nothing real is ever put in the page */
  let SEED=7;const rnd=()=>(SEED=(SEED*9301+49297)%233280)/233280;const L=n=>{let s='';for(let i=0;i<n;i++)s+='abcdefghijklmnoprstuvwy'[Math.floor(rnd()*23)];return s};
  const Nm=()=>{const a=L(4+Math.floor(rnd()*4)),b=L(5+Math.floor(rnd()*5));return a[0].toUpperCase()+a.slice(1)+' '+b[0].toUpperCase()+b.slice(1)};
