@@ -87,10 +87,10 @@
   const i=b.dataset.cnri.indexOf('|'),k=b.dataset.cnri.slice(0,i),v=b.dataset.cnri.slice(i+1);if(!window.hpOpen)return;
   if(k==='b')hpOpen({tab:'benefits',view:'',bcat:'',closed:false,q:v});else hpOpen({tab:'find',cat:v})});
  const css=document.createElement('style');css.textContent=`
-.cn-intro{margin:4px 0}.cn-intro p{margin:3px 0;font:400 13px/1.4 Georgia,serif;color:#EEE9E5}.cn-tip{padding:3px 8px;border-left:2px solid #2F5B4F;background:#2F5B4F22}
-.cn-badges{display:flex;flex-wrap:wrap;gap:4px}.cn-stat{font:600 12px/1.4 "Libre Franklin",system-ui,sans-serif;color:#E9C46A}.cn-post{font:400 13px/1.4 Georgia,serif;color:#EEE9E5}.cn-post b,.cn-post strong{font-size:13px;color:#fff}
-.hp-tags i.cn-max{border-style:dashed;color:#E9C46A}.cn-act{display:inline-block;margin-left:6px}
-.cn-ri{all:unset;cursor:pointer;margin:2px 8px 2px 0;font:600 13px/1.3 "Libre Franklin",system-ui,sans-serif;color:#D4ECF5;text-decoration:underline}
+.cn-intro{margin:4px 0}.cn-intro p{margin:3px 0;font:400 13px/1.4 Georgia,serif;color:#FFFFFF}.cn-tip{padding:3px 8px;border-left:2px solid #2F5B4F;background:#2F5B4F22}
+.cn-badges{display:flex;flex-wrap:wrap;gap:4px}.cn-stat{font:600 12px/1.4 "Libre Franklin",system-ui,sans-serif;color:#FFD400}.cn-post{font:400 13px/1.4 Georgia,serif;color:#FFFFFF}.cn-post b,.cn-post strong{font-size:13px;color:#fff}
+.hp-tags i.cn-max{border-style:dashed;color:#FFD400}.cn-act{display:inline-block;margin-left:6px}
+.cn-ri{all:unset;cursor:pointer;margin:2px 8px 2px 0;font:600 13px/1.3 "Libre Franklin",system-ui,sans-serif;color:#FFFFFF;text-decoration:underline}
 .hp .cn-cats{margin:6px 0 2px;gap:4px}.hp .cn-cats button{all:unset;cursor:pointer;padding:3px 7px;border-radius:4px;border:1px solid #D4ECF566;font:600 12px/1.2 "Libre Franklin",system-ui,sans-serif;color:#fff}.hp .cn-cats button small{opacity:.85;font-weight:600}.hp .cn-cats button.on{background:#D4ECF5;color:#0A1428;border-color:#D4ECF5}.hp .cn-cats button.on small{color:#0A1428;opacity:1}
-.cn-cats{display:flex;flex-wrap:wrap;gap:4px}.cn-ri:focus-visible,.cn-cats button:focus-visible{outline:2px solid #E9C46A;outline-offset:2px}`;document.head.appendChild(css);
+.cn-cats{display:flex;flex-wrap:wrap;gap:4px}.cn-ri:focus-visible,.cn-cats button:focus-visible{outline:2px solid #FFD400;outline-offset:2px}`;document.head.appendChild(css);
 })();

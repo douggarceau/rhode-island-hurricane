@@ -75,12 +75,12 @@
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
 #view :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-f>input[type=search]{width:auto!important;flex:1 1 220px!important;min-width:0;height:30px;padding:0 8px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
 #view :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-f>select{width:auto!important;flex:0 1 200px!important;height:30px;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
-:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-f button,:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) #sjRetry,:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) #sjCopy{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}
+:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-f button,:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) #sjRetry,:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) #sjCopy{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-s{color:#B9CAD6}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-n{font-style:italic}
-:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-st{color:#E9C46A}
+:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-st{color:#FFD400}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-ret{color:#8FD694;font-weight:700}
-:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E9C46A;color:#D4ECF5}
+:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-scroll{overflow-x:auto}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) table.sj-t{width:100%;border-collapse:collapse}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}
@@ -88,11 +88,11 @@
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-lv{font-weight:700}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-none,:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-train{color:#8FD694}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-pref{color:#9FC9E8}
-:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-req{color:#E9C46A}
+:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-req{color:#FFD400}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) .sj-src{font-size:.85em;color:#8FB8D0}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) ul.sj-l{margin:4px 0;padding-left:18px}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) ul.sj-l li{margin:5px 0}
 :is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) h3{margin:12px 0 4px}
-:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) a{color:#D4ECF5}`;document.head.appendChild(css);
+:is(#sjRoot,#tjRoot,#aiRoot,#rmRoot) a{color:#FFFFFF}`;document.head.appendChild(css);
  if(typeof STATE!=='undefined'&&STATE.view==='seniorjobs'&&!document.getElementById('sjRoot')&&typeof render==='function')render();
 })();

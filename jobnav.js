@@ -18,10 +18,10 @@
  const css=document.createElement('style');css.textContent=`
 .jl-tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #D4ECF533}
 .jl-tabs .jl-lab{align-self:center;color:#B9CAD6;font-weight:700;margin-right:2px}
-.jl-tabs button{all:unset;cursor:pointer;display:flex;flex-direction:column;padding:4px 10px;border:1px solid #D4ECF566;border-radius:5px;color:#D4ECF5;line-height:1.25}
+.jl-tabs button{all:unset;cursor:pointer;display:flex;flex-direction:column;padding:4px 10px;border:1px solid #D4ECF566;border-radius:5px;color:#FFFFFF;line-height:1.25}
 .jl-tabs button small{font-size:.8em;color:#B9CAD6}
-.jl-tabs button:hover,.jl-tabs button:focus-visible{border-color:#E9C46A;outline:none}
-.jl-tabs button.on{background:#E9C46A;border-color:#E9C46A;color:#0A1428;cursor:default}
+.jl-tabs button:hover,.jl-tabs button:focus-visible{border-color:#FFD400;outline:none}
+.jl-tabs button.on{background:#FFD400;border-color:#FFD400;color:#0A1428;cursor:default}
 .jl-tabs button.on small{color:#0A1428}
 @media (max-width:640px){
  .jl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px}

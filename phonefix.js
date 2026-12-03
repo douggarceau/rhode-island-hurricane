@@ -29,7 +29,7 @@ const css=document.createElement('style');css.id='phoneFixCss';css.textContent=`
 .pf-sel{display:none}
 @media (max-width:699px){
 #view .pf-hid{display:none!important}
-#view .pf-sel{display:flex;flex-direction:column;gap:5px;margin:12px 0 6px;font:800 15px/1.2 "Libre Franklin",system-ui,sans-serif!important;letter-spacing:.02em;color:#D4ECF5}
+#view .pf-sel{display:flex;flex-direction:column;gap:5px;margin:12px 0 6px;font:800 15px/1.2 "Libre Franklin",system-ui,sans-serif!important;letter-spacing:.02em;color:#FFFFFF}
 #view .pf-sel select{padding:12px;border:1px solid #D4ECF588;border-radius:6px;background:#0A1428;color:#fff;font:600 17px/1.2 "Libre Franklin",system-ui,sans-serif;letter-spacing:0;text-transform:none;width:100%;max-width:100%}
 }`;document.head.appendChild(css);
 })();

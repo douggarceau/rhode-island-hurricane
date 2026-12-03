@@ -16,12 +16,12 @@ const css=`
 #paper .pp-wrap{display:grid;grid-template-columns:210px minmax(0,1180px);gap:18px;justify-content:center;align-items:start;padding:18px 12px 40px}
 #paper .pp-side{position:sticky;top:64px;background:#EEE9E5;color:#0A1428;padding:14px 14px 16px;box-shadow:0 10px 30px #0A142899;font-family:Georgia,serif}
 #paper .pp-side h4{margin:0 0 8px;padding-bottom:6px;border-bottom:3px double #0A1428;font:900 20px/1.1 "Playfair Display",Georgia,serif}
-#paper .pp-side button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;padding:9px 4px;border-bottom:1px solid #D4ECF5;font:700 16px/1.25 Georgia,serif;color:#B5123A;text-decoration:underline;text-underline-offset:2px}
+#paper .pp-side button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;padding:9px 4px;border-bottom:1px solid #D4ECF5;font:700 16px/1.25 Georgia,serif;color:#E8000B;text-decoration:underline;text-underline-offset:2px}
 #paper .pp-side button span{color:#0A1428;text-decoration:none;font:700 13px/1.25 "Libre Franklin",Arial,sans-serif;white-space:nowrap}
 #paper .pp-side button.on{background:#0A1428;color:#fff;text-decoration:none;padding-left:8px;padding-right:8px}#paper .pp-side button.on span{color:#fff}
 #paper .pp-side small{display:block;margin-top:10px;font:400 12.5px/1.4 Georgia,serif;color:#002D57}
 #paper .pp-bar i{font-style:normal}#paper .pp-bar .sm{display:none}@media(max-width:700px){#paper .pp-bar{gap:6px;padding:6px}#paper .pp-bar button{padding:10px 10px;font-size:14px}#paper .pp-bar .lg{display:none}#paper .pp-bar .sm{display:inline}#paper .pp-bar .pp-pg{display:none}#paper .pp-bar .pp-x{margin-left:0}}
-#paper .pp-bar .pp-home{background:#B5123A;border-color:#B5123A;font-size:16px;padding:11px 18px}#paper .pp-bar .pp-home:hover{background:#B5123A}
+#paper .pp-bar .pp-home{background:#E8000B;border-color:#E8000B;font-size:16px;padding:11px 18px}#paper .pp-bar .pp-home:hover{background:#E8000B}
 #paper .sheet *{box-sizing:border-box}#paper .sheet{max-width:1180px;margin:0;background:#EEE9E5;color:#0A1428;padding:22px 30px 34px;box-shadow:0 10px 40px #0A1428AA;font-family:Georgia,"Times New Roman",serif}
 #paper .ear{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
 #paper .ear .ppbox{flex:0 0 190px;border:1px solid #0A1428;padding:7px 9px;font:400 12.5px/1.35 Georgia,serif}
@@ -52,11 +52,11 @@ const css=`
 #paper figure{margin:0 0 10px}#paper figure img{width:100%;height:auto;filter:grayscale(1) contrast(1.05);display:block}
 #paper figcaption{font:italic 12.5px/1.3 Georgia,serif;color:#0F1F36;padding-top:4px;border-bottom:1px solid #D4ECF5;padding-bottom:5px}
 #paper .jump{font:700 12px/1.2 "Libre Franklin",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
-#paper a.jl,#paper button.jl{all:unset;cursor:pointer;color:#B5123A;text-decoration:underline;text-underline-offset:2px}#paper a.jl:hover,#paper button.jl:hover{color:#B5123A}
+#paper a.jl,#paper button.jl{all:unset;cursor:pointer;color:#E8000B;text-decoration:underline;text-underline-offset:2px}#paper a.jl:hover,#paper button.jl:hover{color:#E8000B}
 #paper .brief{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid #8A9DA1}#paper .brief p{margin:0;font:400 14.5px/1.42 Georgia,serif}
 #paper .brief .src{font:700 10.5px/1.2 "Libre Franklin",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#002D57;margin-top:3px}
 #paper .idx{border:2px solid #0A1428;padding:8px 10px;margin-bottom:14px}#paper .idx b{display:block;font:900 18px/1 "Playfair Display",Georgia,serif;border-bottom:1px solid #0A1428;padding-bottom:5px;margin-bottom:5px}
-#paper .idx div{display:flex;justify-content:space-between;font:400 14px/1.6 Georgia,serif;cursor:pointer;color:#B5123A;text-decoration:underline;text-underline-offset:2px}#paper .idx div:hover{text-decoration:underline}
+#paper .idx div{display:flex;justify-content:space-between;font:400 14px/1.6 Georgia,serif;cursor:pointer;color:#E8000B;text-decoration:underline;text-underline-offset:2px}#paper .idx div:hover{text-decoration:underline}
 #paper .fold{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px;margin-top:16px;padding-top:14px;border-top:4px solid #0A1428}
 #paper .fold>div{border-right:1px solid #8A9DA1;padding-right:22px}#paper .fold>div:last-child{border-right:0;padding-right:0}
 #paper .agate{column-count:4;column-gap:16px;column-rule:1px solid #D4ECF5;font:400 13px/1.38 Georgia,serif}

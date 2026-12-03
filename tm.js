@@ -21,6 +21,6 @@
  const css=document.createElement('style');css.textContent=`
 #tmSoon{margin:8px 0 12px;padding:6px 0;border-top:1px solid #D4ECF533;border-bottom:1px solid #D4ECF533}
 #tmSoon h3{margin:0 0 4px;font-size:1em}#tmSoon ul{margin:0;padding-left:18px}#tmSoon li{margin:3px 0}
-#tmSoon a{color:#D4ECF5}#tmSoon .tm-s{color:#B9CAD6;font-size:.9em}#tmSoon .tm-k{color:#E9C46A;font-size:.9em}`;document.head.appendChild(css);
+#tmSoon a{color:#FFFFFF}#tmSoon .tm-s{color:#B9CAD6;font-size:.9em}#tmSoon .tm-k{color:#FFD400;font-size:.9em}`;document.head.appendChild(css);
  try{if(typeof STATE!=='undefined'&&STATE.view==='cal'){load()}}catch(_){}
 })();

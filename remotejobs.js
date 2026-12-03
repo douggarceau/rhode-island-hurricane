@@ -50,6 +50,6 @@
  document.addEventListener('click',e=>{const t=e.target;if(!t.closest||!t.closest('#rmRoot'))return;
   if(t.id==='rmMore'){lim+=200;fill()}else if(t.id==='rmRetry'){err=false;load();fill()}
   else if(t.id==='rmClear'){Object.assign(st,{q:'',grp:'',sub:'',emp:'',agency:'',hideX:'1',sort:'easy'});document.getElementById('rmQ').value='';lim=100;fill()}});
- const css=document.createElement('style');css.textContent=`#view #rmRoot{display:block!important}#rmRoot #rmMore{all:unset;cursor:pointer;display:block;margin:8px auto;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}#rmRoot label{display:inline-flex;gap:4px;align-items:center}`;document.head.appendChild(css);
+ const css=document.createElement('style');css.textContent=`#view #rmRoot{display:block!important}#rmRoot #rmMore{all:unset;cursor:pointer;display:block;margin:8px auto;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}#rmRoot label{display:inline-flex;gap:4px;align-items:center}`;document.head.appendChild(css);
  if(typeof STATE!=='undefined'&&STATE.view==='remotejobs'&&!document.getElementById('rmRoot')&&typeof render==='function')render();
 })();

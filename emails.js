@@ -54,15 +54,15 @@
 #emRoot .em-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
 #emRoot .em-f input[type=search]{flex:1 1 220px;min-width:0;height:30px;padding:0 8px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff}
 #emRoot .em-f select{height:30px;max-width:100%;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff}
-#emRoot .em-f button,#emRoot #emMore,#emRoot .em-cp{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}
+#emRoot .em-f button,#emRoot #emMore,#emRoot .em-cp{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #emRoot .em-cp{padding:0 5px;margin-left:4px}
 #emRoot #emMore{display:block;margin:8px auto}
 #emRoot .em-s{color:#B9CAD6}
-#emRoot .em-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E9C46A;color:#D4ECF5}
+#emRoot .em-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
 #emRoot table.em-t{width:100%;border-collapse:collapse}
 #emRoot .em-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:4px 6px}
 #emRoot .em-t td{vertical-align:top;border-bottom:1px solid #D4ECF51f;padding:4px 6px}
-#emRoot .em-e{white-space:nowrap}#emRoot .em-e a{color:#E9C46A}
+#emRoot .em-e{white-space:nowrap}#emRoot .em-e a{color:#FFD400}
 #emRoot .em-p{white-space:nowrap;color:#B9CAD6}
 #emRoot #emList{overflow-x:auto}
 @media (max-width:700px){#emRoot .em-t th:nth-child(4),#emRoot .em-t td:nth-child(4){display:none}}`;

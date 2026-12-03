@@ -34,7 +34,7 @@
  document.addEventListener('click',e=>{const t=e.target;if(!t.closest||!t.closest('#ajRoot'))return;if(t.id==='ajMore'){lim+=100;fill()}else if(t.id==='ajRetry'){err=false;load();fill()}});
  const css=document.createElement('style');css.textContent=`
 #view #ajRoot{display:block!important}#ajRoot>*{max-width:100%}
-#ajRoot .aj-s{color:#B9CAD6;font-size:.9em}#ajRoot .aj-n{font-size:.85em}#ajRoot a{color:#D4ECF5}
+#ajRoot .aj-s{color:#B9CAD6;font-size:.9em}#ajRoot .aj-n{font-size:.85em}#ajRoot a{color:#FFFFFF}
 #ajRoot .aj-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
 #view #ajRoot .aj-f>input[type=search]{width:auto!important;flex:1 1 220px!important;min-width:0;height:30px;padding:0 8px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
 #ajRoot .aj-f select{height:30px;max-width:100%}

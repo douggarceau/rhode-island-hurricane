@@ -66,15 +66,15 @@
 #view #mjRoot{display:block!important}
 #mjRoot>*{width:auto;max-width:100%}
 .mj-tabs{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}
-.mj-tabs button{all:unset;cursor:pointer;padding:3px 9px;border:1px solid #D4ECF544;border-radius:4px;color:#D4ECF5}
+.mj-tabs button{all:unset;cursor:pointer;padding:3px 9px;border:1px solid #D4ECF544;border-radius:4px;color:#FFFFFF}
 .mj-tabs button.on{background:#D4ECF5;color:#0A1428;font-weight:700;cursor:default}
 #mjRoot .mj-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
 #view #mjRoot .mj-f>input[type=search]{width:auto!important;flex:1 1 220px!important;min-width:0;height:30px;padding:0 8px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
 #view #mjRoot .mj-f>select{width:auto!important;flex:0 1 190px!important;height:30px;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
-#mjRoot .mj-f button,#mjRoot #mjRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}
+#mjRoot .mj-f button,#mjRoot #mjRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #mjRoot .mj-s{color:#B9CAD6}
 #mjRoot .mj-n{font-style:italic}
-#mjRoot .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E9C46A;color:#D4ECF5}
+#mjRoot .mj-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
 #mjRoot .mj-emp{margin:10px 0 14px;padding-top:6px;border-top:1px solid #D4ECF533}
 #mjRoot h3{margin:0 0 2px}
 #mjRoot .mj-scroll{overflow-x:auto;margin-top:4px}
@@ -83,11 +83,11 @@
 #mjRoot .mj-t td{border-bottom:1px solid #D4ECF51f;padding:4px 6px;vertical-align:top}
 #mjRoot .mj-nw{white-space:nowrap}
 #mjRoot .mj-lv{font-weight:700;color:#8FD694}
-#mjRoot .mj-early_career_one_year,#mjRoot .mj-entry_certificate_required{color:#E9C46A}
+#mjRoot .mj-early_career_one_year,#mjRoot .mj-entry_certificate_required{color:#FFD400}
 #mjRoot .mj-beginner_requirements{color:#9FC9E8}
 #mjRoot .mj-pend{margin-top:4px}
 #mjRoot .mj-pend ul{margin:2px 0;padding-left:18px}
-#mjRoot a{color:#D4ECF5}
+#mjRoot a{color:#FFFFFF}
 #mjRoot details.mj-more{margin:4px 0 2px}#mjRoot details.mj-more summary{cursor:pointer;color:#B9CAD6}`;document.head.appendChild(css);
  if(typeof STATE!=='undefined'&&STATE.view==='majors'&&!document.getElementById('mjRoot')&&typeof render==='function')render();
 })();

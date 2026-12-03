@@ -47,6 +47,6 @@
  document.addEventListener('click',e=>{const t=e.target;if(!t.closest||!t.closest('#aiRoot'))return;
   if(t.id==='aiMore'){lim+=200;fill()}else if(t.id==='aiRetry'){err=false;load();fill()}
   else if(t.id==='aiClear'){Object.assign(st,{q:'',geo:'',lvl:'',arr:'',type:'',cat:'',emp:'',sort:'geo'});document.getElementById('aiQ').value='';lim=100;fill()}});
- const css=document.createElement('style');css.textContent=`#view #aiRoot{display:block!important}#aiRoot .ai-nw{white-space:nowrap}#aiRoot #aiMore{all:unset;cursor:pointer;display:block;margin:8px auto;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}`;document.head.appendChild(css);
+ const css=document.createElement('style');css.textContent=`#view #aiRoot{display:block!important}#aiRoot .ai-nw{white-space:nowrap}#aiRoot #aiMore{all:unset;cursor:pointer;display:block;margin:8px auto;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}`;document.head.appendChild(css);
  if(typeof STATE!=='undefined'&&STATE.view==='aijobs'&&!document.getElementById('aiRoot')&&typeof render==='function')render();
 })();

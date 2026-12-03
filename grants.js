@@ -74,17 +74,17 @@
 #grRoot .gr-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
 #view #grRoot .gr-f>input[type=search]{width:auto!important;flex:1 1 220px!important;min-width:0;height:30px;padding:0 8px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
 #view #grRoot .gr-f>select{width:auto!important;flex:0 1 220px!important;height:30px;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
-#grRoot .gr-f button,#grRoot #grRetry,#grRoot .gr-copy{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}
+#grRoot .gr-f button,#grRoot #grRetry,#grRoot .gr-copy{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #grRoot .gr-s{color:#B9CAD6}#grRoot .gr-n{font-style:italic}
-#grRoot .gr-g{color:#8FD694;font-weight:700}#grRoot .gr-b{color:#9FC9E8;font-weight:700}#grRoot .gr-y{color:#E9C46A;font-weight:700}#grRoot .gr-r{color:#F4A6A6;font-weight:700}
-#grRoot .gr-w{color:#E9C46A}
-#grRoot .gr-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E9C46A;color:#D4ECF5}
+#grRoot .gr-g{color:#8FD694;font-weight:700}#grRoot .gr-b{color:#9FC9E8;font-weight:700}#grRoot .gr-y{color:#FFD400;font-weight:700}#grRoot .gr-r{color:#F4A6A6;font-weight:700}
+#grRoot .gr-w{color:#FFD400}
+#grRoot .gr-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
 #grRoot .gr-scroll{overflow-x:auto}
 #grRoot table.gr-t{width:100%;border-collapse:collapse}
 #grRoot .gr-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}
 #grRoot .gr-t td{border-bottom:1px solid #D4ECF51f;padding:4px 6px;vertical-align:top}
 #grRoot .gr-t td:first-child{min-width:150px}
 #grRoot ul.gr-l{margin:4px 0;padding-left:18px}#grRoot ul.gr-l li{margin:4px 0}
-#grRoot h3{margin:12px 0 4px}#grRoot a{color:#D4ECF5}`;document.head.appendChild(css);
+#grRoot h3{margin:12px 0 4px}#grRoot a{color:#FFFFFF}`;document.head.appendChild(css);
  if(typeof STATE!=='undefined'&&STATE.view==='grants'&&!document.getElementById('grRoot')&&typeof render==='function')render();
 })();

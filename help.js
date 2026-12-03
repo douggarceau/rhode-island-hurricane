@@ -125,27 +125,27 @@
  document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.hp;if(k&&e.target.tagName==='SELECT'&&e.target.closest('.hp')){st[k]=e.target.value;if(k==='town'){st.prudence='';st.zip=''}redraw()}});
  document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-hpt]');if(!t)return;e.preventDefault();st.tab=t.dataset.hpt;document.querySelectorAll('.hp-tabs button').forEach(b=>{const on=b.dataset.hpt===st.tab;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});redraw()});
  const css=document.createElement('style');css.id='hpCss';css.textContent=`
-.hp{--hp-a:#D4ECF5;padding-bottom:8px}.hp-head{padding:8px 12px 2px}.hp-head h2{margin:0 0 3px;font:700 18px/1.2 "Playfair Display",Georgia,serif;color:var(--hp-a)}.hp-head p{margin:0 0 3px;font:400 13px/1.4 Georgia,serif;color:#EEE9E5}
-.hp-urgent{padding:3px 8px;border-left:3px solid #B5123A;background:#ffffff0d}.hp-urgent b{color:#fff}
+.hp{--hp-a:#D4ECF5;padding-bottom:8px}.hp-head{padding:8px 12px 2px}.hp-head h2{margin:0 0 3px;font:700 18px/1.2 "Playfair Display",Georgia,serif;color:var(--hp-a)}.hp-head p{margin:0 0 3px;font:400 13px/1.4 Georgia,serif;color:#FFFFFF}
+.hp-urgent{padding:3px 8px;border-left:3px solid #E8000B;background:#ffffff0d}.hp-urgent b{color:#fff}
 .hp-tel{font-weight:700;color:#fff!important;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
 .hp-tabs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}.hp-tabs button{all:unset;cursor:pointer;padding:4px 8px;border-radius:4px;border:1px solid #D4ECF566;font:600 12px/1.2 "Libre Franklin",system-ui,sans-serif;color:#fff}.hp-tabs button.on{background:#D4ECF5;color:#0A1428;border-color:#D4ECF5}
 #hpBody{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:0 12px;align-items:start;padding:0 12px}#hpBody>*{margin-left:0!important;margin-right:0!important}#hpBody>*:not(.hp-card),#hpBody>.hp-card[open],#hpBody>.hp-locals{grid-column:1/-1}
 .hp-filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:6px 0}.hp-filters label{display:flex;flex-direction:column;gap:2px;font:600 11px/1.2 "Libre Franklin",system-ui,sans-serif;letter-spacing:.02em;color:var(--hp-a)}
 .hp-filters select,.hp-filters input:not([type=checkbox]):not([type=radio]){padding:4px 6px;border:1px solid #D4ECF588;border-radius:4px;background:#0A1428;color:#fff;font:400 13px/1.2 "Libre Franklin",system-ui,sans-serif;min-width:0}
-.hp-filters .hp-chk{flex-direction:row;align-items:center;gap:6px;font-size:12px;letter-spacing:0;color:#EEE9E5}.hp-chk input{width:14px;height:14px}.hp-wide{grid-column:span 2}
-.hp-ask,.hp-local,.hp-note,.hp-count,.hp-gap,.hp-foot{margin:4px 12px;font:400 13px/1.4 Georgia,serif;color:#EEE9E5}.hp-ask,.hp-local{padding:4px 8px;border-left:2px solid #D4ECF566;background:#ffffff06}.hp-ask label{margin-right:10px;font-weight:700}
-.hp-isl{display:inline-block;margin-top:2px;font:400 12px/1.4 Georgia,serif;color:#E9C46A}
+.hp-filters .hp-chk{flex-direction:row;align-items:center;gap:6px;font-size:12px;letter-spacing:0;color:#FFFFFF}.hp-chk input{width:14px;height:14px}.hp-wide{grid-column:span 2}
+.hp-ask,.hp-local,.hp-note,.hp-count,.hp-gap,.hp-foot{margin:4px 12px;font:400 13px/1.4 Georgia,serif;color:#FFFFFF}.hp-ask,.hp-local{padding:4px 8px;border-left:2px solid #D4ECF566;background:#ffffff06}.hp-ask label{margin-right:10px;font-weight:700}
+.hp-isl{display:inline-block;margin-top:2px;font:400 12px/1.4 Georgia,serif;color:#FFD400}
 .hp-count{font-size:12px;color:#C9D6DF}.hp-count b{color:#fff}.hp-gap{font-size:12px;color:#C9D6DF}.hp-foot{font-size:12px;color:#C9D6DF;font-style:italic}
 .hp-card{margin:0;border:0;border-top:1px solid #D4ECF52e;border-radius:0;background:none}.hp-card>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:5px 2px}.hp-card>summary::-webkit-details-marker{display:none}
 .hp-card>summary::after{content:"Details ▸";align-self:flex-start;font:600 12px/1.3 "Libre Franklin",system-ui,sans-serif;color:var(--hp-a)}.hp-card[open]>summary::after{content:"Hide details ▾"}
-.hp-card b{font:600 14px/1.25 "Libre Franklin",system-ui,sans-serif;color:#fff}.hp-org{font:600 12px/1.3 "Libre Franklin",system-ui,sans-serif;color:var(--hp-a)}.hp-desc{font:400 13px/1.4 Georgia,serif;color:#EEE9E5}
+.hp-card b{font:600 14px/1.25 "Libre Franklin",system-ui,sans-serif;color:#fff}.hp-org{font:600 12px/1.3 "Libre Franklin",system-ui,sans-serif;color:var(--hp-a)}.hp-desc{font:400 13px/1.4 Georgia,serif;color:#FFFFFF}
 .hp-role,.hp-warn{align-self:flex-start;padding:1px 4px;border-radius:3px;background:#2F5B4F;color:#fff;font:700 10px/1.3 "Libre Franklin",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase}.hp-warn{background:#8A5A00}
-.hp-tags{display:flex;flex-wrap:wrap;gap:4px}.hp-tags i{font-style:normal;padding:0 6px;border-radius:10px;border:1px solid #D4ECF544;font:600 11px/1.5 "Libre Franklin",system-ui,sans-serif;color:#EEE9E5}
+.hp-tags{display:flex;flex-wrap:wrap;gap:4px}.hp-tags i{font-style:normal;padding:0 6px;border-radius:10px;border:1px solid #D4ECF544;font:600 11px/1.5 "Libre Franklin",system-ui,sans-serif;color:#FFFFFF}
 .hp-call{font:600 13px/1.4 "Libre Franklin",system-ui,sans-serif;color:#fff}.hp .hp-call small{color:#C9D6DF!important;text-transform:none!important;letter-spacing:0!important;font-size:12px!important;font-weight:400!important}.hp-avail{font:italic 12px/1.35 Georgia,serif;color:#C9D6DF}
-.hp-more{padding:0 2px 6px;border-top:1px solid #ffffff14}.hp-row{margin:3px 0 0;font:400 13px/1.4 Georgia,serif;color:#EEE9E5}.hp-row em{margin-right:6px;font:700 11px/1.3 "Libre Franklin",system-ui,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;color:var(--hp-a)}
+.hp-more{padding:0 2px 6px;border-top:1px solid #ffffff14}.hp-row{margin:3px 0 0;font:400 13px/1.4 Georgia,serif;color:#FFFFFF}.hp-row em{margin-right:6px;font:700 11px/1.3 "Libre Franklin",system-ui,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;color:var(--hp-a)}
 .hp-go{font:600 13px/1.3 "Libre Franklin",system-ui,sans-serif;color:var(--hp-a)!important;margin-right:10px}.hp-links{margin:5px 0 0}.hp-src{margin:3px 0 0;font:12px/1.4 Georgia,serif;color:#C9D6DF}.hp-src a{color:#C9D6DF!important;margin-right:5px}
 .hp-sm{font-size:12px!important;color:#C9D6DF!important;margin-top:0!important}.hp-retry{all:unset;cursor:pointer;font:700 12px/1 "Libre Franklin",system-ui,sans-serif;padding:3px 7px;border:1px solid #D4ECF566;border-radius:4px;color:#fff}
-.hp a:focus-visible,.hp button:focus-visible,.hp select:focus-visible,.hp input:focus-visible,.hp summary:focus-visible{outline:2px solid #E9C46A;outline-offset:2px}
+.hp a:focus-visible,.hp button:focus-visible,.hp select:focus-visible,.hp input:focus-visible,.hp summary:focus-visible{outline:2px solid #FFD400;outline-offset:2px}
 @media(max-width:560px){.hp-head{padding:8px 8px 2px}#hpBody{padding:0 8px;grid-template-columns:minmax(0,1fr)}.hp-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hp-wide{grid-column:1/-1}}`;document.head.appendChild(css);
  load();
  try{if(typeof STATE!=='undefined'&&STATE.view==='help'&&typeof render==='function')render()}catch(_){}
