@@ -1,27 +1,6 @@
 {
- "asof": "2026-12-02T08:00:00-05:00",
+ "asof": "2026-12-03T08:00:00-05:00",
  "items": [
-  {
-   "h": "Cirque's 'Twas the Night Before Is Running at PPAC Through Dec. 6",
-   "sum": "Cirque du Soleil's holiday show runs at PPAC in Providence through Dec. 6.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=cirque-twas-the-night-before-ppac-2026",
-   "story": "cirque-twas-the-night-before-ppac-2026",
-   "town": "Providence",
-   "date": "2026-11-25",
-   "rank": 2,
-   "box": true
-  },
-  {
-   "h": "Christmas Concerts in Blithewold's Manor Living Room",
-   "sum": "Four weekend afternoon concerts in December bring a mezzo-soprano and a jazz pianist to the historic Bristol estate.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=blithewold-living-room-holiday-concerts-2026",
-   "story": "blithewold-living-room-holiday-concerts-2026",
-   "town": "Bristol",
-   "date": "2026-11-25",
-   "rank": 5
-  },
   {
    "h": "Neuralink Patient Calls His Wife by Thinking. Grok Takes the Wheel",
    "sum": "A 72-hour sprint in a patient's home produced brain-controlled phone calls, dictation and an AI agent that wakes on a thought, but no accuracy numbers yet.",
@@ -133,17 +112,6 @@
    "rank": 5
   },
   {
-   "h": "The Del Fuegos and Little Feat Anchor the Greenwich Odeum's December",
-   "sum": "Two rock acts and a 1926 movie palace, with the full run in the story.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
-   "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
-   "lead": true,
-   "town": "East Greenwich",
-   "date": "2026-12-02",
-   "rank": 2
-  },
-  {
    "h": "I-295 South Traffic Shifts Right Over the Pawtuxet Bridge in Warwick",
    "sum": "Starting Friday, Dec. 4 at 9 p.m., all travel lanes move right over the Pawtuxet River bridge before Exit 1A.",
    "outlet": "RI.gov",
@@ -160,6 +128,74 @@
    "town": "North Providence",
    "date": "2026-11-30",
    "rank": 6
+  },
+  {
+   "h": "Del Fuegos and Little Feat Anchor the Greenwich Odeum December",
+   "sum": "The Odeum pairs a 1926 movie palace with a rock bill this month.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
+   "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
+   "lead": true,
+   "town": "East Greenwich",
+   "date": "2026-12-03",
+   "rank": 2
+  },
+  {
+   "h": "Thursday Picks: Cirque, Seagulls and Zydeco",
+   "sum": "Three shows worth a Thursday night, with times from each venue listing.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-03",
+   "story": "today-and-tonight-2026-12-03",
+   "town": "Statewide",
+   "date": "2026-12-03",
+   "rank": 1
+  },
+  {
+   "h": "Less Than Jake Skanks Into the Strand on Dec. 12",
+   "sum": "The ska-punk band plays Providence on Saturday, 7:30 PM start on the venue listing.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/less-than-jake-providence/111405/",
+   "town": "Providence",
+   "date": "2026-12-03",
+   "rank": 3
+  },
+  {
+   "h": "Vincent Antone and Phyphr Hit The Met in Pawtucket Saturday",
+   "sum": "Doors at 9 PM, with tickets on sale through Etix.",
+   "outlet": "Songkick",
+   "url": "https://www.songkick.com/concerts/43344937-vincent-antone-at-met",
+   "town": "Pawtucket",
+   "date": "2026-12-03",
+   "rank": 4
+  },
+  {
+   "h": "Curley Taylor Brings Zydeco to The Met Tonight",
+   "sum": "Louisiana zydeco at Hope Artiste Village in Pawtucket.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/curley-taylor/112742/",
+   "town": "Pawtucket",
+   "date": "2026-12-03",
+   "rank": 4
+  },
+  {
+   "h": "Trinity Rep Opens Cyrano on Jan. 27 at the Dowling Theater",
+   "sum": "The irreverent Rostand adaptation runs through March 18, 2027.",
+   "outlet": "BroadwayWorld",
+   "url": "https://www.broadwayworld.com/article/THE-GETAWAY-DRIVER-CYRANO-More-Set-for-Trinity-Rep-2026-27-Season-20260507",
+   "town": "Providence",
+   "date": "2026-12-03",
+   "rank": 5
+  },
+  {
+   "h": "Cirque's 'Twas the Night Before Is Running at PPAC Through Dec. 6",
+   "sum": "The holiday show plays Providence through Sunday, with a 7:30 PM start tonight.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=cirque-twas-the-night-before-ppac-2026",
+   "story": "cirque-twas-the-night-before-ppac-2026",
+   "box": true,
+   "town": "Providence",
+   "date": "2026-12-03",
+   "rank": 2
   }
  ]
 }
