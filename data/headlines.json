@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T08:00:00-05:00",
+ "asof": "2026-12-04T07:30:00-05:00",
  "items": [
   {
    "h": "A Library Bazaar With Santa, a Grinch and 30 Vendors",
@@ -115,10 +115,10 @@
    "outlet": "Rhode Island Hurricane",
    "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
    "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
-   "lead": true,
    "town": "East Greenwich",
-   "date": "2026-12-03",
-   "rank": 2
+   "date": "2026-12-04",
+   "rank": 2,
+   "lead": true
   },
   {
    "h": "Less Than Jake Skanks Into the Strand on Dec. 12",
@@ -186,6 +186,16 @@
    "town": "National",
    "date": "2026-12-03",
    "rank": 3
+  },
+  {
+   "h": "Rhode Island Today and Tonight: Cirque, Neal & The Vipers, Wood Brothers",
+   "sum": "Friday picks across PPAC, Jamestown, Cranston and East Greenwich, with times from each venue.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-04",
+   "story": "today-and-tonight-2026-12-04",
+   "town": "Statewide",
+   "date": "2026-12-04",
+   "rank": 1
   }
  ]
 }
