@@ -4502,6 +4502,493 @@
      "https://www.coinbase.com/careers/positions/8248775?gh_jid=8248775"
     ]
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "citizens",
+    "requisition_id": "50088",
+    "title": "Citizens Teller",
+    "city": "Warwick",
+    "state": "RI",
+    "address": "2574 West Shore Road",
+    "skill_level": "early_career_one_year",
+    "requirements": "High-school diploma/GED; at least one year of customer experience and six months processing payments. Video assessment follows application.",
+    "pay": {
+     "min": 20.67,
+     "max": 25.48,
+     "currency": "USD",
+     "period": "hour",
+     "note": "Posting advertises starting pay of $21/hour and up, alongside this broader range."
+    },
+    "employment_type": "full_time",
+    "hours_per_week": 35,
+    "shift": "Branch schedule; possible evenings/weekends",
+    "work_arrangement": "on_site",
+    "posted_date": "2026-10-27",
+    "closing_date": "2026-12-05",
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://jobs.citizensbank.com/job/warwick/citizens-teller/288/102526214704",
+    "checked_on": "2026-11-12"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "fedex",
+    "requisition_id": "P25-95077-92",
+    "title": "Seasonal Package Handler - Part Time",
+    "city": "Johnston",
+    "state": "RI",
+    "address": "29 Green Earth Way",
+    "skill_level": "beginner_requirements",
+    "requirements": "Physical loading, unloading and sorting. No minimum experience duration stated; confirm all application requirements.",
+    "pay": {
+     "min": 19,
+     "max": 20.5,
+     "currency": "USD",
+     "period": "hour",
+     "note": "Posting says wages start at $19; weekly pay."
+    },
+    "employment_type": "seasonal_part_time",
+    "hours_per_week": null,
+    "shift": "Early morning only; shifts generally 3–6 hours",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://careers.fedex.com/package-handler-part-time-warehouse-like/job/P25-95077-92",
+    "checked_on": "2026-11-12",
+    "hiring_urgency": "Employer explicitly advertises immediate openings; hiring speed not guaranteed."
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Machine Learning Tracking Engineer",
+    "2",
+    "AI software / engineering",
+    "Waltham, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$191,000—$254,000 USD",
+    "Master's, PhD, or 2–3+ years of professional experience in machine learning, especially model deployment",
+    "",
+    "2026-09-24T20:39:07-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5248869007?gh_jid=5248869007",
+    "Doctoral background mentioned; check required versus preferred; Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Senior Machine Learning Tracking Engineer",
+    "3",
+    "AI software / engineering",
+    "Waltham, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$220,000—$292,000 USD",
+    "Master's, PhD, or 2–3+ years of professional experience in machine learning, especially model deployment",
+    "",
+    "2026-11-01T19:43:27-05:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5274649007?gh_jid=5274649007",
+    "Doctoral background mentioned; check required versus preferred; Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Senior Software Engineer, AI Platform",
+    "3",
+    "AI infrastructure / MLOps",
+    "Boston, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$191,000—$254,000 USD",
+    "Senior/lead title; editorial level mapping",
+    "",
+    "2026-07-13T17:34:37-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5185972007?gh_jid=5185972007",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Software Engineer, AI Platform",
+    "U",
+    "AI infrastructure / MLOps",
+    "Boston, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$167,000—$222,000 USD",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-08-12T17:51:37-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5210930007?gh_jid=5210930007",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Senior Full-Stack Engineer, Annotation Platform ",
+    "3",
+    "AI training / evaluation / data work",
+    "Toronto; Canada; United States; New York; Vancouver; Ottawa; Montreal",
+    2,
+    "Remote",
+    "Role posting",
+    "CA$215K – CA$295K • Offers Equity • Multiple Ranges",
+    "Senior/lead title; editorial level mapping",
+    "",
+    "2026-09-15T18:21:37.401+00:00",
+    "https://jobs.ashbyhq.com/cohere/7133d205-5421-4336-a8e2-6037b5f55073/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Machine Learning Tracking Engineer",
+    "2",
+    "AI software / engineering",
+    "Broomfield, Colorado, United States",
+    3,
+    "Not published",
+    "Role posting",
+    "$165,000—$219,000 USD",
+    "Master's, PhD, or 2–3+ years of professional experience in machine learning, especially model deployment",
+    "",
+    "2026-11-01T19:43:25-05:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5281225007?gh_jid=5281225007",
+    "Doctoral background mentioned; check required versus preferred; Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Scale AI",
+    "AI Product Manager (Coding/Multimodal)",
+    "2",
+    "AI product / program leadership",
+    "San Francisco, CA",
+    3,
+    "Not published",
+    "Role posting",
+    "$171,200—$214,000 USD",
+    "3 years of experience in product management, project management, product operations, consulting, technical account management, customer success, or a related role.",
+    "",
+    "2025-09-18T12:43:22-04:00",
+    "https://job-boards.greenhouse.io/scaleai/jobs/4609736005",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Senior Machine Learning Tracking Engineer",
+    "3",
+    "AI software / engineering",
+    "Broomfield, Colorado, United States",
+    3,
+    "Not published",
+    "Role posting",
+    "$190,000—$252,000 USD",
+    "Master's, PhD, or 2–3+ years of professional experience in machine learning, especially model deployment",
+    "",
+    "2026-10-24T19:32:55-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5274648007?gh_jid=5274648007",
+    "Doctoral background mentioned; check required versus preferred; Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Abnormal",
+    "Software Engineer 1 - Cloud Infrastructure",
+    4,
+    "1-2 years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "$122,400 — $176,000 (period: see posting)",
+    "Degree mentioned; required/preferred distinction is in source; License or certification mentioned; check mandatory requirements; Language proficiency requirement; see title and source",
+    "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
+    0,
+    "Not published / not normalized",
+    [
+     "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "Search Engine Evaluator - Marathi (India)",
+    0,
+    "No prior experience required",
+    "AI training & data evaluation",
+    "Mumbai; Nagpur; Pune; Maharashtra; New Delhi; Goa; Vadodara; Surat",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/rws/08656502-13c0-4cfa-826f-2a2b3976939d",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/08656502-13c0-4cfa-826f-2a2b3976939d"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "AI Data Specialist - French",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "Paris; Marseille; Lyon; Toulouse; Nantes; Montpellier; Strasbourg",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/rws/b1053c62-4efb-400b-b012-8e8113358b03",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/b1053c62-4efb-400b-b012-8e8113358b03"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "RWS TrainAI",
+    "AI Data Specialist - German",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "Berlin",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Temporary/Contract",
+    "",
+    "Country/language-specific project; task volume and working hours are not guaranteed.; License or certification mentioned; check mandatory requirements; Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/rws/22345c6a-896f-4cd5-9889-81428ff1c51f",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/rws/22345c6a-896f-4cd5-9889-81428ff1c51f"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Dandy",
+    "Customer Experience - Dental Lab Technician (French/English)",
+    4,
+    "2+ years experience stated",
+    "Customer service & technical support",
+    "Canada - Remote",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full time",
+    "CA$33 – CA$37 per hour (employer range; location/level conditions apply)",
+    "Language proficiency requirement; see title and source",
+    "https://jobs.ashbyhq.com/dandy/08d06608-ea0b-41ac-a47b-a6ca50b2cf94",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/dandy/08d06608-ea0b-41ac-a47b-a6ca50b2cf94"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Twilio",
+    "Personalized Support Engineer",
+    4,
+    "2+ years experience stated",
+    "Customer service & technical support",
+    "Remote - India",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Language proficiency requirement; see title and source",
+    "https://job-boards.greenhouse.io/twilio/jobs/8213730",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/twilio/jobs/8213730"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Abnormal",
+    "Sales Development Representative, Dutch Speaking",
+    4,
+    "6 months experience stated",
+    "Sales & business development",
+    "Remote - UK; Remote - Ireland",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Degree mentioned; required/preferred distinction is in source",
+    "https://abnormal.ai/careers/jobs/8035807003?gh_jid=8035807003",
+    0,
+    "Not published / not normalized",
+    [
+     "https://abnormal.ai/careers/jobs/8035807003?gh_jid=8035807003",
+     "https://abnormal.ai/careers/jobs/8036661003?gh_jid=8036661003"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Abnormal",
+    "Sales Development Representative, German Speaking",
+    4,
+    "6 months experience stated",
+    "Sales & business development",
+    "Remote - Ireland; Remote - UK",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Degree mentioned; required/preferred distinction is in source",
+    "https://abnormal.ai/careers/jobs/7999013003?gh_jid=7999013003",
+    0,
+    "Not published / not normalized",
+    [
+     "https://abnormal.ai/careers/jobs/7999013003?gh_jid=7999013003",
+     "https://abnormal.ai/careers/jobs/7998387003?gh_jid=7998387003"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Welo Global / Welo Data",
+    "English to Hebrew Linguist for UI, Marketing & Product Content",
+    4,
+    "2+ years translating with a translation degree (5+ without one)",
+    "Languages & localization",
+    "Tel Aviv, Israel; Remote - Europe; Remote; Remote, Worldwide",
+    "Global / worldwide wording",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Freelance-Remote",
+    "",
+    "Native Hebrew required",
+    "https://jobs.lever.co/weloglobal/04a4e887-6f2b-444e-9014-bb8ffb86de45",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/weloglobal/04a4e887-6f2b-444e-9014-bb8ffb86de45"
+    ]
+   ]
   }
  ]
 }

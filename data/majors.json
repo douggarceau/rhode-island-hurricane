@@ -636,33 +636,6 @@
   },
   {
    "employer_id": "citizens",
-   "requisition_id": "50088",
-   "title": "Citizens Teller",
-   "city": "Warwick",
-   "state": "RI",
-   "address": "2574 West Shore Road",
-   "skill_level": "early_career_one_year",
-   "requirements": "High-school diploma/GED; at least one year of customer experience and six months processing payments. Video assessment follows application.",
-   "pay": {
-    "min": 20.67,
-    "max": 25.48,
-    "currency": "USD",
-    "period": "hour",
-    "note": "Posting advertises starting pay of $21/hour and up, alongside this broader range."
-   },
-   "employment_type": "full_time",
-   "hours_per_week": 35,
-   "shift": "Branch schedule; possible evenings/weekends",
-   "work_arrangement": "on_site",
-   "posted_date": "2026-10-27",
-   "closing_date": "2026-12-05",
-   "status": "official_listing_available",
-   "application_instructions": "Open the official listing and use its Apply link.",
-   "source_url": "https://jobs.citizensbank.com/job/warwick/citizens-teller/288/102526214704",
-   "checked_on": "2026-11-12"
-  },
-  {
-   "employer_id": "citizens",
    "requisition_id": "50073",
    "title": "Citizens Teller",
    "city": "East Greenwich",
@@ -854,34 +827,6 @@
    "checked_on": "2026-11-12",
    "employer_stated_openings": 4,
    "openings_caveat": "Employer's displayed count; not independently confirmed remaining vacancies."
-  },
-  {
-   "employer_id": "fedex",
-   "requisition_id": "P25-95077-92",
-   "title": "Seasonal Package Handler - Part Time",
-   "city": "Johnston",
-   "state": "RI",
-   "address": "29 Green Earth Way",
-   "skill_level": "beginner_requirements",
-   "requirements": "Physical loading, unloading and sorting. No minimum experience duration stated; confirm all application requirements.",
-   "pay": {
-    "min": 19,
-    "max": 20.5,
-    "currency": "USD",
-    "period": "hour",
-    "note": "Posting says wages start at $19; weekly pay."
-   },
-   "employment_type": "seasonal_part_time",
-   "hours_per_week": null,
-   "shift": "Early morning only; shifts generally 3–6 hours",
-   "work_arrangement": "on_site",
-   "posted_date": null,
-   "closing_date": null,
-   "status": "official_listing_available",
-   "application_instructions": "Open the official listing and use its Apply link.",
-   "source_url": "https://careers.fedex.com/package-handler-part-time-warehouse-like/job/P25-95077-92",
-   "checked_on": "2026-11-12",
-   "hiring_urgency": "Employer explicitly advertises immediate openings; hiring speed not guaranteed."
   }
  ],
  "pending_listings": [
@@ -939,8 +884,8 @@
   "excluded_listings": 5
  },
  "listing_check": {
-  "date": "2026-12-03",
-  "removed": 3,
+  "date": "2026-12-04",
+  "removed": 2,
   "unverified": 0,
   "held": false
  }
