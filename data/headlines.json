@@ -167,6 +167,26 @@
    "town": "Statewide",
    "date": "2026-12-05",
    "rank": 1
+  },
+  {
+   "h": "A 2.7-trillion-parameter giant, a crash-test model and DeepSeek's U-turn",
+   "sum": "MiniMax, Mistral and Google all shipped new AI models on Wednesday, while DeepSeek said its best ones may stop being open.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=tech-ai-model-week-minimax-m4-crashtral-medgemma-deepseek-2026-12-05",
+   "story": "tech-ai-model-week-minimax-m4-crashtral-medgemma-deepseek-2026-12-05",
+   "town": "National",
+   "date": "2026-12-05",
+   "rank": 3
+  },
+  {
+   "h": "Brad Bird's 30-year noir passion project finally hits Netflix",
+   "sum": "Ray Gunn, with Sam Rockwell, Scarlett Johansson and Tom Waits voicing a retro-future detective story, premieres December 18.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-05",
+   "story": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-05",
+   "town": "National",
+   "date": "2026-12-05",
+   "rank": 3
   }
  ]
 }
