@@ -4989,6 +4989,286 @@
      "https://jobs.lever.co/weloglobal/04a4e887-6f2b-444e-9014-bb8ffb86de45"
     ]
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "citizens",
+    "requisition_id": "50073",
+    "title": "Citizens Teller",
+    "city": "East Greenwich",
+    "state": "RI",
+    "address": "821 Main Street",
+    "skill_level": "early_career_one_year",
+    "requirements": "High-school diploma/GED; at least one year of customer experience and six months processing payments. Video assessment follows application.",
+    "pay": {
+     "min": 20.67,
+     "max": 25.48,
+     "currency": "USD",
+     "period": "hour",
+     "note": "Posting advertises starting pay of $21/hour and up, alongside this broader range."
+    },
+    "employment_type": "full_time",
+    "hours_per_week": 30,
+    "shift": "Branch schedule; possible evenings/weekends",
+    "work_arrangement": "on_site",
+    "posted_date": "2026-10-26",
+    "closing_date": "2026-12-05",
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://jobs.citizensbank.com/job/east-greenwich/citizens-teller/288/102482726592",
+    "checked_on": "2026-11-12",
+    "quality_flags": [
+     "employer_labels_full_time_at_30_hours"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "file": "techjobs.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "rank": 10,
+    "employer": "Brown University Health",
+    "title": "Service Desk Analyst",
+    "location": "Providence — 15 LaSalle Square",
+    "experience": "2 years required; a later-step option, not a zero-experience role",
+    "pay": "Published range $19.97–$32.96; job-board listing specifies hourly",
+    "education": "High-school equivalent plus computer/network knowledge.",
+    "work": "Log and resolve first-line systems and application problems.",
+    "conditions": "Full time; employer lists Monday–Friday 9 a.m.–5:30 p.m.; driving not required.",
+    "verification": "Employer job detail accessible; posted October 27, 2026.",
+    "url": "https://jobs.brownhealth.org/search/jobdetails/service-desk-analyst/70fa1857-caec-4848-b6f0-d017d8f60e94",
+    "job_id": "JR-115343",
+    "status": "verified"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": [
+    "Citizens",
+    "Principal Security Engineer - AI Data & Browser Protection",
+    "4",
+    "AI safety / security / governance",
+    "Pittsburgh, PA, United States; Franklin, Tennessee, United States; Boston, Massachusetts, United States; Irving, Texas, United States; Phoenix, Arizona, United States; Johnston, Rhode Island, United States; Cleveland, Ohio, United States",
+    0,
+    "Not published",
+    "Role posting",
+    "$150,000 to $190,000 per year",
+    "Staff/principal/founding title; editorial level mapping",
+    "",
+    "2026-08-07",
+    "https://jobs.citizensbank.com/job/pittsburgh/principal-security-engineer-ai-data-and-browser-protection/288/98893463680",
+    "",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Workday: posting removed",
+   "item": [
+    "CVS Health",
+    "Senior Product Manager — Conversational AI for Care Navigation",
+    "3",
+    "AI product / program leadership",
+    "MA - Work from home; Work At Home-Arizona; Work At Home-New York; Work At Home-Texas; Work At Home-Georgia; Work At Home-Illinois; Work At Home-Florida; Work At Home-Colorado; Work At Home-Pennsylvania; Work At Home-Connecticut",
+    1,
+    "Remote / office options; inspect source",
+    "Role posting",
+    "$130,295.00 - $260,590.00",
+    "· 7+ years of product management experience shipping consumer mobile products or healthcare products.",
+    "2026-12-05",
+    "2026-11-09",
+    "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MA---Work-from-home/Senior-Product-Manager---Conversational-AI-for-Care-Navigation_R1067847",
+    "",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Forward Deployed Engineer, Agentic Platform",
+    "U",
+    "Applied AI / customer solutions",
+    "United States; New Jersey; Boston; Canada; New York; Washington, DC; Ottawa; Toronto; Montreal",
+    1,
+    "Remote",
+    "Role posting",
+    "CA$175K – CA$385K • Offers Equity • Multiple Ranges",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-09-01T23:06:28.297+00:00",
+    "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Baseten",
+    "Product Manager, Inference Experience",
+    "U",
+    "AI product / program leadership",
+    "San Francisco; New York",
+    3,
+    "Hybrid",
+    "Role posting",
+    "$200K – $400K • Offers Equity",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-11-11T18:24:10.203+00:00",
+    "https://jobs.ashbyhq.com/baseten/8c49e4ee-615d-4ef8-a189-8c9da532e33a/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Human Interest",
+    "Account Executive - Great Plains",
+    4,
+    "2 years experience stated",
+    "Sales & business development",
+    "United States, Remote",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 77,500 base; USD 150,000–155,000 stated OTE; variable pay is not guaranteed",
+    "Sales incentives / OTE mentioned; do not treat OTE as guaranteed base pay; Contract / freelance wording in posting; confirm engagement terms",
+    "https://job-boards.greenhouse.io/humaninterest/jobs/8037721",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/humaninterest/jobs/8037721"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Email Marketing Specialist",
+    4,
+    "2+ years experience stated",
+    "Writing, marketing & design",
+    "United States",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Assessment / qualification screening mentioned",
+    "https://apply.workable.com/pavago/j/CB0008C183/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/CB0008C183/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Accountant | Accounts Receivable, Accounts Payable & Commissions",
+    4,
+    "2 years experience stated",
+    "Finance, billing & compliance",
+    "Mexico; Colombia; Argentina; Peru; Costa Rica; Chile; South Africa; Dominican Republic; Jamaica",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "License or certification mentioned; check mandatory requirements; Sales incentives / OTE mentioned; do not treat OTE as guaranteed base pay",
+    "https://apply.workable.com/pavago/j/FD3881950E/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/FD3881950E/",
+     "https://apply.workable.com/pavago/j/1A8EAB542A/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Machine Learning Engineer",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - India",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://www.coinbase.com/careers/positions/7985187?gh_jid=7985187",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/7985187?gh_jid=7985187"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Digital Marketing Fulfillment Specialist",
+    4,
+    "2+ years experience stated",
+    "Writing, marketing & design",
+    "Pakistan",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://apply.workable.com/pavago/j/27017061AA/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/27017061AA/"
+    ]
+   ]
   }
  ]
 }

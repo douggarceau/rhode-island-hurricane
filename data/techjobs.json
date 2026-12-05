@@ -108,21 +108,6 @@
    "status": "verified"
   },
   {
-   "rank": 10,
-   "employer": "Brown University Health",
-   "title": "Service Desk Analyst",
-   "location": "Providence — 15 LaSalle Square",
-   "experience": "2 years required; a later-step option, not a zero-experience role",
-   "pay": "Published range $19.97–$32.96; job-board listing specifies hourly",
-   "education": "High-school equivalent plus computer/network knowledge.",
-   "work": "Log and resolve first-line systems and application problems.",
-   "conditions": "Full time; employer lists Monday–Friday 9 a.m.–5:30 p.m.; driving not required.",
-   "verification": "Employer job detail accessible; posted October 27, 2026.",
-   "url": "https://jobs.brownhealth.org/search/jobdetails/service-desk-analyst/70fa1857-caec-4848-b6f0-d017d8f60e94",
-   "job_id": "JR-115343",
-   "status": "verified"
-  },
-  {
    "rank": 11,
    "employer": "ActioNet",
    "title": "Help Desk Support (Technical Support Specialist)",
@@ -157,8 +142,8 @@
   }
  ],
  "listing_check": {
-  "date": "2026-12-04",
-  "removed": 0,
+  "date": "2026-12-05",
+  "removed": 1,
   "unverified": 2,
   "held": false
  }
