@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T07:30:00-05:00",
+ "asof": "2026-12-05T07:30:00-05:00",
  "items": [
   {
    "h": "A Library Bazaar With Santa, a Grinch and 30 Vendors",
@@ -70,15 +70,6 @@
    "town": "Newport",
    "date": "2026-12-01",
    "rank": 5
-  },
-  {
-   "h": "I-295 South Traffic Shifts Right Over the Pawtuxet Bridge in Warwick",
-   "sum": "Starting Friday, Dec. 4 at 9 p.m., all travel lanes move right over the Pawtuxet River bridge before Exit 1A.",
-   "outlet": "RI.gov",
-   "url": "https://www.ri.gov/press/view/51748",
-   "town": "Warwick",
-   "date": "2026-11-27",
-   "rank": 6
   },
   {
    "h": "A Bus-On-Shoulder Lane Opens on Route 146 Monday",
@@ -166,6 +157,16 @@
    "town": "National",
    "date": "2026-12-03",
    "rank": 3
+  },
+  {
+   "h": "Today and Tonight: Cirque at PPAC, Messiah at All Saints and the Strand",
+   "sum": "The day's picks for Saturday, Dec. 5, from the venue listings.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-05",
+   "story": "today-and-tonight-2026-12-05",
+   "town": "Statewide",
+   "date": "2026-12-05",
+   "rank": 1
   }
  ]
 }
