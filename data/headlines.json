@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05T07:30:00-05:00",
+ "asof": "2026-12-06T07:30:00-05:00",
  "items": [
   {
    "h": "Very Merry Dickens Carolers Sing a Cappella in Island Cemetery",
@@ -147,6 +147,16 @@
    "town": "National",
    "date": "2026-12-05",
    "rank": 3
+  },
+  {
+   "h": "Rhode Island Today and Tonight: Cirque, Cabaret and a Sunday Messiah",
+   "sum": "Eight verified listings for Sunday, Dec. 6, from PPAC to Newport and Woonsocket.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-06",
+   "story": "today-and-tonight-2026-12-06",
+   "town": "Statewide",
+   "date": "2026-12-06",
+   "rank": 1
   }
  ]
 }
