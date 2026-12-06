@@ -2,16 +2,6 @@
  "asof": "2026-12-05T07:30:00-05:00",
  "items": [
   {
-   "h": "A Library Bazaar With Santa, a Grinch and 30 Vendors",
-   "sum": "The North Providence Library holiday bazaar runs Saturday, Dec. 5, from 9 a.m. to 3 p.m.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=north-providence-library-holiday-bazaar-2026-12-05",
-   "story": "north-providence-library-holiday-bazaar-2026-12-05",
-   "town": "North Providence",
-   "date": "2026-11-29",
-   "rank": 5
-  },
-  {
    "h": "Very Merry Dickens Carolers Sing a Cappella in Island Cemetery",
    "sum": "Professional singers perform Christmas music in four-part harmony on Sunday, Dec. 13, in Newport.",
    "outlet": "Rhode Island Hurricane",
@@ -42,32 +32,12 @@
    "rank": 5
   },
   {
-   "h": "Cliff Booth Is Back, and This Time Fincher Is Driving",
-   "sum": "Brad Pitt's stuntman returns in a Tarantino-written, Fincher-directed sequel now in an IMAX-only run before it hits Netflix on Dec. 23.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=nat-cliff-booth-fincher-imax-netflix-dec-23-2026-12-01",
-   "story": "nat-cliff-booth-fincher-imax-netflix-dec-23-2026-12-01",
-   "town": "National",
-   "date": "2026-12-01",
-   "rank": 3
-  },
-  {
    "h": "Scrooge Haunts the Stadium Theatre Through Dec. 20",
    "sum": "A Christmas Carol runs at the Stadium Theatre in Woonsocket on weekends and several weeknights from Dec. 11.",
    "outlet": "Rhode Island Hurricane",
    "url": "?story=stadium-theatre-christmas-carol-woonsocket-2026-12-11",
    "story": "stadium-theatre-christmas-carol-woonsocket-2026-12-11",
    "town": "Woonsocket",
-   "date": "2026-12-01",
-   "rank": 5
-  },
-  {
-   "h": "Bowen's Wharf Lights Its Holiday Tree Dec. 5",
-   "sum": "Newport's 56th annual tree lighting starts at 12:30 p.m. with the tree lit at 6 p.m. Admission is no charge.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=bowens-wharf-tree-lighting-newport-2026-12-05",
-   "story": "bowens-wharf-tree-lighting-newport-2026-12-05",
-   "town": "Newport",
    "date": "2026-12-01",
    "rank": 5
   },
@@ -157,16 +127,6 @@
    "town": "National",
    "date": "2026-12-03",
    "rank": 3
-  },
-  {
-   "h": "Today and Tonight: Cirque at PPAC, Messiah at All Saints and the Strand",
-   "sum": "The day's picks for Saturday, Dec. 5, from the venue listings.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=today-and-tonight-2026-12-05",
-   "story": "today-and-tonight-2026-12-05",
-   "town": "Statewide",
-   "date": "2026-12-05",
-   "rank": 1
   },
   {
    "h": "A 2.7-trillion-parameter giant, a crash-test model and DeepSeek's U-turn",
