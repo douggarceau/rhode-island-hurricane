@@ -5269,6 +5269,35 @@
      "https://apply.workable.com/pavago/j/27017061AA/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "electric_boat",
+    "requisition_id": "2026-21520",
+    "title": "Steel Cutting & Forming Mechanic Entry Level & Skilled",
+    "city": "North Kingstown",
+    "state": "RI",
+    "address": "Quonset Point",
+    "skill_level": "entry_training",
+    "requirements": "High-school diploma/GED satisfies education route; alternative is two years related technical experience. All-shift availability and own basic hand tools required. Experience not required; basic blueprint reading, math and measurement skills are required.",
+    "pay": null,
+    "employment_type": "full_time",
+    "hours_per_week": null,
+    "shift": "Second/third shifts advertised; source also requires all-shift availability",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://www.gd.com/careers/steel-cutting-forming-mechanic-entry-level-skilled-north-kingstown-ri-us-2026-21520-eb-opportunity/",
+    "checked_on": "2026-11-12",
+    "employer_stated_openings": 20,
+    "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
+   }
   }
  ]
 }
