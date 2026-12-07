@@ -1,26 +1,6 @@
 {
- "asof": "2026-12-06T07:30:00-05:00",
+ "asof": "2026-12-07T07:40:00-05:00",
  "items": [
-  {
-   "h": "Very Merry Dickens Carolers Sing a Cappella in Island Cemetery",
-   "sum": "Professional singers perform Christmas music in four-part harmony on Sunday, Dec. 13, in Newport.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=very-merry-dickens-carolers-island-cemetery-2026-12-13",
-   "story": "very-merry-dickens-carolers-island-cemetery-2026-12-13",
-   "town": "Newport",
-   "date": "2026-11-29",
-   "rank": 5
-  },
-  {
-   "h": "Christmas With the Celts Comes to the Greenwich Odeum",
-   "sum": "The touring Irish holiday show plays East Greenwich on Sunday, Dec. 20, from 7 to 9 p.m.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=christmas-with-the-celts-greenwich-odeum-2026-12-20",
-   "story": "christmas-with-the-celts-greenwich-odeum-2026-12-20",
-   "town": "East Greenwich",
-   "date": "2026-11-29",
-   "rank": 5
-  },
   {
    "h": "Trinity Rep's A Christmas Carol Marks 50 Years",
    "sum": "Trinity Rep's holiday classic runs at the Dowling Theater in Providence through Dec. 31.",
@@ -57,7 +37,7 @@
    "url": "?story=greenwich-odeum-december-2026-del-fuegos-little-feat",
    "story": "greenwich-odeum-december-2026-del-fuegos-little-feat",
    "town": "East Greenwich",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "rank": 2,
    "lead": true
   },
@@ -156,6 +136,24 @@
    "town": "National",
    "date": "2026-12-06",
    "rank": 3
+  },
+  {
+   "h": "Cherry Poppin' Daddies Hit Cranston's Historic Park Theatre Friday",
+   "sum": "A Friday rock bill at the Historic Park Theatre & Event Center, per Songkick listings.",
+   "outlet": "Songkick",
+   "url": "https://www.songkick.com/metro-areas/5274-us-providence/genre/rock",
+   "town": "Cranston",
+   "date": "2026-12-07",
+   "rank": 4
+  },
+  {
+   "h": "Bon Jovi and Poison Tribute Hits the Stadium Theatre on Jan. 9",
+   "sum": "The tribute show is listed for 8 to 10 p.m. at the Woonsocket venue, per Visit Rhode Island.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/bon-jovi-and-poison-tribute/112815/",
+   "town": "Woonsocket",
+   "date": "2026-12-07",
+   "rank": 4
   }
  ]
 }
