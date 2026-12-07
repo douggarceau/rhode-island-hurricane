@@ -710,3 +710,6 @@
 #pubs27 a{display:block;padding:11px 14px;border-radius:8px;color:var(--tx0,#fff)!important;font:600 14px/1.2 var(--f-tx,Geist,system-ui,sans-serif);text-decoration:none!important}
 #pubs27 a+a{border-top:1px solid rgba(255,255,255,.07)}
 #pubs27 a:hover,#pubs27 a:focus-visible{background:rgba(255,255,255,.07);color:#fff!important}
+
+/* Masthead name in cream (Dec 7, 2026) */
+:root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7) .wm27 .n{background:none!important;color:#F3E9D2!important;-webkit-text-fill-color:#F3E9D2!important}
