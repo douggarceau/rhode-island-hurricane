@@ -154,6 +154,16 @@
    "town": "Woonsocket",
    "date": "2026-12-07",
    "rank": 4
+  },
+  {
+   "h": "AI cracked a corner of encryption, and rival labs agree: upgrade now",
+   "sum": "Anthropic's unreleased models found a theoretical attack on lattice math, and OpenAI, Google and the NSA are pushing a faster move to post-quantum encryption.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
+   "story": "tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
+   "town": "National",
+   "date": "2026-12-07",
+   "rank": 3
   }
  ]
 }
