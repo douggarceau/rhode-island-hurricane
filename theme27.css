@@ -702,3 +702,11 @@
 @keyframes donglow{0%,90%,100%{filter:none;box-shadow:none}94%{filter:brightness(1.35);box-shadow:0 0 14px 4px rgba(255,80,80,.75),0 0 30px 10px rgba(255,80,80,.35)}}
 :root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) #nav a.nb27.don27{animation:donglow 20s ease-in-out infinite!important}
 @media (prefers-reduced-motion:reduce){:root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) #nav a.nb27.don27{animation:none!important}}
+
+/* Other Publications menu */
+@media (max-width:899px){:root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) #nav:not(.open27) .nb27[data-k="pubs"]{display:none!important}}
+#pubs27{max-width:420px;margin:-10px auto 16px;padding:6px;border:1px solid var(--ln,rgba(255,255,255,.14));border-radius:12px;background:rgba(14,16,20,.94);position:relative;z-index:79}
+#pubs27[hidden]{display:none!important}
+#pubs27 a{display:block;padding:11px 14px;border-radius:8px;color:var(--tx0,#fff)!important;font:600 14px/1.2 var(--f-tx,Geist,system-ui,sans-serif);text-decoration:none!important}
+#pubs27 a+a{border-top:1px solid rgba(255,255,255,.07)}
+#pubs27 a:hover,#pubs27 a:focus-visible{background:rgba(255,255,255,.07);color:#fff!important}

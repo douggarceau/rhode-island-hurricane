@@ -291,3 +291,14 @@ addEventListener('popstate',()=>{const was=inRead,s=lastRead;if(!was||!s)return;
 /* Business Directory: a small link in the top strip that opens the directory */
 (()=>{const add=()=>{const bar=document.querySelector('.clsbar.top');if(!bar||bar.querySelector('.biz27'))return;const a=document.createElement('a');a.className='biz27';a.href='#';a.textContent='Business Directory';a.addEventListener('click',e=>{e.preventDefault();const d=document.querySelector('button[data-dir]')||document.getElementById('dirNb');if(d)d.click()});const u=bar.querySelector('.upd27');bar.insertBefore(a,u||null)};
 new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});add()})();
+
+/* Other Publications: a small menu of the sister sites (the current site is left out). Opens each in a new tab. */
+(function(){var P=[['Jamestown Island News','jamestownislandnews.com'],['Rhode Island Hurricane','rhodeislandhurricane.com'],['New York City Scream','newyorkcityscream.com'],['The Boston Rambler','thebostonrambler.com'],['The Guitar Doug Report (Seattle)','seattlesinner.com'],['DougGarceau.com','douggarceau.com']];
+var h=location.hostname.replace(/^www\./,'');
+function add(){var n=document.getElementById('nav');if(!n||!n.querySelector('.more27')||n.querySelector('.pubs27b'))return;
+ var d=document.getElementById('pubs27');if(!d){d=document.createElement('div');d.id='pubs27';d.hidden=true;d.setAttribute('aria-label','Other Publications');
+  d.innerHTML=P.filter(function(p){return p[1]!==h}).map(function(p){return '<a href="https://'+p[1]+'/" target="_blank" rel="noopener">'+p[0]+'</a>'}).join('');n.after(d)}
+ var b=document.createElement('button');b.type='button';b.className='nb27 pubs27b';b.dataset.k='pubs';b.textContent='Other Publications';b.style.order=48;b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','pubs27');
+ b.onclick=function(){d.hidden=!d.hidden;b.setAttribute('aria-expanded',String(!d.hidden))};n.appendChild(b)}
+add();new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('click',function(e){var d=document.getElementById('pubs27');if(d&&!d.hidden&&!e.target.closest('#pubs27,.pubs27b')){d.hidden=true;var b=document.querySelector('.pubs27b');if(b)b.setAttribute('aria-expanded','false')}})})();
