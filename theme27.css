@@ -713,3 +713,6 @@
 
 /* Masthead name in cream (Dec 7, 2026) */
 :root[data-t27]:not(#c0):not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):not(#c7):not(#c8):not(#c9):not(#c10):not(#c11):not(#c12):not(#c13):not(#c14):not(#c15) .wm27 .n,:root[data-t27]:not(#c0):not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):not(#c7):not(#c8):not(#c9):not(#c10):not(#c11):not(#c12):not(#c13):not(#c14):not(#c15) .wm27 .n b{background:none!important;color:#F3E9D2!important;-webkit-text-fill-color:#F3E9D2!important}
+
+/* Side rail event cards: plain white text, no color coding */
+:root:not(#c0):not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):not(#c7):not(#c8):not(#c9):not(#c10):not(#c11):not(#c12):not(#c13):not(#c14):not(#c15) #rails27 .t27ev .w,:root:not(#c0):not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):not(#c7):not(#c8):not(#c9):not(#c10):not(#c11):not(#c12):not(#c13):not(#c14):not(#c15) #rails27 .t27ev .w *{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border-left-color:#FFFFFF!important}
