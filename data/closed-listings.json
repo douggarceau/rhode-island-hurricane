@@ -5298,6 +5298,306 @@
     "employer_stated_openings": 20,
     "openings_caveat": "Employer-stated requisition headcount; not independently confirmed remaining vacancies."
    }
+  },
+  {
+   "date": "2026-12-07",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "CarGurus Early Careers",
+    "Finance AI Solutions Intern",
+    "1",
+    "Applied AI / customer solutions",
+    "Boston, Massachusetts, United States",
+    1,
+    "Hybrid",
+    "Internship",
+    "USD 25/hour (posting also contains conflicting annual-pay boilerplate; confirm with employer)",
+    "Early-career designation in employer title",
+    "",
+    "2026-09-30T16:57:15-04:00",
+    "https://job-boards.greenhouse.io/ecjobb/jobs/8231798",
+    "Student enrollment / degree timing mentioned",
+    "Internship"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Machine Learning Intern/Co-op  (Winter 2027)",
+    "1",
+    "AI software / engineering",
+    "Canada; Europe; United States; United Kingdom",
+    2,
+    "Remote",
+    "Internship",
+    "",
+    "Employer identifies a student co-op",
+    "",
+    "2026-05-13T17:16:14.014+00:00",
+    "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b/application",
+    "Student enrollment / degree timing mentioned",
+    "Co-op"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Research Internship (Winter 2027)",
+    "1",
+    "AI research / machine learning",
+    "Canada; San Francisco; Europe; London; United States; United Kingdom; Toronto; Montreal",
+    2,
+    "Remote",
+    "Internship",
+    "",
+    "Early-career designation in employer title",
+    "",
+    "2026-05-01T20:26:46.572+00:00",
+    "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785/application",
+    "Doctoral background mentioned; check required versus preferred",
+    "Intern"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Snorkel AI",
+    "Senior Engineering Manager, Federal & Regulated Infrastructure",
+    "5",
+    "AI infrastructure / MLOps",
+    "San Francisco, CA (Hybrid); United States (Remote)",
+    2,
+    "Remote",
+    "Role posting",
+    "$215,000 - $315,000; $210,000—$315,000 USD",
+    "6+ years of experience in software engineering, with strong hands-on technical depth",
+    "",
+    "2026-10-20T01:05:03-04:00",
+    "https://job-boards.greenhouse.io/snorkelai/jobs/6229274004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Machine Learning Intern/Co-op  (Winter 2027)",
+    2,
+    "Internship — student / program eligibility applies",
+    "Software, IT & quality assurance",
+    "Canada; Europe; United States; United Kingdom",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Intern",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Research Internship (Winter 2027)",
+    2,
+    "Internship — student / program eligibility applies",
+    "Software, IT & quality assurance",
+    "Canada; San Francisco; Europe; London; United States; United Kingdom; Toronto; Montreal",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Intern",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Advanced study mentioned; check program requirements",
+    "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Keeper Security",
+    "Partner Enablement Specialist",
+    4,
+    "1+ years experience stated",
+    "Administration, data entry & operations",
+    "Remote, US",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Degree mentioned; required/preferred distinction is in source; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://job-boards.greenhouse.io/keepersecurity/jobs/4486563009",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/keepersecurity/jobs/4486563009"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Tremendous",
+    "Operations Analyst",
+    4,
+    "2 years experience stated",
+    "Administration, data entry & operations",
+    "Remote; Canada; United States",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full time",
+    "$95K – $105K • Offers Equity (employer range; location/level conditions apply)",
+    "",
+    "https://jobs.ashbyhq.com/Tremendous/600678fd-f6fd-410b-8f4d-98391573a0ac",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/Tremendous/600678fd-f6fd-410b-8f4d-98391573a0ac"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Instacart",
+    "Bilingual Customer Experience T3 Specialist (Spanish)",
+    4,
+    "1+ years experience stated",
+    "Customer service & technical support",
+    "United States - Remote",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Language proficiency requirement; see title and source",
+    "https://instacart.careers/job/?gh_jid=8336857",
+    0,
+    "Not published / not normalized",
+    [
+     "https://instacart.careers/job/?gh_jid=8336857"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Software Engineer-1, Money Movement",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 152,405–179,300 annual base; equity/bonus separate",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Contract / freelance wording in posting; confirm engagement terms",
+    "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Included Health",
+    "Associate HR Business Partner - Care",
+    4,
+    "2+ years experience stated",
+    "HR & recruiting",
+    "Remote",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full-Time",
+    "$74,640 – $94,000 per year",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Degree mentioned; required/preferred distinction is in source; License or certification mentioned; check mandatory requirements",
+    "https://jobs.lever.co/includedhealth/3206a474-5af5-4d47-bd08-87c1f901213f",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/includedhealth/3206a474-5af5-4d47-bd08-87c1f901213f"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Included Health",
+    "Virtual Care Advocate, Tier 1 (January Cohort)",
+    4,
+    "2+ years experience stated",
+    "Healthcare administration & support",
+    "Remote",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Contractor",
+    "$21 per hour",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://jobs.lever.co/includedhealth/cb2f7fbe-ae60-44c1-ba44-1f1e117532ac",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/includedhealth/cb2f7fbe-ae60-44c1-ba44-1f1e117532ac"
+    ]
+   ]
   }
  ]
 }
