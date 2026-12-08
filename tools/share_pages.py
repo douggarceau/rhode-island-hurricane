@@ -114,58 +114,62 @@ def _art(x, coast):
     return None
 
 
+_BG = None
+def _bg():
+    """Navy radial background, same as the site's page background."""
+    global _BG
+    if _BG is None:
+        W, H = 1200, 630
+        _BG = Image.new('RGB', (W, H)); px = _BG.load()
+        for yy in range(H):
+            for xx in range(W):
+                dx = (xx - W / 2) / (W * 1.2); dy = yy / (H * 0.6)
+                t = min(1.0, (dx * dx + dy * dy) ** 0.5 / 0.55)
+                px[xx, yy] = (int(18 - 8 * t), int(48 - 28 * t), int(92 - 52 * t))
+    return _BG
+
+
 def card(x, out):
-    from PIL import ImageChops, ImageFilter, ImageEnhance
+    """Share picture: the site's own masthead, navy background and Playfair headline. No labels, no slogans."""
     W, H = 1200, 630
-    coast = os.path.exists(os.path.join(ROOT, 'img', 'posters', 'wharf.jpg')) and ('jamestown' in SITE or 'hurricane' in SITE)
-    ap = _art(x, coast)
-    if ap:
-        bg = Image.open(ap).convert('RGB')
-        r = max(W / bg.width, H / bg.height); bg = bg.resize((int(bg.width * r) + 1, int(bg.height * r) + 1), Image.LANCZOS)
-        bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
-        bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(2))).enhance(0.55)
-    else:
-        bg = Image.new('RGB', (W, H), NAVY)
-    sh = Image.new('L', (W, H), 0); sd = ImageDraw.Draw(sh)
-    for yy in range(H):
-        a = int(70 + 150 * abs(yy - H * 0.55) / H)
-        sd.line([(0, yy), (W, yy)], fill=min(200, a))
-    im = Image.composite(Image.new('RGB', (W, H), (8, 6, 14)), bg, sh)
-    glow = Image.new('RGB', (W, H), (0, 0, 0)); gd = ImageDraw.Draw(glow)
-    gd.ellipse((W * 0.15, H * 0.2, W * 0.85, H * 1.1), fill=(90, 50, 10)); glow = glow.filter(ImageFilter.GaussianBlur(120))
-    im = ImageChops.add(im, glow)
+    im = _bg().copy()
+    mh = Image.open(os.path.join(ROOT, 'img', 'mast-2027.png')).convert('RGB')
+    mw = 640; mh = mh.resize((mw, int(mh.height * mw / mh.width)), Image.LANCZOS)
+    im.paste(mh, ((W - mw) // 2, 34))
     d = ImageDraw.Draw(im)
-    mh = Image.open(MASTHEAD).convert('RGBA')
-    mw = 420; mh = mh.resize((mw, int(mh.height * mw / mh.width)), Image.LANCZOS)
-    im.paste(mh, ((W - mw) // 2, 30), mh)
-    top = 30 + mh.height + 22
-    lab = font(['DejaVuSans-Bold.ttf'], 22)
-    t = LABEL.get(x.get('topic'), DEFLABEL).upper()
-    tw = d.textlength(t, font=lab)
-    d.rounded_rectangle(((W - tw) / 2 - 16, top - 6, (W + tw) / 2 + 16, top + 30), 6, fill=GOLD)
-    d.text(((W - tw) / 2, top - 1), t, font=lab, fill=(30, 18, 0))
-    top += 54
-    hf = os.path.join(ROOT, 'fonts', 'ep-abril.woff')
-    for size in range(84, 34, -2):
-        try: f = ImageFont.truetype(hf, size)
-        except Exception: f = font(['DejaVuSerif-Bold.ttf'], size)
-        lines = wrap(d, x['title'], f, W - 120)
-        lh = int(size * 1.12)
-        if len(lines) <= 4 and top + lh * len(lines) <= H - 50:
+    top = 34 + mh.height + 36
+    pf = os.path.join(ROOT, 'tools', 'fonts', 'PlayfairDisplay[wght].ttf')
+    for size in range(76, 32, -2):
+        f = ImageFont.truetype(pf, size)
+        try: f.set_variation_by_axes([700])
+        except Exception: pass
+        lines = wrap(d, x['title'], f, W - 140)
+        lh = int(size * 1.16)
+        if len(lines) <= 3 and top + lh * len(lines) <= H - 44:
             break
-    y = top + (H - 50 - top - lh * len(lines)) // 2
-    halo = Image.new('RGBA', (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(halo); yy = y
-    for ln in lines:
-        lw = d.textlength(ln, font=f); hd.text(((W - lw) / 2, yy), ln, font=f, fill=(255, 170, 60, 200)); yy += lh
-    halo = halo.filter(ImageFilter.GaussianBlur(14)); im.paste(halo, (0, 0), halo); d = ImageDraw.Draw(im)
+    y = top + (H - 44 - top - lh * len(lines)) // 2
     for ln in lines:
         lw = d.textlength(ln, font=f)
-        d.text(((W - lw) / 2 + 2, y + 3), ln, font=f, fill=(10, 6, 0))
-        d.text(((W - lw) / 2, y), ln, font=f, fill=(255, 246, 220))
+        d.text(((W - lw) / 2, y), ln, font=f, fill=(255, 255, 255))
         y += lh
-    d.rectangle((0, H - 10, W, H), fill=GOLD)
+    d.rectangle((0, H - 8, W, H), fill=(232, 0, 11))
     im.save(out, quality=88, optimize=True)
 
+
+def home_card(out, domain):
+    W, H = 1200, 630
+    im = _bg().copy()
+    mh = Image.open(os.path.join(ROOT, 'img', 'mast-2027.png')).convert('RGB')
+    mw = 1000; mh = mh.resize((mw, int(mh.height * mw / mh.width)), Image.LANCZOS)
+    im.paste(mh, ((W - mw) // 2, 110))
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype(os.path.join(ROOT, 'tools', 'fonts', 'LibreFranklin[wght].ttf'), 30)
+    try: f.set_variation_by_axes([700])
+    except Exception: pass
+    t = domain.upper(); tw = d.textlength(t, font=f)
+    d.text(((W - tw) / 2, 110 + mh.height + 48), t, font=f, fill=(243, 233, 210))
+    d.rectangle((0, H - 8, W, H), fill=(232, 0, 11))
+    im.save(out, quality=88, optimize=True)
 
 def article_data(x, img):
     """schema.org NewsArticle block so search engines can read the story."""
@@ -292,7 +296,7 @@ def main():
     os.makedirs(os.path.join(ROOT, 'img', 'share'), exist_ok=True)
     keep_s, keep_i = set(), set()
     for x in L:
-        h = hashlib.sha1((x['title'] + '|' + str(x.get('topic')) + '|v2').encode()).hexdigest()[:8]
+        h = hashlib.sha1((x['title'] + '|' + str(x.get('topic')) + '|v3').encode()).hexdigest()[:8]
         img = f'img/share/{x["slug"]}-{h}.jpg'
         keep_s.add(x['slug'])
         if x.get('share') and os.path.exists(os.path.join(ROOT, x['share'])):
