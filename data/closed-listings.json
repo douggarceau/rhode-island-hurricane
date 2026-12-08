@@ -5598,6 +5598,156 @@
      "https://jobs.lever.co/includedhealth/cb2f7fbe-ae60-44c1-ba44-1f1e117532ac"
     ]
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Quora / Poe",
+    "Machine Learning Engineer, New Grad - Quora (Remote)",
+    "1",
+    "AI software / engineering",
+    "Remote - Multiple Locations; United States; Canada",
+    2,
+    "Remote",
+    "Role posting",
+    "$107,360 - $152,900 USD; $137,852 - $157,061 CAD; $128,661 - $146,590 CAD",
+    "Early-career designation in employer title",
+    "",
+    "2026-10-15T16:18:53.230+00:00",
+    "https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3/application",
+    "Doctoral background mentioned; check required versus preferred",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "ElevenLabs",
+    "Full-Stack Engineer - ElevenAPI",
+    "U",
+    "AI software / engineering",
+    "Remote; Europe; Switzerland; Poland; United Kingdom; France",
+    2,
+    "Remote",
+    "Role posting",
+    "",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-11-09T16:22:22.414+00:00",
+    "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Twilio",
+    "Developer Success Engineer",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - US",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 116,960–171,900 across published location-specific salary bands; see source for exact band",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://job-boards.greenhouse.io/twilio/jobs/8266975",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/twilio/jobs/8266975"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Welo Global / Welo Data",
+    "Artemis AI Data Rater - Dutch",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "Suriname; India; Philippines; Nigeria",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Freelance / independent contractor (description)",
+    "USD 2.25–2.25 per-hour-wage",
+    "Assessment / qualification screening mentioned; Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://jobs.lever.co/weloglobal/91247918-40a1-458c-a075-06a65e325023",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/weloglobal/91247918-40a1-458c-a075-06a65e325023"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cohere",
+    "Business Development Representative",
+    4,
+    "2+ years experience stated",
+    "Sales & business development",
+    "Dubai",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full time",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Language proficiency requirement; see title and source",
+    "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Pragmatike",
+    "GTM Engineer (Singapore Time)",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Singapore; Philippines; Indonesia; Australia; Thailand; Khazakstan; Armenia",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full time",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Language proficiency requirement; see title and source",
+    "https://jobs.ashbyhq.com/pragmatike/e4ea5cf2-6538-4c75-a525-1fc72a9ed48c",
+    1,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/pragmatike/e4ea5cf2-6538-4c75-a525-1fc72a9ed48c"
+    ]
+   ]
   }
  ]
 }
