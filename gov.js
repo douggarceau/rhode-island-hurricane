@@ -7,7 +7,10 @@
  const tel=p=>{if(!p)return '';const s=String(p),d=s.replace(/\D/g,'');if(/^(211|311|411|511|611|711|811|911|988)$/.test(d))return '<a class="gv-tel" href="tel:'+d+'">'+X(s)+'</a>';const m=s.match(/^\D*(?:1\D*)?(\d{3})\D*(\d{3})\D*(\d{4})/);if(!m)return X(s);return '<a class="gv-tel" href="tel:+1'+m[1]+m[2]+m[3]+'">'+X(s)+'</a>'};
  const ext=(u,t)=>u?'<a class="gv-go" href="'+U(u)+'" target="_blank" rel="noopener">'+X(t||'Official website')+' ›</a>':'';
  const D={gov:null,ccri:null},asked={};const GD=()=>D;
- /* ---- members-only data: name-level payroll lives in the private 'premium' Supabase bucket ---- */
+ const gvN=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const gvM=(hay,q)=>{const h=gvN(hay),qs=gvN(q);if(!qs)return true;const hc=h.replace(/ /g,'');return qs.split(' ').every(t=>h.includes(t)||hc.includes(t))};
+window.gvM=gvM;
+/* ---- members-only data: name-level payroll lives in the private 'premium' Supabase bucket ---- */
  const SBU='https://zldqymhtmhqyypzolxwq.supabase.co',SBK='sb_publishable_rve_mz40jFF8Af0DJQZL3g_2u994LyG';
  const tokG=()=>{try{for(const k of Object.keys(localStorage))if(/^sb-.*-auth-token$/.test(k)){const v=JSON.parse(localStorage.getItem(k));const t=v&&(v.access_token||(v.currentSession&&v.currentSession.access_token));if(t)return t}}catch(_){}return null};
  let PV=null;try{PV=sessionStorage.getItem('gvPreview')}catch(_){}
@@ -174,7 +177,7 @@
   if(false){O.querySelector('.gr-in').innerHTML=lockBox('The full sortable table of every '+d.name+' employee, with pay, FY2025 earnings and overtime, plus a spreadsheet download.');return}
   prem('payroll/'+k+'.json').then(j=>{const ppl=j.people;let sort=2,q='',by='all';
    const titles=d.titles;
-   const draw=()=>{const L=ppl.filter(p=>(!q||(p[0]+' '+p[1]).toLowerCase().includes(q))&&(by==='all'||p[1]===by)).sort((a,b)=>sort===0?a[0].split(' ').pop().localeCompare(b[0].split(' ').pop()):(b[sort]||0)-(a[sort]||0));
+   const draw=()=>{const L=ppl.filter(p=>(!q||gvM(p[0]+' '+p[1],q))&&(by==='all'||p[1]===by)).sort((a,b)=>sort===0?a[0].split(' ').pop().localeCompare(b[0].split(' ').pop()):(b[sort]||0)-(a[sort]||0));
     O.querySelector('.gr-list').innerHTML='<p class="gv-sub">'+L.length.toLocaleString()+' of '+ppl.length.toLocaleString()+' people</p><table class="gv-tbl gr-tbl"><tr><th>Name and title</th><th>Pay rate</th><th>FY2025 pay</th><th>Overtime</th></tr>'+L.slice(0,1500).map(p=>'<tr><td><b>'+X(p[0])+'</b><br><small>'+X(p[1])+'</small></td><td>'+$M(p[2])+'</td><td>'+(p[5]!=null?$M(p[5]):'<small>new</small>')+'</td><td>'+(p[6]?$M(p[6]):'')+'</td></tr>').join('')+'</table>'+(L.length>1500?'<p class="gv-sub">Showing the first 1,500. Search to narrow.</p>':'')};
    O.querySelector('.gr-in').innerHTML='<div class="gr-sum">'+[['People',d.people.toLocaleString()],['Yearly salaries',$M(d.rate_sum)],['Median pay',$M(d.median_rate)],['$100k or more',d.over_100k.toLocaleString()],['Overtime, FY2025',$M(d.full_ot)]].map(([a,b])=>'<span><em>'+a+'</em>'+b+'</span>').join('')+'</div>'+
     '<details class="gv-divs gv-comm"><summary>Every job title ('+titles.length+')</summary><table class="gv-tbl"><tr><th>Title</th><th>People</th><th>Avg pay</th></tr>'+titles.map(t=>'<tr><td><a href="#" data-gt="'+X(t[0])+'">'+X(t[0])+'</a>'+(jobs(t[0])?'<br><small>'+X(jobs(t[0]))+'</small>':'')+'</td><td>'+t[1]+'</td><td>'+$M(t[2])+'</td></tr>').join('')+'</table></details>'+
@@ -341,18 +344,30 @@
 
  /* search + jump links */
  document.addEventListener('input',e=>{if(e.target.id!=='gvQ')return;const q=e.target.value.trim().toLowerCase(),root=e.target.closest('.gv');let hits=0;
-  const all=[...root.querySelectorAll('[data-q]')];all.forEach(r=>{r.hidden=!!q&&!r.dataset.q.includes(q)});
-  if(q)all.forEach(r=>{if(r.dataset.q.includes(q))r.querySelectorAll('[data-q]').forEach(c=>c.hidden=false)});
+  const all=[...root.querySelectorAll('[data-q]')];all.forEach(r=>{r.hidden=!!q&&!gvM(r.dataset.q,q)});
+  if(q)all.forEach(r=>{if(gvM(r.dataset.q,q))r.querySelectorAll('[data-q]').forEach(c=>c.hidden=false)});
   if(q)all.forEach(r=>{if(r.hidden)return;hits++;let p=r.parentElement;while(p&&p!==root){if(p.hasAttribute('data-q'))p.hidden=false;if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}});
   const SECS=[...root.querySelectorAll('.gv-band,.gv-sec,.gv-branch,.gv-comm,.gv-sd')];
   const head=s=>{const m=s.querySelector(':scope>summary');return m?m.textContent.toLowerCase():''};
-  const HM=q?SECS.filter(s=>head(s).includes(q)):[];
+  const HM=q?SECS.filter(s=>gvM(head(s),q)):[];
   HM.forEach(s=>{hits++;s.querySelectorAll('[data-q]').forEach(r=>r.hidden=false)});
   SECS.forEach(s=>{if(!q){s.hidden=false;return}s.hidden=!(HM.some(h=>h===s||s.contains(h)||h.contains(s))||[...s.querySelectorAll('[data-q]')].some(r=>!r.hidden))});
   if(q)HM.forEach(s=>{let p=s.parentElement;while(p&&p!==root){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}});
   if(!q)root.querySelectorAll('details[open]').forEach(d=>{if(!d.matches('.gv-sec'))d.open=false});
   const no=root.querySelector('#gvNone');if(no)no.hidden=!q||hits>0});
  document.addEventListener('click',e=>{const a=e.target.closest('[data-gvj]');if(!a)return;e.preventDefault();const s=document.getElementById('gv-'+a.dataset.gvj);if(!s)return;const q=document.getElementById('gvQ');if(q&&q.value){q.value='';q.dispatchEvent(new Event('input',{bubbles:true}))}s.hidden=false;let p=s;while(p){if(p.hidden)p.hidden=false;if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}s.open=true;s.scrollIntoView({behavior:'smooth',block:'start'})});
+
+ /* main search also looks up state employees by name in the payroll (members) */
+ let gvPT=null;document.addEventListener('input',e=>{if(e.target.id!=='gvQ')return;const box=e.target;clearTimeout(gvPT);gvPT=setTimeout(()=>{const root=box.closest('.gv');if(!root)return;
+  let o=document.getElementById('gvPay');if(!o){o=document.createElement('div');o.id='gvPay';o.style.cssText='margin:8px 0 0';const anchor=document.getElementById('gvHits')||box.closest('label')||box;anchor.insertAdjacentElement('afterend',o)}
+  const q=box.value.trim();if(gvN(q).replace(/ /g,'').length<3||!/[a-z]/i.test(q)){o.innerHTML='';return}
+  const P=PI&&PI();if(!P||!P.depts){o.innerHTML='';return}
+  if(!isMem()&&!tokG()){o.innerHTML='<p class="gv-sub">Searching every state employee by name is for members. Sign in to search the full state payroll.</p>';return}
+  o.innerHTML='<p class="gv-sub">Searching the state payroll…</p>';const want=q;
+  Promise.all(P.depts.map(d=>prem('payroll/'+d.key+'.json').then(j=>(j.people||[]).map(p=>[p,d.name])).catch(()=>[]))).then(A=>{if(box.value.trim()!==want)return;
+   const H=[].concat(...A).filter(x=>gvM(x[0][0]+' '+x[0][1]+' '+x[1],want));
+   if(!H.length){o.innerHTML='<p class="gv-sub">No state employee named “'+X(want)+'” in the payroll file (updated '+X(P.source_updated||'')+'). People hired since then are not listed yet.</p>';return}
+   o.innerHTML='<p class="gv-sub"><b>'+H.length.toLocaleString()+'</b> state employee'+(H.length===1?'':'s')+' matching “'+X(want)+'”</p><table class="gv-tbl"><tr><th>Name and title</th><th>Department</th><th>Pay rate</th></tr>'+H.slice(0,100).map(x=>'<tr><td><b>'+X(x[0][0])+'</b><br><small>'+X(x[0][1])+'</small></td><td>'+X(x[1])+'</td><td>'+$M(x[0][2])+'</td></tr>').join('')+'</table>'+(H.length>100?'<p class="gv-sub">Showing the first 100. Add more of the name to narrow it.</p>':'')})},450)});
 
  const css=document.createElement('style');css.id='gvCss';css.textContent=`
 .gv{--gv-a:#D4ECF5;border-top-color:#0F4C9A!important;padding-bottom:16px}
@@ -457,7 +472,7 @@ html.gv-user .gv-rg{display:none!important}
 document.addEventListener('input',e=>{if(e.target.id!=='gvQ')return;const box=e.target;setTimeout(()=>{const root=box.closest('.gv');if(!root)return;
  let s=document.getElementById('gvHits');if(!s){s=document.createElement('p');s.id='gvHits';s.style.cssText='margin:6px 0 0;font:600 14px/1.4 "Libre Franklin",system-ui,sans-serif;color:#FFFFFF';(box.closest('label')||box).insertAdjacentElement('afterend',s)}
  const q=box.value.trim();if(!q){s.textContent='';return}
- const ql=q.toLowerCase();const hs=[...root.querySelectorAll('.gv-band,.gv-sec,.gv-branch,.gv-comm,.gv-sd')].filter(s=>{const m=s.querySelector(':scope>summary');return m&&m.textContent.toLowerCase().includes(ql)&&s.offsetParent!==null});const hits=hs.concat([...root.querySelectorAll('[data-q]')].filter(r=>r.offsetParent!==null&&!r.querySelector('[data-q]:not([hidden])')&&!hs.some(h=>h.contains(r))));
+ const ql=q.toLowerCase();const hs=[...root.querySelectorAll('.gv-band,.gv-sec,.gv-branch,.gv-comm,.gv-sd')].filter(s=>{const m=s.querySelector(':scope>summary');return m&&gvM(m.textContent,ql)&&s.offsetParent!==null});const hits=hs.concat([...root.querySelectorAll('[data-q]')].filter(r=>r.offsetParent!==null&&!r.querySelector('[data-q]:not([hidden])')&&!hs.some(h=>h.contains(r))));
  if(!hits.length){s.textContent='No matches for “'+q+'”.';return}
  s.innerHTML=hits.length+' match'+(hits.length===1?'':'es')+' for “'+q.replace(/[<>&]/g,'')+'” · <a href="#" id="gvGo" style="color:#FFD400">Show results ↓</a>';
  document.getElementById('gvGo').onclick=ev=>{ev.preventDefault();hits[0].scrollIntoView({behavior:'smooth',block:'center'})};
