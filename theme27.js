@@ -304,8 +304,8 @@ add();new MutationObserver(add).observe(document.documentElement,{childList:true
 document.addEventListener('click',function(e){var d=document.getElementById('pubs27');if(d&&!d.hidden&&!e.target.closest('#pubs27,.pubs27b')){d.hidden=true;var b=document.querySelector('.pubs27b');if(b)b.setAttribute('aria-expanded','false')}})})();
 
 
-/* Home and DougGarceau.com links at the top of every page (owner's rule; Seattle gets Home only) */
+/* Home and Island News Media links at the top of every page (owner's rule; Seattle gets Home only) */
 (()=>{const sea=/seattlesinner|guitardougreport/i.test(location.hostname);const home=location.pathname.indexOf('/ghost/')===0?'/ghost/':'/';
 const add=()=>{const bar=document.querySelector('.clsbar.top');if(!bar||bar.querySelector('.nav27x'))return;const w=document.createElement('span');w.className='nav27x';
-let h='<a class="nx" href="'+home+'">← Home</a>';if(!sea)h+='<a class="nx" href="https://douggarceau.com/">DougGarceau.com</a>';w.innerHTML=h;bar.insertBefore(w,bar.firstChild)};
+let h='<a class="nx" href="'+home+'">← Home</a>';if(!sea)h+='<a class="nx" href="https://islandnewsmedia.com/">Island News Media</a>';w.innerHTML=h;bar.insertBefore(w,bar.firstChild)};
 new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});add()})();
