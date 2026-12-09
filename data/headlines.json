@@ -1,35 +1,6 @@
 {
- "asof": "2026-12-07T07:40:00-05:00",
+ "asof": "2026-12-09T08:00:00-05:00",
  "items": [
-  {
-   "h": "Trinity Rep's A Christmas Carol Marks 50 Years",
-   "sum": "Trinity Rep's holiday classic runs at the Dowling Theater in Providence through Dec. 31.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=trinity-rep-christmas-carol-dowling-2026-12-31",
-   "story": "trinity-rep-christmas-carol-dowling-2026-12-31",
-   "town": "Providence",
-   "date": "2026-11-30",
-   "rank": 5
-  },
-  {
-   "h": "Scrooge Haunts the Stadium Theatre Through Dec. 20",
-   "sum": "A Christmas Carol runs at the Stadium Theatre in Woonsocket on weekends and several weeknights from Dec. 11.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=stadium-theatre-christmas-carol-woonsocket-2026-12-11",
-   "story": "stadium-theatre-christmas-carol-woonsocket-2026-12-11",
-   "town": "Woonsocket",
-   "date": "2026-12-01",
-   "rank": 5
-  },
-  {
-   "h": "A Bus-On-Shoulder Lane Opens on Route 146 Monday",
-   "sum": "The Route 146 South lane runs from Mineral Spring Avenue to the I-95 interchange and goes live Dec. 7.",
-   "outlet": "RI.gov",
-   "url": "https://www.ri.gov/press/view/51755",
-   "town": "North Providence",
-   "date": "2026-11-30",
-   "rank": 6
-  },
   {
    "h": "Del Fuegos and Little Feat Anchor the Greenwich Odeum December",
    "sum": "The Odeum pairs a 1926 movie palace with a rock bill this month.",
@@ -104,7 +75,8 @@
    "url": "https://www.songkick.com/metro-areas/5274-us-providence/genre/rock",
    "town": "Cranston",
    "date": "2026-12-07",
-   "rank": 4
+   "rank": 2,
+   "box": true
   },
   {
    "h": "Bon Jovi and Poison Tribute Hits the Stadium Theatre on Jan. 9",
