@@ -5748,6 +5748,182 @@
      "https://jobs.ashbyhq.com/pragmatike/e4ea5cf2-6538-4c75-a525-1fc72a9ed48c"
     ]
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Meridial / Invisible",
+    "AI Generalist (No Experience Required)",
+    "0",
+    "AI training / evaluation / data work",
+    "United States of America",
+    2,
+    "Remote",
+    "Contract / project recruitment",
+    "$20 per hour",
+    "Explicit no-experience statement",
+    "",
+    "2026-01-16T17:43:29-05:00",
+    "https://job-boards.eu.greenhouse.io/agency/jobs/4758627101",
+    "Sponsorship restriction mentioned; Project volume and continued work are not guaranteed",
+    "Freelance / independent contract"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Meridial / Invisible",
+    "Registered Nurse - Freelance AI Trainer Project",
+    "4",
+    "AI training / evaluation / data work",
+    "World Wide - Remote",
+    2,
+    "Remote",
+    "Contract / project recruitment",
+    "USD 6–65/hour; rate varies by expertise and location, subject to employer offer",
+    "Specialist domain expertise for evaluating AI; graduate/clinical credentials are discussed in the posting",
+    "",
+    "2025-10-09T13:44:26-04:00",
+    "https://job-boards.eu.greenhouse.io/agency/jobs/4688937101",
+    "Project volume and continued work are not guaranteed",
+    "Freelance / independent contract"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Meridial (Invisible Technologies)",
+    "English Language Specialist (US Only) - Freelance AI Trainer Project",
+    1,
+    "Employer explicitly welcomes entry-level / junior applicants",
+    "AI training & data evaluation",
+    "World Wide - Remote",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Freelance / independent contractor (description)",
+    "$20 per hour",
+    "US-only title overrides broader worldwide location metadata.; Contract / freelance wording in posting; confirm engagement terms",
+    "https://job-boards.eu.greenhouse.io/agency/jobs/4738026101",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.eu.greenhouse.io/agency/jobs/4738026101"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Software Engineer, Blockchain Platform Nodes",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 152,405–179,300 annual base; equity/bonus separate",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://www.coinbase.com/careers/positions/8105437?gh_jid=8105437",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8105437?gh_jid=8105437"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Welo Global / Welo Data",
+    "Portuguese (Brasil) Multimedia Content Reviewer",
+    4,
+    "2+ years experience stated",
+    "Writing, marketing & design",
+    "United States",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Part-Time",
+    "",
+    "Degree mentioned; required/preferred distinction is in source; License or certification mentioned; check mandatory requirements; Assessment / qualification screening mentioned; Language proficiency requirement; see title and source",
+    "https://jobs.lever.co/weloglobal/95cedbcd-f660-4b24-b683-e95eb5ead371",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.lever.co/weloglobal/95cedbcd-f660-4b24-b683-e95eb5ead371"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "AI Developer",
+    4,
+    "1 year experience stated",
+    "Software, IT & quality assurance",
+    "South Africa",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Assessment / qualification screening mentioned; Language proficiency requirement; see title and source",
+    "https://apply.workable.com/pavago/j/E41601A3E0/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/E41601A3E0/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Marketing Agency Client Account Coordinator",
+    4,
+    "2 years experience stated",
+    "Writing, marketing & design",
+    "Argentina; Brazil; Colombia; Peru; Ecuador",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://apply.workable.com/pavago/j/45644C3E80/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/45644C3E80/"
+    ]
+   ]
   }
  ]
 }
