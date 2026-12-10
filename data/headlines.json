@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T08:00:00-05:00",
+ "asof": "2026-12-10T08:00:00-05:00",
  "items": [
   {
    "h": "Del Fuegos and Little Feat Anchor the Greenwich Odeum December",
@@ -96,6 +96,51 @@
    "town": "National",
    "date": "2026-12-09",
    "rank": 3
+  },
+  {
+   "h": "Trinity Rep Names the Cast and Creative Team for Cyrano",
+   "sum": "Jason O'Connell and Brenda Withers adapted the production, and Meredith McDonough makes her directing debut at the theater.",
+   "outlet": "BroadwayWorld",
+   "url": "https://www.broadwayworld.com/rhode-island/article/Cast-and-Creative-Team-Set-for-CYRANO-at-Trinity-Repertory-Company-20261208",
+   "town": "Providence",
+   "date": "2026-12-08",
+   "rank": 3
+  },
+  {
+   "h": "BroadwayWorld Rhode Island Awards Standings Put Anastasia at the Top for Best Ensemble",
+   "sum": "Voting in the 2026 awards is open through December 31.",
+   "outlet": "BroadwayWorld",
+   "url": "https://www.broadwayworld.com/rhode-island/article/Latest-Standings-Announced-For-2026-BroadwayWorld-Rhode-Island-Awards-ANASTASIA-Leads-Best-Ensemble-20261207",
+   "town": "Statewide",
+   "date": "2026-12-07",
+   "rank": 6
+  },
+  {
+   "h": "Billy Gilman Brings Home for the Holidays to Cranston's Park Theatre on Dec. 18",
+   "sum": "The 7:30 PM show is at the Historic Park Theatre and Event Center, 848 Park Ave, with tickets listed at $92.86.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/billy-gilman%3a-home-for-the-holidays-cranston/112824/",
+   "town": "Cranston",
+   "date": "2026-12-10",
+   "rank": 4
+  },
+  {
+   "h": "John Cafferty and the Beaver Brown Band Play the Stadium Theatre on Jan. 29",
+   "sum": "The 8:00 PM show in Woonsocket is listed at $28 to $43.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/john-cafferty-and-the-beaver-brown-band/112839/",
+   "town": "Woonsocket",
+   "date": "2026-12-10",
+   "rank": 4
+  },
+  {
+   "h": "Collective Soul Plays Bally's Twin River Event Center on March 26",
+   "sum": "The 8:00 PM show in Lincoln is listed at $106.88.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/collective-soul-lincoln/112836/",
+   "town": "Lincoln",
+   "date": "2026-12-10",
+   "rank": 4
   }
  ]
 }
