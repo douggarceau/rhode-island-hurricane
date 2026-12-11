@@ -5924,6 +5924,78 @@
      "https://apply.workable.com/pavago/j/45644C3E80/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Robotics Software Engineer",
+    "2",
+    "Robotics / vision / autonomy",
+    "Waltham, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$129,000—$171,000 USD",
+    "3+ years of experience in algorithm design, software development, and mathematical modeling with programming expertise in C/C++ and/or Rust.",
+    "",
+    "2026-09-24T17:15:43-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5248679007?gh_jid=5248679007",
+    "Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anthropic",
+    "Manager, Applied AI Cyber Specialists",
+    "4",
+    "Applied AI / customer solutions",
+    "San Francisco, CA | New York City, NY",
+    3,
+    "On-site",
+    "Role posting",
+    "$380,000—$450,000 USD",
+    "Have 12+ years of industry experience with at least 4 years managing a team of customer-facing technical people, such as solutions architects,",
+    "",
+    "2026-10-20T16:18:43-04:00",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5454442008",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Customer Service Representative",
+    4,
+    "1–2 years experience stated",
+    "Customer service & technical support",
+    "South Africa; Kenya; Egypt; Ghana",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://apply.workable.com/pavago/j/DFF3D0B99E/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/DFF3D0B99E/"
+    ]
+   ]
   }
  ]
 }
