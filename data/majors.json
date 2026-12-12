@@ -529,36 +529,6 @@
  "jobs": [
   {
    "employer_id": "brown_health",
-   "requisition_id": "JR-114484",
-   "title": "Environmental Services Aide",
-   "city": "Newport",
-   "state": "RI",
-   "address": "11 Friendship Street",
-   "skill_level": "entry_training",
-   "requirements": "Secondary-school-level education; follow English instructions. Employer describes 1–3 months of job training; lift 10–35 lb.",
-   "pay": {
-    "min": 18,
-    "max": 25.82,
-    "currency": "USD",
-    "period": null,
-    "note": "Numeric employer pay range; period not labeled in extracted page. Confirm hourly basis."
-   },
-   "employment_type": "full_time",
-   "hours_per_week": 40,
-   "shift": "Conflicting source: Evening field versus 7:00–3:30 p.m.; alternating weekends/holidays.",
-   "work_arrangement": "on_site",
-   "posted_date": "2026-10-01",
-   "closing_date": null,
-   "status": "official_listing_available",
-   "application_instructions": "Open the official listing and use its Apply link.",
-   "source_url": "https://jobs.brownhealth.org/search/jobdetails/environmental-services-aide/09a5d176-a651-4ea0-b589-c3782f77dc54",
-   "checked_on": "2026-11-12",
-   "quality_flags": [
-    "shift_conflict_confirm_with_employer"
-   ]
-  },
-  {
-   "employer_id": "brown_health",
    "requisition_id": "JR-113529",
    "title": "Patient Transporter",
    "city": "Newport",
@@ -720,33 +690,6 @@
    "checked_on": "2026-11-12"
   },
   {
-   "employer_id": "target",
-   "requisition_id": "R0000458122",
-   "title": "Seasonal: 4am Inbound (Stocking) (T1188)",
-   "city": "Warwick",
-   "state": "RI",
-   "address": "1245 Bald Hill Road",
-   "skill_level": "entry_training",
-   "requirements": "Employer training provided; adaptable technology use, teamwork and multi-step task skills; physically active retail work.",
-   "pay": {
-    "min": 17.5,
-    "max": null,
-    "currency": "USD",
-    "period": "hour",
-    "note": "Published starting rate"
-   },
-   "employment_type": "seasonal_part_time",
-   "hours_per_week": null,
-   "shift": "4 a.m. inbound; confirm store schedule",
-   "work_arrangement": "on_site",
-   "posted_date": null,
-   "closing_date": null,
-   "status": "official_listing_available",
-   "application_instructions": "Open the official listing and use its Apply link.",
-   "source_url": "https://corporate.target.com/jobs/w81/22/seasonal-4am-inbound-stocking-t1188",
-   "checked_on": "2026-11-12"
-  },
-  {
    "employer_id": "walmart",
    "requisition_id": "CP-1964-9048",
    "title": "Stocking Team Associate",
@@ -831,8 +774,8 @@
   "excluded_listings": 5
  },
  "listing_check": {
-  "date": "2026-12-10",
-  "removed": 0,
+  "date": "2026-12-11",
+  "removed": 2,
   "unverified": 0,
   "held": false
  }

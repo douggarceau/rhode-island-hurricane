@@ -5996,6 +5996,271 @@
      "https://apply.workable.com/pavago/j/DFF3D0B99E/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "brown_health",
+    "requisition_id": "JR-114484",
+    "title": "Environmental Services Aide",
+    "city": "Newport",
+    "state": "RI",
+    "address": "11 Friendship Street",
+    "skill_level": "entry_training",
+    "requirements": "Secondary-school-level education; follow English instructions. Employer describes 1–3 months of job training; lift 10–35 lb.",
+    "pay": {
+     "min": 18,
+     "max": 25.82,
+     "currency": "USD",
+     "period": null,
+     "note": "Numeric employer pay range; period not labeled in extracted page. Confirm hourly basis."
+    },
+    "employment_type": "full_time",
+    "hours_per_week": 40,
+    "shift": "Conflicting source: Evening field versus 7:00–3:30 p.m.; alternating weekends/holidays.",
+    "work_arrangement": "on_site",
+    "posted_date": "2026-10-01",
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://jobs.brownhealth.org/search/jobdetails/environmental-services-aide/09a5d176-a651-4ea0-b589-c3782f77dc54",
+    "checked_on": "2026-11-12",
+    "quality_flags": [
+     "shift_conflict_confirm_with_employer"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "target",
+    "requisition_id": "R0000458122",
+    "title": "Seasonal: 4am Inbound (Stocking) (T1188)",
+    "city": "Warwick",
+    "state": "RI",
+    "address": "1245 Bald Hill Road",
+    "skill_level": "entry_training",
+    "requirements": "Employer training provided; adaptable technology use, teamwork and multi-step task skills; physically active retail work.",
+    "pay": {
+     "min": 17.5,
+     "max": null,
+     "currency": "USD",
+     "period": "hour",
+     "note": "Published starting rate"
+    },
+    "employment_type": "seasonal_part_time",
+    "hours_per_week": null,
+    "shift": "4 a.m. inbound; confirm store schedule",
+    "work_arrangement": "on_site",
+    "posted_date": null,
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://corporate.target.com/jobs/w81/22/seasonal-4am-inbound-stocking-t1188",
+    "checked_on": "2026-11-12"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Staff Software Engineer, AI Platform ",
+    "4",
+    "AI infrastructure / MLOps",
+    "Boston, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$220,000—$292,000 USD",
+    "10+ years in an engineering setting, with platform engineering experience and a deep understanding of development workflows. You have experience working on",
+    "",
+    "2025-10-23T09:20:50-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/4954854007?gh_jid=4954854007",
+    "US-person / citizenship condition mentioned",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Arize AI",
+    "Senior Open Source Design Engineer",
+    "3",
+    "AI software / engineering",
+    "Remote (United States)",
+    2,
+    "Remote",
+    "Role posting",
+    "$175,000 - $200,000,",
+    "Senior/lead title; editorial level mapping",
+    "",
+    "2026-01-22T10:40:37-05:00",
+    "https://job-boards.greenhouse.io/arizeai/jobs/5778086004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anthropic",
+    "Applied AI Architect, International Policy",
+    "2",
+    "AI safety / security / governance",
+    "San Francisco, CA | New York City, NY",
+    3,
+    "On-site",
+    "Role posting",
+    "$240,000—$315,000 USD",
+    "4+ years of experience as a Customer Engineer, Forward Deployed Engineer, Sales Engineer, Solutions Architect, or Cybersecurity Engineer, working with governments, international",
+    "",
+    "2026-11-06T12:43:11-05:00",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5473195008",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anthropic",
+    "Applied AI Engineer, Startups (Life Sciences)",
+    "2",
+    "Applied AI / customer solutions",
+    "San Francisco, CA | New York City, NY",
+    3,
+    "On-site",
+    "Role posting",
+    "$280,000—$320,000 USD",
+    "4+ years of technical experience as a software engineer, ML or research engineer, computational biologist, research scientist, or technical founder, with either",
+    "",
+    "2026-10-15T18:47:12-04:00",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5454650008",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Snorkel AI",
+    "Director, GTM Systems & AI Transformation",
+    "5",
+    "AI software / engineering",
+    "San Francisco, CA (Hybrid)",
+    3,
+    "Not published",
+    "Role posting",
+    "$225,000—$290,000 USD",
+    "Leadership title; editorial level mapping",
+    "",
+    "2026-09-11T18:55:06-04:00",
+    "https://job-boards.greenhouse.io/snorkelai/jobs/6190745004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Prime Financing Trading Analyst",
+    4,
+    "2+ years experience stated",
+    "Administration, data entry & operations",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 126,990–149,400 annual base; equity/bonus separate",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://www.coinbase.com/careers/positions/8351568?gh_jid=8351568",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8351568?gh_jid=8351568"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "LaunchDarkly",
+    "Mid-Market Account Executive",
+    4,
+    "2+ years experience stated",
+    "Sales & business development",
+    "Remote - US",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "$ 136,000 - $187,000 (period: see posting); $ 116,000 - $159,000 (period: see posting)",
+    "",
+    "https://job-boards.greenhouse.io/launchdarkly/jobs/7803175003",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/launchdarkly/jobs/7803175003"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "INFUSE",
+    "B2B Content Writer (Remote, Contract)",
+    4,
+    "2+ years experience stated",
+    "Writing, marketing & design",
+    "Azerbaijan; Estonia; Georgia; Latvia; Lithuania; Moldova; Kazakhstan; Kyrgyzstan; Ukraine; Tajikistan; Turkmenistan; Uzbekistan; South Africa; Albania; Bosnia a",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Assessment / qualification screening mentioned; Language proficiency requirement; see title and source",
+    "https://job-boards.greenhouse.io/infuse/jobs/4752695005",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/infuse/jobs/4752695005",
+     "https://job-boards.greenhouse.io/infuse/jobs/4752700005",
+     "https://job-boards.greenhouse.io/infuse/jobs/4752701005",
+     "https://job-boards.greenhouse.io/infuse/jobs/4752702005"
+    ]
+   ]
   }
  ]
 }
