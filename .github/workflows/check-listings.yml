@@ -1,15 +1,10 @@
-name: Remove closed job listings
+name: Distribution suspended
 on:
-  schedule:
-    - cron: "45 11 * * *"   # every morning, about 6:45 a.m. Rhode Island time
   workflow_dispatch: {}
-permissions:
-  contents: write
-concurrency:
-  group: check-listings
-  cancel-in-progress: false
+permissions: {}
 jobs:
   check:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -28,3 +23,4 @@ jobs:
           git commit -m "Daily check: remove closed listings"
           for i in 1 2 3; do (git pull --rebase -q || { git rebase --abort; false; }) && git push && exit 0; sleep 10; done
           exit 1
+

@@ -1,15 +1,10 @@
-name: Refresh job listings
+name: Distribution suspended
 on:
-  schedule:
-    - cron: "15 11 * * *"   # every morning, about 6:15 a.m. Rhode Island time
   workflow_dispatch: {}
-permissions:
-  contents: write
-concurrency:
-  group: refresh-jobs
-  cancel-in-progress: false
+permissions: {}
 jobs:
   refresh:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -38,3 +33,4 @@ jobs:
           git commit -m "Daily job listings refresh"
           for i in 1 2 3; do (git pull --rebase -q || { git rebase --abort; false; }) && git push && exit 0; sleep 10; done
           exit 1
+

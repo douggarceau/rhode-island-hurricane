@@ -1,17 +1,10 @@
-name: Ticketmaster shows
-# Every morning: Rhode Island shows from the Ticketmaster Discovery API into data/tm.json, which the
-# event calendar merges in and the "On sale soon" box reads. Skips until the TICKETMASTER_KEY secret is set.
+name: Distribution suspended
 on:
-  schedule:
-    - cron: "30 10 * * *"   # about 5:30 a.m. Rhode Island time
   workflow_dispatch: {}
-permissions:
-  contents: write
-concurrency:
-  group: ticketmaster
-  cancel-in-progress: false
+permissions: {}
 jobs:
   shows:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -33,3 +26,4 @@ jobs:
           git commit -m "Ticketmaster shows (automatic)"
           for i in 1 2 3; do (git pull --rebase -q || { git rebase --abort; false; }) && git push && exit 0; sleep 10; done
           exit 1
+

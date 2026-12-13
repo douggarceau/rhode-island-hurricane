@@ -1,12 +1,10 @@
-name: Clean calendar
+name: Distribution suspended
 on:
-  push:
-    paths: ['data/cal.json']
-  workflow_dispatch:
-permissions:
-  contents: write
+  workflow_dispatch: {}
+permissions: {}
 jobs:
   clean:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,3 +21,4 @@ jobs:
             for i in 1 2 3; do (git pull --rebase -q || { git rebase --abort; false; }) && git push && exit 0; sleep 10; done
             exit 1
           fi
+
