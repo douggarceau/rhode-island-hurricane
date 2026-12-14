@@ -705,11 +705,12 @@
 
 /* Other Publications menu */
 @media (max-width:899px){:root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) #nav:not(.open27) .nb27[data-k="pubs"]{display:none!important}}
-#pubs27{max-width:420px;margin:-10px auto 16px;padding:6px;border:1px solid var(--ln,rgba(255,255,255,.14));border-radius:12px;background:rgba(14,16,20,.94);position:relative;z-index:79}
+#pubs27{max-width:1060px;margin:-6px auto 16px;padding:10px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;border:1px solid var(--ln,rgba(255,255,255,.14));border-radius:12px;background:rgba(14,16,20,.94);position:relative;z-index:79}
 #pubs27[hidden]{display:none!important}
-#pubs27 a{display:block;padding:11px 14px;border-radius:8px;color:var(--tx0,#fff)!important;font:600 14px/1.2 var(--f-tx,Geist,system-ui,sans-serif);text-decoration:none!important}
-#pubs27 a+a{border-top:1px solid rgba(255,255,255,.07)}
-#pubs27 a:hover,#pubs27 a:focus-visible{background:rgba(255,255,255,.07);color:#fff!important}
+#pubs27 a.pub27{display:block;flex:0 0 250px;width:250px;aspect-ratio:250/69;padding:0;border:1px solid rgba(243,233,210,.28);border-radius:10px;overflow:hidden;background:#12284A;box-shadow:0 8px 18px -10px #000;text-decoration:none!important}
+#pubs27 a.pub27 img{display:block;width:100%;height:100%;object-fit:cover}
+#pubs27 a.pub27:hover,#pubs27 a.pub27:focus-visible{border-color:rgba(243,233,210,.75)}
+@media(max-width:560px){#pubs27 a.pub27{flex:0 0 calc(50% - 5px);width:calc(50% - 5px)}}
 
 /* Masthead name in cream (Dec 7, 2026) */
 :root[data-t27]:not(#c0):not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):not(#c7):not(#c8):not(#c9):not(#c10):not(#c11):not(#c12):not(#c13):not(#c14):not(#c15) .wm27 .n,:root[data-t27]:not(#c0):not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):not(#c7):not(#c8):not(#c9):not(#c10):not(#c11):not(#c12):not(#c13):not(#c14):not(#c15) .wm27 .n b{background:none!important;color:#F3E9D2!important;-webkit-text-fill-color:#F3E9D2!important}

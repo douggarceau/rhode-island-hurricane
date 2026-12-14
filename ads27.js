@@ -3,12 +3,13 @@
 var ADS=[
  {id:'bk78',url:'https://douggarceau.com/blizzard1978/',img:'https://douggarceau.com/blizzard-anniversary-cover.webp',shape:'book',
   k:'New book',title:'The Blizzard of ’78',sub:'The Definitive History of Rhode Island’s Greatest Snowstorm',d:'Coming February 6, 2027',alt:'Cover of The Blizzard of ’78'},
- {id:'asd',url:'https://amadeusschoolofdrums.com/',img:'https://amadeusschoolofdrums.com/logo.jpg',shape:'sq',
-  k:'Drum lessons',title:'Amadeus School of Drums',sub:'Online drum lessons from beginner to advanced: grooves, reading, fills and drum set.',d:'amadeusschoolofdrums.com',alt:'Amadeus School of Drums logo'}
+ {id:'asd',url:'https://amadeusschoolofdrums.com/',img:'/img/asd-drums.webp',shape:'art',
+  k:'Drum lessons',title:'Amadeus School of Drums',sub:'Online drum lessons from beginner to advanced: grooves, reading, fills and drum set.',d:'amadeusschoolofdrums.com',alt:'White pearl drum set, Amadeus School of Drums'}
 ];
 var css='.ad27{display:flex;gap:14px;align-items:center;text-decoration:none!important;color:#F3E9D2!important;background:linear-gradient(#1B3460,#12284A);border:1px solid rgba(243,233,210,.28);border-radius:14px;padding:12px;margin:0 0 16px;box-sizing:border-box}'+
 '.ad27 img{width:74px;height:auto;object-fit:cover;border-radius:3px;box-shadow:0 8px 18px -8px #000;flex:none;display:block;background:#000}'+
 '.ad27.book img{aspect-ratio:2/3}.ad27.sq img{aspect-ratio:1;border-radius:8px}'+
+'.ad27.art{flex-direction:column;align-items:stretch;gap:10px}.ad27.art img{width:100%;aspect-ratio:16/10;border-radius:8px}'+
 '.ad27 .k{display:block;font:700 10px/1.2 Geist,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-bottom:4px}'+
 '.ad27 b{display:block;font:800 18px/1.15 "Playfair Display",Georgia,serif;margin-bottom:3px}'+
 '.ad27 .s{display:block;font:13px/1.3 Georgia,serif;opacity:.85;margin-bottom:6px}'+
