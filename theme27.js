@@ -45,8 +45,8 @@ function build0(){
  if(ft&&!ft.querySelector('.ft27')){const d=document.createElement('div');d.className='ft27';
   d.innerHTML=(C.foot||[]).map(f=>'<button type="button" '+(f[1][0]==='#'?'data-c="'+f[1].slice(1)+'"':'data-g="'+f[1]+'"')+'>'+f[0]+'</button>').join('')+'<button type="button" data-dir="1">Business Directory</button><button type="button" data-g="advertise">Advertising</button><button type="button" data-g="privacy">Privacy &amp; Contact</button><span class="cp">© '+new Date().getFullYear()+' Island News Media Productions LLC</span>';
   d.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.dir){R.classList.toggle('dir27');return}if(b.dataset.c){const x=document.getElementById(b.dataset.c);if(x)x.click();return}cur='';mark();try{go(b.dataset.g)}catch(_){}});ft.insertBefore(d,ft.firstChild)}
- if(CL){ban27();hero();dedupe();cal1();upd();labels();rails27();sec27();const nt=document.getElementById('navToggle');if(nt){nt.style.setProperty('display','none','important');const n2=document.getElementById('nav');if(n2){n2.style.setProperty('display','flex','important');n2.style.setProperty('flex-wrap','wrap','important');n2.removeAttribute('hidden');n2.classList.remove('closed','collapsed')}}return}
- ban27();hero();dedupe();cal1();upd();labels();rails27();dress();fonts();sec27()}
+ if(CL){ban27();hero();dedupe();cal1();labels();rails27();sec27();const nt=document.getElementById('navToggle');if(nt){nt.style.setProperty('display','none','important');const n2=document.getElementById('nav');if(n2){n2.style.setProperty('display','flex','important');n2.style.setProperty('flex-wrap','wrap','important');n2.removeAttribute('hidden');n2.classList.remove('closed','collapsed')}}return}
+ ban27();hero();dedupe();cal1();labels();rails27();dress();fonts();sec27()}
 /* Banner art (opt-in: window.T27.banner, optional T27.bannerM for phones): a full-width band of the site's own art
    behind the masthead and menu, fading into the page. Decorative only; it never moves or covers anything. */
 function ban27(){if(!C.banner)return;let d=document.getElementById('ban27');
@@ -75,7 +75,7 @@ document.body.querySelectorAll(':is(b,strong,span,a,h1,h2,h3,h4,p,button,div,sma
 
 /* lead story at the top of the front page, and one place per story */
 function leadStory(){let L=[];try{L=STORIES}catch(_){return null}const td=ymd(new Date());
- const ok=s=>s&&s.title&&!/^today-(and-tonight|on-the-island)-/.test(s.slug)&&(!s.until||s.until>=td)&&s.topic!=='crime'&&!(window.FPX&&FPX(s));
+ const ok=s=>s&&s.title&&(!s.date||s.date<=td)&&!/^today-(and-tonight|on-the-island)-/.test(s.slug)&&(!s.until||s.until>=td)&&s.topic!=='crime'&&!(window.FPX&&FPX(s));
  const nd=L.filter(ok).reduce((m,s)=>String(s.date||'')>m?String(s.date||''):m,'');
  return L.find(s=>s.lead&&ok(s)&&String(s.date||'')>=nd)||L.filter(ok).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))[0]||null}
 function hero(){let v='';try{v=STATE.view}catch(_){}const old=document.getElementById('hero27');
@@ -221,14 +221,14 @@ function pool2(){let P=[];try{P=window.jtEvPool?jtEvPool():[]}catch(_){}let U=[]
  U.filter(e=>e&&e.date>=td&&e.artists&&!SK.test(e.genre||'')).slice(0,80).forEach(e=>{const t=String(e.artists).trim();if(have.has(t.toLowerCase()))return;have.add(t.toLowerCase());P.push({bigText:t,name:e.venue||'',when:e.time||'',href:e.url||'#',ext:1,ev:e})});return P}
 let R27sig='';
 function fitRails(){const box=document.getElementById('rails27'),w=document.querySelector('.wrap'),c=document.getElementById('main27')||document.getElementById('view');if(!box||!w||!c)return;
- const W=w.getBoundingClientRect();if(W.width<760){c.style.removeProperty('max-width');box.style.setProperty('display','none','important');return}
+ const W=w.getBoundingClientRect();if(innerWidth<900||W.width<760){c.style.removeProperty('max-width');box.style.setProperty('display','none','important');return}
  const want=Math.round(Math.max(150,Math.min(250,W.width*.17)));c.style.setProperty('max-width',Math.round(W.width-2*(want+30))+'px','important');c.style.setProperty('margin-left','auto','important');c.style.setProperty('margin-right','auto','important');
  const M=c.getBoundingClientRect();const gl=M.left-W.left-16,gr=W.right-M.right-16;const cw=Math.min(250,gl,gr);
  if(cw<140){box.style.setProperty('display','none','important');return}box.style.setProperty('display','block','important');
  const l=box.querySelector('.l'),r=box.querySelector('.r');l.style.width=r.style.width=cw+'px';l.style.left=Math.max(6,gl-cw)+'px';r.style.right=Math.max(6,gr-cw)+'px'}
 addEventListener('resize',()=>{clearTimeout(fitRails.t);fitRails.t=setTimeout(fitRails,120)});
 function rails27(){const w=document.querySelector('.wrap');if(!w)return;let box=document.getElementById('rails27');
- const P=pool2();if(!P.length)return;
+ const P=pool2();
  const anchor=document.getElementById('hero27')||document.getElementById('main27')||document.getElementById('view');if(!anchor)return;
  const top=Math.max(0,Math.round(anchor.getBoundingClientRect().top-w.getBoundingClientRect().top));
  /* size from the content column, not the whole page: the rails themselves must not make the page taller */
@@ -256,9 +256,6 @@ function rails(){let P=pool2();if(!P.length)return;
   a.dataset.promoKey=key;a.href=e.href||'#';if(e.ext){a.target='_blank';a.rel='noopener'}a.removeAttribute('data-story');a.setAttribute('aria-label',e.bigText||'');
   a.innerHTML='<span class="t27ev"><span class="w">'+H(when)+'</span><span class="t">'+H(e.bigText)+'</span><span class="f"><span class="v">'+H([e.name,ev.hood].filter(Boolean).join(' · '))+'</span><span class="g">'+'Event details →'+'</span></span></span>'})}
 
-let updT=null;function upd(){const t=document.querySelector('.clsbar.top');if(!t||t.querySelector('.upd27'))return;const s=document.createElement('span');s.className='upd27';t.insertBefore(s,t.querySelector('.rec'));
- const show=d=>{if(!d)return;d=String(d);const dOnly=/^\d{4}-\d{2}-\d{2}$/.test(d);const x=new Date(dOnly?d+'T12:00:00':d);if(isNaN(x))return;s.textContent='Updated '+x.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:TZ})+(dOnly||!/[zZ]|[+-]\d{2}:?\d{2}$/.test(d)?'':', '+x.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:TZ}))};
- const tryF=(fs)=>{if(!fs.length)return;fetch(fs[0]+'?'+Date.now(),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.asof)show(d.asof);else tryF(fs.slice(1))}).catch(()=>tryF(fs.slice(1)))};tryF(['data/headlines.json','data/cal.json','data/beyond.json'])}
 const HBG=['bg42-wireframe-terrain','bg44-particle-field','bg46-lidar-scan','bg50-orbit-lines','bg41-data-mesh','bg45-glass-panels'];
 const hash=s=>{let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h};
 function dedupe(){const hb=document.getElementById('hlBox');if(hb){const vis=[...hb.querySelectorAll('a.hlr')].some(a=>!/^\?story=/.test(a.getAttribute('href')||''));hb.style.setProperty('display',vis?'':'none',vis?'':'important')}
@@ -292,24 +289,12 @@ addEventListener('popstate',()=>{const was=inRead,s=lastRead;if(!was||!s)return;
 (()=>{const add=()=>{const bar=document.querySelector('.clsbar.top');if(!bar||bar.querySelector('.biz27'))return;const a=document.createElement('a');a.className='biz27';a.href='#';a.textContent='Business Directory';a.addEventListener('click',e=>{e.preventDefault();const d=document.querySelector('button[data-dir]')||document.getElementById('dirNb');if(d)d.click()});const u=bar.querySelector('.upd27');bar.insertBefore(a,u||null)};
 new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});add()})();
 
-/* Our Other Publications: small masthead link boxes for the sister sites (the current site is left out). Each opens in a new tab. */
-(function(){var P=[['Jamestown Island News','jamestownislandnews.com','jamestown'],['Rhode Island Hurricane','rhodeislandhurricane.com','hurricane'],['New York City Scream','newyorkcityscream.com','scream'],['The Boston Rambler','thebostonrambler.com','rambler'],['The Guitar Doug Report','theguitardougreport.com','guitardoug']];
-var h=location.hostname.replace(/^www\./,'');
-function add(){var n=document.getElementById('nav');if(!n||!n.querySelector('.more27')||n.querySelector('.pubs27b'))return;
- var d=document.getElementById('pubs27');if(!d){d=document.createElement('div');d.id='pubs27';d.hidden=true;d.setAttribute('aria-label','Our Other Publications');
-  d.innerHTML=P.filter(function(p){return p[1]!==h}).map(function(p){return '<a class="pub27" href="https://'+p[1]+'/" target="_blank" rel="noopener" title="'+p[0]+'"><img src="/img/pubs/'+p[2]+'.webp" alt="'+p[0]+'" width="250" height="69" loading="lazy" decoding="async"></a>'}).join('');n.after(d)}
- var b=document.createElement('button');b.type='button';b.className='nb27 pubs27b';b.dataset.k='pubs';b.textContent='Our Other Publications';b.style.order=48;b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','pubs27');
- b.onclick=function(){d.hidden=!d.hidden;b.setAttribute('aria-expanded',String(!d.hidden))};n.appendChild(b)}
-add();new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});
-document.addEventListener('click',function(e){var d=document.getElementById('pubs27');if(d&&!d.hidden&&!e.target.closest('#pubs27,.pubs27b')){d.hidden=true;var b=document.querySelector('.pubs27b');if(b)b.setAttribute('aria-expanded','false')}})})();
-
-
-/* Home, Island News Media and Contact the Publisher links at the top of every page (owner's rule; Seattle gets Home only) */
+/* Home, Island News Media and Contact the Publisher links at the top of every page (owner's rule) */
 (()=>{const sea=/seattlesinner|guitardougreport/i.test(location.hostname);const home=location.pathname.indexOf('/ghost/')===0?'/ghost/':'/';
 const add=()=>{const bar=document.querySelector('.clsbar.top');if(!bar||bar.querySelector('.nav27x'))return;const w=document.createElement('span');w.className='nav27x';
-let h='<a class="nx" href="'+home+'">← Home</a>';if(!sea)h+='<a class="nx" href="https://islandnewsmedia.com/">Island News Media</a>';h+='<a class="nx nxc" href="mailto:publisher@islandnewsmedia.com">Contact the Publisher<span class="nxl">: Island News Media</span></a>';w.innerHTML=h;bar.insertBefore(w,bar.firstChild)};
+let h='<a class="nx" href="'+home+'">← Home</a>';h+='<a class="nx" href="https://islandnewsmedia.com/">Island News Media</a>';h+='<a class="nx nxc" href="mailto:publisher@islandnewsmedia.com">Contact the Publisher<span class="nxl">: Island News Media</span></a>';w.innerHTML=h;bar.insertBefore(w,bar.firstChild)};
 new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});add()})();
 
-/* "Support local media" line above the masthead, small type, no links (owner's wording, Dec 14, 2026) */
+/* "Support local media" line above the masthead, small type (owner's wording, Dec 14, 2026) */
 (()=>{const add=()=>{if(document.querySelector('.sup27'))return true;const m=document.querySelector('.wrap > header.mast');if(!m)return false;const p=document.createElement('p');p.className='sup27';p.innerHTML='<a href="/independent-media/" target="_blank" rel="noopener">Support local media</a>';m.parentNode.insertBefore(p,m);return true};
 if(!add()){const o=new MutationObserver(()=>{if(add())o.disconnect()});o.observe(document.documentElement,{childList:true,subtree:true})}})();
