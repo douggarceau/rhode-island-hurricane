@@ -18,7 +18,7 @@
  function load(){if(asked)return;asked=true;herr=false;fetch('data/help.json?'+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{H=j;rr()}).catch(()=>{asked=false;herr=true;rr()})}
  document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-hpretry]');if(!b)return;e.preventDefault();herr=false;load();rr()});
  const ROLE={direct_service:'Provides the service',coordinated_service:'Arranges the service',financial_assistance:'Helps pay for it',referral_only:'Referral only'};
- const COST={free:'Free',donation:'Optional donation',subsidized:'Subsidized',membership:'Membership',paid:'Paid',mixed:'Mixed costs','not published':'Cost not published'};
+ const COST={free:'Free',donation:'Pay what you can',subsidized:'Subsidized',membership:'Membership',paid:'Paid',mixed:'Mixed costs','not published':'Cost not published'};
  const HOME={yes:'Comes to your home',conditional:'May come to your home',no:'Not at home','not published':'Home service not published'};
  const age=()=>{const a=parseInt(st.age,10);return isNaN(a)?null:a};
  const numAge=v=>/^\s*\d+\s*$/.test(String(v==null?'':v))?parseInt(v,10):null;
@@ -60,7 +60,7 @@
    '<label>Or ZIP<input data-hp="zip" inputmode="numeric" maxlength="5" placeholder="02835" value="'+X(st.zip)+'"></label>'+
    '<label>What do you need?<select data-hp="cat"><option value="">Any kind of help</option>'+cats.map(c=>'<option'+(c===st.cat?' selected':'')+'>'+X(c)+'</option>').join('')+'</select></label>'+
    '<label>Age (optional)<input data-hp="age" inputmode="numeric" maxlength="3" placeholder="e.g. 72" value="'+X(st.age)+'"></label>'+
-   '<label>Cost<select data-hp="cost"><option value="">Any cost</option><option value="free"'+(st.cost==='free'?' selected':'')+'>Free only</option><option value="freeish"'+(st.cost==='freeish'?' selected':'')+'>Free or optional donation</option></select></label>'+
+   '<label>Cost<select data-hp="cost"><option value="">Any cost</option><option value="free"'+(st.cost==='free'?' selected':'')+'>Free only</option><option value="freeish"'+(st.cost==='freeish'?' selected':'')+'>No charge or pay what you can</option></select></label>'+
    '<label>Type of provider<select data-hp="role"><option value="">Any</option>'+Object.entries(ROLE).map(([k,v])=>'<option value="'+k+'"'+(st.role===k?' selected':'')+'>'+X(v)+'</option>').join('')+'</select></label>'+
    '<label class="hp-chk"><input type="checkbox" data-hp="home"'+(st.home?' checked':'')+'> Comes to my home</label>'+
    '<label class="hp-chk"><input type="checkbox" data-hp="ride"'+(st.ride?' checked':'')+'> I need a ride</label>'+
