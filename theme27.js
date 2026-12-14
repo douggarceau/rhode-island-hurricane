@@ -205,7 +205,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
   if(d)html+='</ul>';if(R2.length>M27.n)html+='<p class="more27w"><button type="button" class="mo27">Show more '+W1+'s</button><span>Showing '+M27.n+' of '+R2.length+'</span></p>';box.innerHTML=html;{const mo=box.querySelector('.mo27');if(mo)mo.onclick=()=>{const y=scrollY;M27.n+=150;draw();scrollTo(0,y)}}
   box.querySelectorAll('a[data-story]').forEach(a=>a.addEventListener('click',ev=>{if(!(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button)){ev.preventDefault();setTimeout(()=>{try{history.replaceState(history.state,'','?story='+encodeURIComponent(a.dataset.story))}catch(_){}},300)}}))}
  draw()}
-function nohelp(){let v='';try{v=STATE.view}catch(_){}if(v==='help'){try{go('front')}catch(_){}}}
+function nohelp(){let v='';try{v=STATE.view}catch(_){}if(v==='help'&&!window.vHelp&&document.readyState==='complete'){try{go('front')}catch(_){}}}
 function week(){nohelp();let v='';try{v=STATE.view}catch(_){}if(v!=='front'||document.querySelector('.jtwk')||typeof jtWeek!=='function')return;const host=document.getElementById('view');if(!host)return;
  const s=document.createElement('section');s.className='box jtwk t27wk';s.innerHTML='<div class="bh"><b>This week</b><span>next 7 days</span></div><div id="jtWeek">'+jtWeek()+'</div><div style="padding:10px 14px"><button class="nb" data-go="cal">Full calendar →</button></div>';
  const b=document.getElementById('beyond');host.insertBefore(s,b||null)}

@@ -11,6 +11,20 @@
  function load(){if(asked)return;asked=true;fetch('data/alljobs.json?d='+new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'})).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{j.jobs.forEach(o=>o._s=(o.title+' '+o.employer+' '+o.town+' '+o.where+' '+o.cat+' '+o.snippet).toLowerCase());D=j;fill()}).catch(()=>{err=true;asked=false;fill()})}
  const opt=(id,k,first,vals)=>{const s=document.getElementById(id);if(s.options.length<2)s.innerHTML='<option value="">'+first+'</option>'+vals.map(v=>'<option>'+X(v)+'</option>').join('');s.value=st[k]};
  function fill(){const root=document.getElementById('ajRoot');if(!root)return;const B=root.querySelector('#ajBody');
+  if(err&&window.vJobs&&document.getElementById('ajRoot')){
+   const typed=root.querySelector('#ajQ').value;
+   if(typeof go==='function'&&typeof STATE!=='undefined'&&STATE.view==='alljobs'){
+    go('jobs');
+    const here=document.getElementById('jbRoot');
+    if(here){
+     const note=document.createElement('p');note.className='mj-note';
+     note.textContent='The statewide feed is unavailable. Search current government listings below or choose another job list.';
+     here.prepend(note);
+     if(typed)setTimeout(()=>{const box=here.querySelector('#jbQ');if(box){box.value=typed;box.dispatchEvent(new Event('input',{bubbles:true}))}},0);
+     return;
+    }
+   }
+  }
   if(err){B.innerHTML='<p>Couldn’t load the list. <button type="button" id="ajRetry">Retry</button></p>';return}
   if(!D){B.innerHTML='<p>Loading jobs…</p>';return}
   opt('ajTown','town','All towns',uniq(D.jobs.map(j=>j.town)));opt('ajCat','cat','All kinds of work',uniq(D.jobs.map(j=>j.cat)));
