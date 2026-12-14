@@ -64,21 +64,6 @@
    "status": "lead"
   },
   {
-   "rank": 6,
-   "employer": "Wingman Technology",
-   "title": "IT Field Service Technician",
-   "location": "Providence listing; travel throughout New England",
-   "experience": "Early-career friendly with training, but desktop-support experience and technical knowledge expected",
-   "pay": "$19–$22/hour",
-   "education": "No degree requirement listed in the reviewed advertisement.",
-   "work": "Desktop support, networking, cabling, cameras, access control and audiovisual installation.",
-   "conditions": "Full-time, part-time or contract advertised. Reliable transportation, lifting and ladder work. Working Windows/macOS and networking knowledge required.",
-   "verification": "Detailed advertisement accessible on Indeed; employer website verified, but a matching employer-hosted vacancy was not found. Confirm before publication.",
-   "url": "https://www.indeed.com/viewjob?jk=f3eaa382af977ba3",
-   "site_url": "https://www.wingmantechnology.com/",
-   "status": "lead"
-  },
-  {
    "rank": 7,
    "employer": "Saab",
    "title": "Associate IT Support Professional",
@@ -143,7 +128,7 @@
  ],
  "listing_check": {
   "date": "2026-12-14",
-  "removed": 0,
+  "removed": 1,
   "unverified": 2,
   "held": false
  }

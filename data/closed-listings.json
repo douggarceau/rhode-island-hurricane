@@ -6365,6 +6365,53 @@
      "https://jobs.lever.co/weloglobal/f1d3a94f-b3c4-47c2-b33b-55253a774375"
     ]
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "file": "techjobs.json",
+   "section": "jobs",
+   "reason": "Indeed marks this posting expired.",
+   "item": {
+    "rank": 6,
+    "employer": "Wingman Technology",
+    "title": "IT Field Service Technician",
+    "location": "Providence listing; travel throughout New England",
+    "experience": "Early-career friendly with training, but desktop-support experience and technical knowledge expected",
+    "pay": "$19–$22/hour",
+    "education": "No degree requirement listed in the reviewed advertisement.",
+    "work": "Desktop support, networking, cabling, cameras, access control and audiovisual installation.",
+    "conditions": "Full-time, part-time or contract advertised. Reliable transportation, lifting and ladder work. Working Windows/macOS and networking knowledge required.",
+    "verification": "Detailed advertisement accessible on Indeed; employer website verified, but a matching employer-hosted vacancy was not found. Confirm before publication.",
+    "url": "https://www.indeed.com/viewjob?jk=f3eaa382af977ba3",
+    "site_url": "https://www.wingmantechnology.com/",
+    "status": "lead"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "The job detail page on Coinbase says “Sorry, not found” even from the employer’s directory.",
+   "item": [
+    "Coinbase",
+    "Software Engineer, Wallets, Liquidity and Bridging Team",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 152,405–179,300 annual base; equity/bonus separate",
+    "Check any onboarding, event, or travel conditions in the employer posting.",
+    "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750"
+    ]
+   ]
   }
  ]
 }
