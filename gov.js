@@ -362,7 +362,7 @@ window.gvM=gvM;
   let o=document.getElementById('gvPay');if(!o){o=document.createElement('div');o.id='gvPay';o.style.cssText='margin:8px 0 0';const anchor=document.getElementById('gvHits')||box.closest('label')||box;anchor.insertAdjacentElement('afterend',o)}
   const q=box.value.trim();if(gvN(q).replace(/ /g,'').length<3||!/[a-z]/i.test(q)){o.innerHTML='';return}
   const P=PI&&PI();if(!P||!P.depts){o.innerHTML='';return}
-  if(!isMem()&&!tokG()){o.innerHTML='<p class="gv-sub">Searching every state employee by name is for members. Sign in to search the full state payroll.</p>';return}
+  if(!isMem()&&!tokG()){o.innerHTML='';return}
   o.innerHTML='<p class="gv-sub">Searching the state payroll…</p>';const want=q;
   Promise.all(P.depts.map(d=>prem('payroll/'+d.key+'.json').then(j=>(j.people||[]).map(p=>[p,d.name])).catch(()=>[]))).then(A=>{if(box.value.trim()!==want)return;
    const H=[].concat(...A).filter(x=>gvM(x[0][0]+' '+x[0][1]+' '+x[1],want));
