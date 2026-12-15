@@ -6412,6 +6412,98 @@
      "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750"
     ]
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "ElevenLabs",
+    "Full-Stack Engineer (Frontend Leaning) - Studio",
+    "U",
+    "AI software / engineering",
+    "Remote; Europe; Switzerland; Poland; United Kingdom; Netherlands",
+    2,
+    "Remote",
+    "Role posting",
+    "",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-11-03T10:59:45.047+00:00",
+    "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Together AI",
+    "Technical Writer Intern, Developer Experience (Summer 2027)",
+    "1",
+    "AI business / adoption / technical content",
+    "San Francisco",
+    3,
+    "Not published",
+    "Internship",
+    "$41 a hour",
+    "Early-career designation in employer title",
+    "",
+    "2026-10-26T14:34:44-04:00",
+    "https://job-boards.greenhouse.io/togetherai/jobs/5271149007",
+    "Student enrollment / degree timing mentioned",
+    "Internship"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "SambaNova",
+    "Principal Product Engineer",
+    "4",
+    "AI software / engineering",
+    "San Jose, California, United States",
+    3,
+    "Not published",
+    "Role posting",
+    "$180,000—$255,000 USD",
+    "7+ years of experience in new product introduction, manufacturing engineering, or hardware development",
+    "",
+    "2026-08-17T12:45:36-04:00",
+    "https://sambanova.ai/sambanova-available-positions/?gh_jid=6145241004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Scale AI",
+    "Software Engineer - New Grad",
+    "1",
+    "AI software / engineering",
+    "London, UK",
+    4,
+    "Not published",
+    "Role posting",
+    "",
+    "Early-career designation in employer title",
+    "",
+    "2026-09-14T09:11:20-04:00",
+    "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+    "",
+    "Not published"
+   ]
   }
  ]
 }

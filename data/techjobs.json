@@ -127,9 +127,9 @@
   }
  ],
  "listing_check": {
-  "date": "2026-12-14",
-  "removed": 1,
-  "unverified": 2,
+  "date": "2026-12-15",
+  "removed": 0,
+  "unverified": 1,
   "held": false
  }
 }
