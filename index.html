@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><script src="fpns.js?v=2"></script><meta charset="utf-8"><script id="sharedTime">window.__tm=function(t){t=String(t||"").trim().toLowerCase();if(!t)return null;if(/^noon\b/.test(t))return 720;if(/^midnight\b/.test(t))return 0;var m=/^(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?/.exec(t);if(!m)return null;var h=+m[1],mi=+(m[2]||0);if(h>23||mi>59)return null;if(m[3]){if(h<1||h>12)return null;h=h%12+(m[3][0]==="p"?12:0)}else if(!m[2])return null;return h*60+mi};</script>
+<head><style>@layer tilefit;</style><script src="fpns.js?v=2"></script><meta charset="utf-8"><script id="sharedTime">window.__tm=function(t){t=String(t||"").trim().toLowerCase();if(!t)return null;if(/^noon\b/.test(t))return 720;if(/^midnight\b/.test(t))return 0;var m=/^(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?/.exec(t);if(!m)return null;var h=+m[1],mi=+(m[2]||0);if(h>23||mi>59)return null;if(m[3]){if(h<1||h>12)return null;h=h%12+(m[3][0]==="p"?12:0)}else if(!m[2])return null;return h*60+mi};</script>
 <base href="/">
 <script id="fetchOnce">/* Page scripts share one download of each data file per minute. */(()=>{const f=window.fetch,m=new Map(),re=/^(?:\/|\.\/)?data\/[\w-]+\.json(?:\?\d+)?$/;window.fetch=function(u,o){if(typeof u!=='string'||(o&&o.method&&o.method!=='GET')||!re.test(u))return f.apply(this,arguments);const k=u.split('?')[0].replace(/^\.?\//,''),t=Date.now(),h=m.get(k);if(h&&t-h.t<6e4)return h.p.then(r=>r.clone());const p=f.call(this,u,o);m.set(k,{t,p});p.catch(()=>m.delete(k));return p.then(r=>r.clone())}})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SRZ2YPEXK"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(/[?&]go=mh\b|#mh$/.test(location.href))window['ga-disable-G-0SRZ2YPEXK']=true;gtag('config','G-0SRZ2YPEXK');</script>
@@ -3164,5 +3164,16 @@ go();addEventListener('DOMContentLoaded',go);setTimeout(go,1500)})();</script>
 <script>document.addEventListener("DOMContentLoaded",function(){requestAnimationFrame(function(){var c=document.getElementById("t27cloak");c&&c.remove()})})</script>
 
 <script src="xmas.js?v=2" defer></script><script src="/accounts/account.js?v=10" defer></script>
-<script src="/imx.js?v=b757e9b2d1" defer></script></body>
+<script src="/imx.js?v=b757e9b2d1" defer></script><style id="tiles-uniform">/* Side link boxes are one size on every site: short rectangles that fit the logos (owner's rule, Dec 14, 2026) */
+@layer tilefit{
+a.news-promo,a.np-revenue,a.np-book{box-sizing:border-box!important;aspect-ratio:auto!important;height:120px!important;min-height:0!important;max-height:120px!important;overflow:hidden!important}
+a.news-promo .np-art{flex:1 1 auto!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:8px 8px 0!important}
+a.news-promo .np-art img{width:100%!important;height:100%!important;object-fit:contain!important}
+a.news-promo:is([data-pub=amadeus],[data-pub=enclave]) .np-art img{object-fit:cover!important}
+a.news-promo[data-pub=amadeus] .np-art::after{display:none!important}
+a.np-revenue{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;font-size:22px!important;line-height:1.15!important;padding:10px 14px!important}
+a.np-book{display:flex!important;align-items:center!important;gap:12px!important;padding:8px 12px!important}
+a.np-book img{height:100%!important;width:auto!important;max-width:72px!important;object-fit:cover!important}
+}</style>
+</body>
 </html>
