@@ -17,7 +17,7 @@
   const old=view.querySelector(':scope > .legal-note');if(!html){if(old)old.remove();return}
   if(old&&old.dataset.v===v)return;if(old)old.remove();
   const p=document.createElement('p');p.className='legal-note';p.dataset.v=v;p.setAttribute('role','note');p.innerHTML=html;
-  const bar=view.querySelector(':scope > .ng-bar, :scope > .hp-tabs');if(bar)bar.after(p);else view.insertBefore(p,view.firstChild)}
+  const bar=view.querySelector(':scope > .ng-bar, :scope > .hp-tabs');if(v==='read')view.append(p);else if(bar)bar.after(p);else view.insertBefore(p,view.firstChild)}
  if(typeof window.render==='function'){const r0=window.render;window.render=function(){const out=r0.apply(this,arguments);try{add()}catch(_){}return out}}
  const css=document.createElement('style');css.textContent='#view>.legal-note{margin:0 0 8px;padding:2px 0 2px 8px;border-left:2px solid #E8000B;color:#FFFFFF;font-size:13px!important;line-height:1.4!important}#view>.legal-note b{color:#fff}';
  document.head.appendChild(css);
