@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-13T07:31:10-05:00",
+ "asof": "2026-12-16T07:30:00-05:00",
  "items": [
   {
    "h": "Artificial, the OpenAI film with Andrew Garfield, is due Christmas Day",
@@ -10,43 +10,6 @@
    "town": "National",
    "date": "2026-12-15",
    "rank": 3
-  },
-  {
-   "h": "Cherry Poppin' Daddies Hit Cranston's Historic Park Theatre Friday",
-   "sum": "A Friday rock bill at the Historic Park Theatre & Event Center, per Songkick listings.",
-   "outlet": "Songkick",
-   "url": "https://www.songkick.com/metro-areas/5274-us-providence/genre/rock",
-   "town": "Cranston",
-   "date": "2026-12-07",
-   "rank": 2,
-   "box": true
-  },
-  {
-   "h": "Bon Jovi and Poison Tribute Hits the Stadium Theatre on Jan. 9",
-   "sum": "The tribute show is listed for 8 to 10 p.m. at the Woonsocket venue, per Visit Rhode Island.",
-   "outlet": "Visit Rhode Island",
-   "url": "https://www.visitrhodeisland.com/event/bon-jovi-and-poison-tribute/112815/",
-   "town": "Woonsocket",
-   "date": "2026-12-07",
-   "rank": 4
-  },
-  {
-   "h": "Trinity Rep Names the Cast and Creative Team for Cyrano",
-   "sum": "Jason O'Connell and Brenda Withers adapted the production, and Meredith McDonough makes her directing debut at the theater.",
-   "outlet": "BroadwayWorld",
-   "url": "https://www.broadwayworld.com/rhode-island/article/Cast-and-Creative-Team-Set-for-CYRANO-at-Trinity-Repertory-Company-20261208",
-   "town": "Providence",
-   "date": "2026-12-08",
-   "rank": 3
-  },
-  {
-   "h": "BroadwayWorld Rhode Island Awards Standings Put Anastasia at the Top for Best Ensemble",
-   "sum": "Voting in the 2026 awards is open through December 31.",
-   "outlet": "BroadwayWorld",
-   "url": "https://www.broadwayworld.com/rhode-island/article/Latest-Standings-Announced-For-2026-BroadwayWorld-Rhode-Island-Awards-ANASTASIA-Leads-Best-Ensemble-20261207",
-   "town": "Statewide",
-   "date": "2026-12-07",
-   "rank": 6
   },
   {
    "h": "Billy Gilman Brings Home for the Holidays to Cranston's Park Theatre on Dec. 18",
@@ -94,6 +57,158 @@
    "town": "National",
    "date": "2026-12-13",
    "rank": 3
+  },
+  {
+   "h": "Ballet RI's Nutcracker Opens Its Run at The VETS in Providence",
+   "sum": "Yury Yanowsky's production of Tchaikovsky's holiday ballet plays seven days at the Veterans Memorial Auditorium in Providence.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=ballet-ri-nutcracker-vets-2026",
+   "story": "ballet-ri-nutcracker-vets-2026",
+   "town": "",
+   "date": "2026-12-16",
+   "rank": 2,
+   "box": true
+  },
+  {
+   "h": "Alicia Keys' Hell's Kitchen Runs at PPAC Through Dec. 20",
+   "sum": "The Broadway musical built on Alicia Keys' hits and new songs plays eight shows at PPAC, Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=hells-kitchen-alicia-keys-ppac-dec-15-20-2026",
+   "story": "hells-kitchen-alicia-keys-ppac-dec-15-20-2026",
+   "town": "",
+   "date": "2026-12-16",
+   "rank": 2,
+   "lead": true
+  },
+  {
+   "h": "Bon Jovi, Poison and Beatles Tributes Open 2027 at Woonsocket's Stadium Theatre",
+   "sum": "Always Jovi, with Trixter's Steve Brown, shares a Jan.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=stadium-theatre-woonsocket-bon-jovi-poison-beatles-tributes-january-2027",
+   "story": "stadium-theatre-woonsocket-bon-jovi-poison-beatles-tributes-january-2027",
+   "town": "",
+   "date": "2026-12-15",
+   "rank": 4
+  },
+  {
+   "h": "Hearthside House in Lincoln Sets Final Holiday Tours, With Live Music, Dec. 19–29",
+   "sum": "The 1810 stone mansion opens two more afternoons of decade-by-decade Christmas rooms, then a guided low-light evening tour on Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=hearthside-house-lincoln-decades-of-decking-the-halls-evening-tour-dec-19-29-2026",
+   "story": "hearthside-house-lincoln-decades-of-decking-the-halls-evening-tour-dec-19-29-2026",
+   "town": "",
+   "date": "2026-12-15",
+   "rank": 5
+  },
+  {
+   "h": "Lydia Lunch at Alchemy, Winter Solstice at Fête: Providence Rock Before Christmas",
+   "sum": "Lydia Lunch plays Alchemy on Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=providence-rock-before-christmas-lydia-lunch-alchemy-winter-solstice-fete-dec-2026",
+   "story": "providence-rock-before-christmas-lydia-lunch-alchemy-winter-solstice-fete-dec-2026",
+   "town": "",
+   "date": "2026-12-14",
+   "rank": 4
+  },
+  {
+   "h": "The Gamm's 'It's a Wonderful Life' Radio Play Runs in Warwick Through Dec. 27",
+   "sum": "Tony Estrella directs Joe Landry's live radio adaptation, set at the fictional station WGAM in Warwick, with performances Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=gamm-its-a-wonderful-life-live-radio-play-warwick-dec-16-27-2026",
+   "story": "gamm-its-a-wonderful-life-live-radio-play-warwick-dec-16-27-2026",
+   "town": "",
+   "date": "2026-12-14",
+   "rank": 6
+  },
+  {
+   "h": "RISD Museum Marks 150 Years With 'In the Making,' on View Through Aug. 1",
+   "sum": "More than 50 objects trace how and why works entered the museum's collection, in an exhibition curated by Emily Banas.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=risd-museum-in-the-making-150-years-collecting-providence-2026",
+   "story": "risd-museum-in-the-making-150-years-collecting-providence-2026",
+   "town": "",
+   "date": "2026-12-14",
+   "rank": 8
+  },
+  {
+   "h": "Imago Gallery's \"Radiant Winter\" Exhibition Enters Final Week in Warren",
+   "sum": "The Imago Foundation for the Arts group show of paintings, sculpture, jewelry, prints and photography closes Sunday, Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=imago-gallery-radiant-winter-warren-final-week-dec-20-2026",
+   "story": "imago-gallery-radiant-winter-warren-final-week-dec-20-2026",
+   "town": "",
+   "date": "2026-12-13",
+   "rank": 9
+  },
+  {
+   "h": "Jane Pickens Theater Pairs Holiday Films With Live Music in Newport, Dec. 12–23",
+   "sum": "The Touro Street theater's Holidays at the JPT series runs 13 screenings and concerts over 12 days, from Canadian Brass to a rock set before Christmas Vacation.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=jane-pickens-holidays-at-the-jpt-films-live-music-newport-dec-12-23-2026",
+   "story": "jane-pickens-holidays-at-the-jpt-films-live-music-newport-dec-12-23-2026",
+   "town": "",
+   "date": "2026-12-12",
+   "rank": 6
+  },
+  {
+   "h": "The Met in Pawtucket Sets Holiday Run, Black Sabbath Tribute for New Year's Eve",
+   "sum": "The Pawtucket club lists the Blaster Holiday Show, two Blackbeard's events, The Wicked on Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=the-met-pawtucket-holiday-new-years-eve-wicked-sabbath-tribute-2026",
+   "story": "the-met-pawtucket-holiday-new-years-eve-wicked-sabbath-tribute-2026",
+   "town": "",
+   "date": "2026-12-11",
+   "rank": 8
+  },
+  {
+   "h": "newportFILM Brings Back Wild Solstice Shorts and Live Music in Newport, Dec. 20",
+   "sum": "Four documentary shorts and a Son Jarocho set by Xocoyotzin Moraza fill the second edition of the solstice program at the Jane Pickens Theater.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=newportfilm-wild-solstice-jane-pickens-newport-dec-20-2026",
+   "story": "newportfilm-wild-solstice-jane-pickens-newport-dec-20-2026",
+   "town": "",
+   "date": "2026-12-11",
+   "rank": 10
+  },
+  {
+   "h": "Providence Art Club's Little Pictures Show Enters Final Two Weeks",
+   "sum": "More than 800 small works by over 140 New England artists, each priced at $350 or less, are on sale on Thomas Street through Dec.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=providence-art-club-little-pictures-show-122nd-year-dec-23-2026",
+   "story": "providence-art-club-little-pictures-show-122nd-year-dec-23-2026",
+   "town": "",
+   "date": "2026-12-11",
+   "rank": 10
+  },
+  {
+   "h": "Rhode Island Weekend Guide, Dec. 18–20: The Nutcracker, The Met and Newport Films",
+   "sum": "Holiday theater in four towns, two nights of local bands at The Met in Pawtucket and a full holiday film and concert schedule at Newport's Jane Pickens Theater.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=ri-weekend-guide-nutcracker-met-pawtucket-wild-solstice-dec-18-20-2026",
+   "story": "ri-weekend-guide-nutcracker-met-pawtucket-wild-solstice-dec-18-20-2026",
+   "town": "",
+   "date": "2026-12-11",
+   "rank": 4
+  },
+  {
+   "h": "Eileen Ivers and Universal Roots Set for Newport's Jane Pickens Theater on March 14",
+   "sum": "The Grammy-winning fiddler and original Riverdance soloist plays the Jane Pickens Theater & Event Center the weekend of St.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=eileen-ivers-universal-roots-jane-pickens-newport-march-14-2027",
+   "story": "eileen-ivers-universal-roots-jane-pickens-newport-march-14-2027",
+   "town": "",
+   "date": "2026-12-10",
+   "rank": 10
+  },
+  {
+   "h": "Rhode Island Today and Tonight: Hell's Kitchen, Turas and A Christmas Carol",
+   "sum": "Wednesday listings in Newport, Providence and Woonsocket, with times from each venue's listing.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-16",
+   "story": "today-and-tonight-2026-12-16",
+   "town": "Statewide",
+   "date": "2026-12-16",
+   "rank": 1
   }
  ]
 }
