@@ -6504,6 +6504,176 @@
     "",
     "Not published"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Senior Software Engineer, Robotics",
+    "3",
+    "Robotics / vision / autonomy",
+    "Boston, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$220,000—$292,000 USD",
+    "Proficient C++ Developer: Minimum of 5 years of hands-on experience developing production-ready software solutions in C++.",
+    "",
+    "2026-07-29T09:58:13-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5009089007?gh_jid=5009089007",
+    "Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "deadline 2026-12-15 passed",
+   "item": [
+    "Fidelity Investments",
+    "Principal AI/ML Engineer",
+    "4",
+    "AI software / engineering",
+    "Westlake, TX",
+    3,
+    "Not published",
+    "Role posting",
+    "",
+    "Staff/principal/founding title; editorial level mapping",
+    "2026-12-15",
+    "2026-11-04",
+    "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Westlake-TX/Principal-AI-ML-Engineer_2137730",
+    "Sponsorship restriction mentioned",
+    "Full time"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Cognition",
+    "Applied AI Engineer",
+    "U",
+    "Applied AI / customer solutions",
+    "San Francisco; New York City; London",
+    3,
+    "On-site",
+    "Role posting",
+    "$180K – $225K • Offers Equity",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2025-10-23T20:55:52.841+00:00",
+    "https://jobs.ashbyhq.com/cognition/811c3f5a-b26d-4162-b49b-93890a91794d/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Mistral AI",
+    "Applied AI, Forward Deployed Machine Learning Engineer - (Internship)",
+    "1",
+    "Applied AI / customer solutions",
+    "Paris",
+    4,
+    "Not published",
+    "Internship",
+    "",
+    "Early-career designation in employer title",
+    "",
+    "2026-09-14T09:15:24.530+00:00",
+    "https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b/application",
+    "Student enrollment / degree timing mentioned",
+    "Intern"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Software Engineer - Crypto Data Foundations",
+    4,
+    "2+ years experience stated",
+    "Software, IT & quality assurance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 152,405–179,300 annual base; equity/bonus separate",
+    "Check any onboarding, event, or travel conditions in the employer posting.; Language proficiency requirement; see title and source; Contract / freelance wording in posting; confirm engagement terms",
+    "https://www.coinbase.com/careers/positions/8304038?gh_jid=8304038",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8304038?gh_jid=8304038"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Executive Assistant (Operations & Client Coordination)",
+    4,
+    "2+ years experience stated",
+    "Administration, data entry & operations",
+    "Kenya; South Africa",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Freelance / independent contractor (description)",
+    "",
+    "Contract / freelance wording in posting; confirm engagement terms",
+    "https://apply.workable.com/pavago/j/D8FCD42FDE/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/D8FCD42FDE/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Ashby",
+    "Recruiting Operations Consultant",
+    4,
+    "2+ years experience stated",
+    "HR & recruiting",
+    "Remote - European Union",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full time",
+    "€78,000 – €142,375 • Offers Equity • Multiple Ranges (employer range; location/level conditions apply)",
+    "",
+    "https://jobs.ashbyhq.com/Ashby/56941cfb-f595-4df7-9051-d514fffbe113",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/Ashby/56941cfb-f595-4df7-9051-d514fffbe113"
+    ]
+   ]
   }
  ]
 }
