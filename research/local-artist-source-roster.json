@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "hub": "rhode-island",
+  "as_of": "2026-12-16",
+  "matrix_version": "2026-12-16.4",
+  "target_individuals": 500,
+  "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects.",
+  "verified_source_individuals": 12,
+  "verified_source_collectives": 1,
+  "candidates": 0,
+  "records": [
+    {
+      "canonical_id": "gwen-kavanaugh",
+      "public_professional_name": "Gwen Kavanaugh",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island; Newport Folk Festival and URI documented on portfolio",
+      "public_source_urls": [
+        "https://gwenkphotos.my.canva.site/photos"
+      ],
+      "evidence": "Public portfolio documents live-music photography in Rhode Island.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "rick-farrell",
+      "public_professional_name": "Rick Farrell",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://www.narrowscenter.org/then-now/"
+      ],
+      "evidence": "Organizing arts center documents Providence-based concert photographer and regional work.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "richard-mccaffrey",
+      "public_professional_name": "Richard McCaffrey",
+      "subject_type": "individual",
+      "categories": [
+        1,
+        19
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://www.narrowscenter.org/then-now/"
+      ],
+      "evidence": "Exhibiting arts center identifies Providence-based music industry photographer.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "vinnie-bellows",
+      "public_professional_name": "Vinnie Bellows",
+      "subject_type": "individual",
+      "categories": [
+        1,
+        4,
+        12,
+        15
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://www.476pro.com/home"
+      ],
+      "evidence": "Own production site names Bellows and documents local live-event videography and sound work.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "kerry-quinn",
+      "public_professional_name": "Kerry Quinn",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Cumberland, RI documented exhibition",
+      "public_source_urls": [
+        "https://rilivemusic.com/kerry-quinn-concert-photographer/"
+      ],
+      "evidence": "Local publication documents public Rhode Island exhibit; artist portfolio and organizer listing to be followed.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "mary-gazda",
+      "public_professional_name": "Mary Gazda",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "nancy-nielsen",
+      "public_professional_name": "Nancy Nielsen",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "nina-ackmann",
+      "public_professional_name": "Nina Ackmann",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "patricia-newell",
+      "public_professional_name": "Patricia Newell",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "paul-murray",
+      "public_professional_name": "Paul Murray",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "sandra-king",
+      "public_professional_name": "Sandra King",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "timothy-murphy",
+      "public_professional_name": "Timothy Murphy",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via North Kingstown association",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "timeless",
+      "public_professional_name": "Timeless",
+      "subject_type": "collective",
+      "categories": [
+        3,
+        68
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://www.timelessri.com/epk"
+      ],
+      "evidence": "Official band press kit identifies Rhode Island roots and local live performance.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    }
+  ]
+}
