@@ -4,10 +4,10 @@
   "as_of": "2026-12-16",
   "matrix_version": "2026-12-16.4",
   "target_individuals": 500,
-  "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects.",
-  "verified_source_individuals": 12,
+  "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
+  "verified_source_individuals": 61,
   "verified_source_collectives": 1,
-  "candidates": 0,
+  "candidates": 3,
   "records": [
     {
       "canonical_id": "gwen-kavanaugh",
@@ -208,6 +208,900 @@
       "evidence": "Official band press kit identifies Rhode Island roots and local live performance.",
       "verified_at": "2026-12-16",
       "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-jim-macnie",
+      "public_professional_name": "Jim Macnie",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Hip Hop @ Nite",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-ricky-j",
+      "public_professional_name": "Ricky J",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Sunday Morning Jazz",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-pj-eastman",
+      "public_professional_name": "PJ Eastman",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Shades of Blue",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-matt-mania",
+      "public_professional_name": "Matt Mania",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Shades of Blue / The Trip",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-larry-phillips",
+      "public_professional_name": "Larry Phillips",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Shades of Blue",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-peter-dante",
+      "public_professional_name": "Peter Dante",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Reggae Showcase",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-michael-stevenson",
+      "public_professional_name": "Michael Stevenson",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The French Connection (possible Mike Stevenson alias not counted separately)",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-wayne-cresser",
+      "public_professional_name": "Wayne Cresser",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Picture This",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-just-nate",
+      "public_professional_name": "Just Nate",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Layin’ In The Groove",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-bill-melone",
+      "public_professional_name": "Bill Melone",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Swing Shift",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-allen-lawton",
+      "public_professional_name": "Allen Lawton",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Divertimento",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-thomas-duksta",
+      "public_professional_name": "Thomas Duksta",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Traditions",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-erika-huntley",
+      "public_professional_name": "Erika Huntley",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Jazz Journey",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-gordon-foreman",
+      "public_professional_name": "Gordon Foreman",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Jazz Explorer",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-david-house",
+      "public_professional_name": "David House",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Divertimento",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-liam-diadamo",
+      "public_professional_name": "Liam DiAdamo",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Named program host",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-jacob-iacobucci",
+      "public_professional_name": "Jacob Iacobucci",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Long Live Rock & Roll",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-liz-oconnor",
+      "public_professional_name": "Liz OConnor",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The Graveyard Shift",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-tom-oconnell",
+      "public_professional_name": "Tom OConnell",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: 47 North Adventures",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-mark-radigan",
+      "public_professional_name": "Mark Radigan",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Marks Remarks",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-isaac-gonzalez",
+      "public_professional_name": "Isaac Gonzalez",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Hour of Power",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-kaylee-good",
+      "public_professional_name": "Kaylee Good",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Named program host",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-dino-d",
+      "public_professional_name": "Dino D.",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The Garage",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-tish-adams",
+      "public_professional_name": "Tish Adams",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The Vocalists & Localists Show",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-ron-marsh",
+      "public_professional_name": "Ron Marsh",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Divertimento",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-dj-lawrence",
+      "public_professional_name": "DJ Lawrence",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The Show",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-dan-ferguson",
+      "public_professional_name": "Dan Ferguson",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The Boudin Barndance",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-aidan-cahill",
+      "public_professional_name": "Aidan Cahill",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Record Shop Radio",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-james-thompson",
+      "public_professional_name": "James Thompson",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Jazz",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-jim-brows",
+      "public_professional_name": "Jim Brows",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Real Rap Radio",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-glenn-lawrence",
+      "public_professional_name": "Glenn Lawrence",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: The Bluegrass Breakdown",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-jim-morgan",
+      "public_professional_name": "Jim Morgan",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Delirium",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-joe-mooney",
+      "public_professional_name": "Joe Mooney",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: After Hours",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-dj-big-joe",
+      "public_professional_name": "DJ Big Joe",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Cape Verdean Afro Beat",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-dj-baby-matt",
+      "public_professional_name": "DJ Baby Matt",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Top Rank Radio Show",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wriu-90-3-fm-greg-young",
+      "public_professional_name": "Greg Young",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WRIU 90.3 FM",
+      "public_source_urls": [
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "Named on the official URI station program guide: Alchemy",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-doug-94-hjy",
+      "public_professional_name": "Doug (94 HJY)",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/featured/doug-jenn/about/"
+      ],
+      "evidence": "Official station co-host profile; local recurring show.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-jenn-94-hjy",
+      "public_professional_name": "Jenn (94 HJY)",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/featured/doug-jenn/about/"
+      ],
+      "evidence": "Official station co-host profile; local recurring show.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-scarpetti",
+      "public_professional_name": "Scarpetti",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/"
+      ],
+      "evidence": "Named in official station show listings.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-kevin-mulhern",
+      "public_professional_name": "Kevin Mulhern",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/"
+      ],
+      "evidence": "Named in official station show listings.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wwkx-106-3-the-wolf-will-gilbert",
+      "public_professional_name": "Will Gilbert",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WWKX 106.3 The Wolf",
+      "public_source_urls": [
+        "https://www.thewolf1063.com/shows/"
+      ],
+      "evidence": "Listed in official station schedule; regional station affiliation.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wwkx-106-3-the-wolf-heather-gersten",
+      "public_professional_name": "Heather Gersten",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WWKX 106.3 The Wolf",
+      "public_source_urls": [
+        "https://www.thewolf1063.com/shows/"
+      ],
+      "evidence": "Listed in official station schedule; regional station affiliation.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wwkx-106-3-the-wolf-mike-english",
+      "public_professional_name": "Mike English",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WWKX 106.3 The Wolf",
+      "public_source_urls": [
+        "https://www.thewolf1063.com/shows/"
+      ],
+      "evidence": "Listed in official station schedule; regional station affiliation.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-630-am-99-7-fm-gene-valicenti",
+      "public_professional_name": "Gene Valicenti",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WPRO 630 AM / 99.7 FM",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/"
+      ],
+      "evidence": "Named local show in the official WPRO schedule.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-630-am-99-7-fm-tara-granahan",
+      "public_professional_name": "Tara Granahan",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WPRO 630 AM / 99.7 FM",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/"
+      ],
+      "evidence": "Named local show in the official WPRO schedule.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-630-am-99-7-fm-matt-allen",
+      "public_professional_name": "Matt Allen",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WPRO 630 AM / 99.7 FM",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/"
+      ],
+      "evidence": "Named local show in the official WPRO schedule.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-630-am-99-7-fm-dan-yorke",
+      "public_professional_name": "Dan Yorke",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WPRO 630 AM / 99.7 FM",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/"
+      ],
+      "evidence": "Named local show in the official WPRO schedule.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-630-am-99-7-fm-bill-haberman",
+      "public_professional_name": "Bill Haberman",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WPRO 630 AM / 99.7 FM",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/"
+      ],
+      "evidence": "Named local show in the official WPRO schedule.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wnri-1380-am-99-9-fm-jeff-gamache",
+      "public_professional_name": "Jeff Gamache",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WNRI 1380 AM / 99.9 FM",
+      "public_source_urls": [
+        "https://wnri.com/"
+      ],
+      "evidence": "Official station identifies a named local news program.",
+      "verified_at": "2026-12-16",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjj-920-am-jim-polito",
+      "public_professional_name": "Jim Polito",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJJ 920 AM",
+      "public_source_urls": [
+        "https://www.iheart.com/live/newsradio-920-whjj-3223/"
+      ],
+      "evidence": "Official WHJJ listing; regional program, verify individual Rhode Island-based or distinctly local reporting before counting.",
+      "verified_at": "2026-12-16",
+      "status": "candidate"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-kayla",
+      "public_professional_name": "Kayla",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/"
+      ],
+      "evidence": "Listed by station; independently verify local connection, not remote network syndication.",
+      "verified_at": "2026-12-16",
+      "status": "candidate"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-steph",
+      "public_professional_name": "Steph",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/"
+      ],
+      "evidence": "Listed by station; independently verify local connection, not remote network syndication.",
+      "verified_at": "2026-12-16",
+      "status": "candidate"
+    }
+  ],
+  "priority_media_sources": [
+    {
+      "name": "94 HJY / WHJY",
+      "priority": 1,
+      "format": "rock",
+      "calendar": "https://94hjy.iheart.com/calendar/",
+      "site": "https://94hjy.iheart.com/",
+      "official_live_player": "https://www.iheart.com/live/94-hjy-2049/?embed=true",
+      "official_logo": "https://i.iheart.com/v3/catalog/live/2049?ops=ratio%281%2C1%29%2Cscale%28166%2C0%29&cacheable=true",
+      "watch": "Check first daily: local concerts, station-hosted appearances, community events, interviews, competitions, giveaways and schedule changes. No sports or out-of-state listing unless existing editorial rules permit."
+    },
+    {
+      "name": "WHJJ 920 AM",
+      "priority": 2,
+      "format": "news/talk",
+      "site": "https://www.iheart.com/live/newsradio-920-whjj-3223/",
+      "official_live_player": "https://www.iheart.com/live/newsradio-920-whjj-3223/?embed=true",
+      "watch": "Local reporting, community appearances and broadcast personalities. National syndicated shows do not count as local people."
+    },
+    {
+      "name": "WPRO 630 AM / 99.7 FM",
+      "priority": 3,
+      "format": "news/talk",
+      "site": "https://www.997wpro.com/",
+      "official_live_player": "https://www.997wpro.com/player",
+      "schedule": "https://www.997wpro.com/shows/",
+      "watch": "Local on-air personalities, local interviews and station events."
+    },
+    {
+      "name": "106.3 The Wolf",
+      "priority": 4,
+      "format": "classic rock",
+      "site": "https://www.thewolf1063.com/",
+      "schedule": "https://www.thewolf1063.com/shows/"
+    },
+    {
+      "name": "WRIU 90.3 FM",
+      "priority": 5,
+      "format": "community/college",
+      "site": "https://wriu.org/",
+      "schedule": "https://wriu.org/program-guide/"
+    },
+    {
+      "name": "WBRU",
+      "priority": 6,
+      "format": "student-run radio and multimedia",
+      "site": "https://www.wbru.com/about"
+    },
+    {
+      "name": "WNRI",
+      "priority": 7,
+      "format": "community/news/talk",
+      "site": "https://wnri.com/"
+    },
+    {
+      "name": "The Providence Journal",
+      "priority": 8,
+      "format": "local newspaper",
+      "site": "https://www.providencejournal.com/",
+      "watch": "Use as supplementary local press source; link to the original, no republishing or paywall bypass."
     }
   ]
 }
