@@ -8,15 +8,18 @@
   "category_searches": 68,
   "coverage_limitations": "One discovery query per category and venue; not all keyword variants or individual social accounts. Direct primary retrieval does not establish full date-level validation. Recurring schedules applied only to advertised days of the immediate week; holiday/special changes still require rechecking. No paid scraping.",
   "counts": {
-    "primary_retrieved": 82,
-    "blocked": 1,
-    "pending": 17,
-    "venues_with_extracted_events": 57,
-    "new_events": 78,
-    "updated_existing": 4,
-    "duplicate_candidates_merged": 5,
+    "primary_retrieved": 92,
+    "blocked": 4,
+    "pending": 4,
+    "venues_with_extracted_events": 61,
+    "new_events": 89,
+    "updated_existing": 6,
+    "duplicate_candidates_merged": 7,
     "confirmed_cancellations": 0,
-    "skipped": []
+    "skipped": [],
+    "concurrent_removals_preserved": 1,
+    "source_linked_news_briefs": 2,
+    "full_articles": 0
   },
   "venues": [
     {
@@ -44,7 +47,8 @@
           "url": "https://www.newportharborisland.com/dine/1639/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Runway 41",
@@ -71,7 +75,8 @@
           "url": "https://runway41bar.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Wally's Weiners PVD",
@@ -97,7 +102,8 @@
           "url": "https://www.findtrivia.us/ri/providence/wallys-weiners-pvd"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Dave's Bar and Grill",
@@ -124,7 +130,8 @@
           "url": "https://suumer.com/places/venue-e594d69a2f76dee60051"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Black Sheep",
@@ -150,7 +157,8 @@
           "url": "https://s3.amazonaws.com/pvdmeetings-elixir-prod-789890001351/minutes/providence-board-of-licenses/1096147/572325.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3P2I45HD556J3DHU%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T081417Z&X-Amz-Expires=3600&X-Amz-Signature=b44bb9a197541db1cef54208aca3526524f49a92be8cd9c5977496356169d242&X-Amz-SignedHeaders=host#page=2"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Shannon View Inn",
@@ -176,7 +184,8 @@
           "url": "https://www.findtrivia.us/ri/warwick/shannon-view-inn"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "LJ's Kitchen",
@@ -203,7 +212,8 @@
           "url": "https://www.woonsocketradioandtv.com/page.php?file=event-calendar.php&title=Event+Calendar&type=custom_page"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "St Joseph Veterans Association",
@@ -229,7 +239,8 @@
           "url": "https://suumer.com/nights/venue-797ff474c921e07cafe7/karaoke-thursday"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Jack's Irish & Italian Pizza Pub",
@@ -255,7 +266,8 @@
           "url": "https://suumer.com/nights/venue-34d7c1a24bda6aa9386b/trivia-wednesday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "River Falls",
@@ -281,7 +293,8 @@
           "url": "https://www.orionsmap.com/venues/ri/woonsocket/river-falls?event=1a7ec116-7803-4a56-a4ed-b823e0c93dfc"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Spumoni's Restaurant",
@@ -308,7 +321,8 @@
           "url": "https://www.orionsmap.com/venues/ri/pawtucket/spumonis?event=703c4c79-b1b0-4e75-b4f3-887d476c9c89"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Khoo Restaurant",
@@ -334,7 +348,8 @@
           "url": "https://www.meetdaisy.co/calendars/khoo-restaurant"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Moniker Brewery",
@@ -361,7 +376,8 @@
           "url": "https://www.orionsmap.com/venues/ri/providence/moniker-brewery?event=d91985fc-6eab-42c7-a171-1235e8d71458"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Chan's Fine Oriental Dining",
@@ -387,7 +403,8 @@
           "url": "https://www.orionsmap.com/venues/ri/woonsocket/chans-fine-oriental-dining?event=9fb8ef57-7182-43ba-b7ea-057b92e9588b"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Miller's Crossing",
@@ -413,7 +430,8 @@
           "url": "https://www.orionsmap.com/venues/ri/warwick/millers-crossing?event=184963a9-baab-4044-b23f-0d67acf9d407"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "PB & Js",
@@ -439,7 +457,8 @@
           "url": "https://suumer.com/nights/venue-9bc866f85094e8dca5d1/trivia-thursday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Foolproof Brewery",
@@ -466,7 +485,8 @@
           "url": "https://venunite.com/ri/venues/foolproof-brewing-company-pawtucket-pawtucket-ri"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Skeff's Pub",
@@ -493,7 +513,8 @@
           "url": "https://suumer.com/places/venue-42f948cbaa2428d1d4ea"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Sullivans Publick House",
@@ -519,7 +540,8 @@
           "url": "https://suumer.com/nights/venue-40693e145fdc5a3b108e/trivia-thursday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Picasso's Pizza",
@@ -545,7 +567,8 @@
           "url": "https://www.orionsmap.com/venues/ri/warwick/picassos-pizza?event=6a9b51e0-e03e-45d0-9da4-04ecc907e95b"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Finn's Harborside",
@@ -572,7 +595,8 @@
           "url": "https://www.orionsmap.com/venues/ri/east-greenwich/finns-harborside?event=e5fd3bc4-2227-4792-8286-639253a504b7"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Mirabar",
@@ -599,7 +623,8 @@
           "url": "https://suumer.com/places/venue-807cd7a2f692b13c6bb5"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Koury's Tavern",
@@ -626,7 +651,8 @@
           "url": "https://www.orionsmap.com/venues/ri/cumberland/kourys-tavern"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "McBride's Pub",
@@ -653,7 +679,8 @@
           "url": "https://mcbrides-pub.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "O'Rourkes Bar & Grill",
@@ -680,7 +707,8 @@
           "url": "https://www.orionsmap.com/venues/ri/warwick/orourkes-bar-and-grill?event=4d77207b-c572-4e81-bc25-d213a150b06e"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Long Live Beerworks",
@@ -707,7 +735,8 @@
           "url": "https://www.meetdaisy.co/calendars/long-live-beerworks"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Twin Willows Restaurant",
@@ -734,7 +763,8 @@
           "url": "https://suumer.com/places/venue-14075c2c7cbcd1ec7fbb"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Ogie's Trailer Park",
@@ -761,7 +791,8 @@
           "url": "https://www.findtrivia.us/ri/providence/ogies-trailer-park"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Hometown Tavern",
@@ -788,7 +819,8 @@
           "url": "https://www.orionsmap.com/venues/ri/warren/hometown-tavern?event=bb493a38-9620-42a9-aa76-dbedf45c1d68"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Providence Eagle",
@@ -815,7 +847,8 @@
           "url": "https://suumer.com/places/venue-ff9198fdba67789d35d9"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Newport Vineyards",
@@ -842,7 +875,8 @@
           "url": "https://newportvineyards.com/winter-events-in-newport/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Pivotal Brewing",
@@ -869,7 +903,8 @@
           "url": "https://pivotalbrewing.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Newport Craft",
@@ -896,7 +931,8 @@
           "url": "https://www.orionsmap.com/venues/ri/newport/newport-craft-brewing-and-distilling-co?event=6f54a35b-ec9b-48db-be28-9729674e81c2"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Escada Bar & Grill",
@@ -922,7 +958,8 @@
           "url": "https://www.findtrivia.us/ri/johnston/escada-bar-grill"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Brick Pizza Co.",
@@ -948,7 +985,8 @@
           "url": "https://www.visitrhodeisland.com/event/christmas-classics-trivia/112935/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Harmony Cafe",
@@ -974,7 +1012,8 @@
           "url": "https://karaokeandtrivia.com/venue/harmony-cafe-lincoln"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Malted Barley",
@@ -1001,7 +1040,8 @@
           "url": "https://www.findtrivia.us/ri/providence/the-malted-barley"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Breachway Grill",
@@ -1028,7 +1068,8 @@
           "url": "https://www.breachwaygrill.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Camp Nowhere",
@@ -1055,7 +1096,8 @@
           "url": "https://karaokeandtrivia.com/venue/camp-nowhere-north-providence"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Aidan's Pub",
@@ -1082,7 +1124,8 @@
           "url": "https://www.orionsmap.com/venues/ri/bristol/aidans-pub?event=5e72e72d-7162-471b-b489-fc466fa29fcb"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Our Spot",
@@ -1109,7 +1152,8 @@
           "url": "https://www.foodyas.com/US/Pawtucket/401185926401872/Our-Spot-Bar-%26-Grill"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Gregg's Restaurant",
@@ -1135,7 +1179,8 @@
           "url": "https://triviascout.com/bar/greggs-restaurants"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Portside Tavern",
@@ -1162,7 +1207,8 @@
           "url": "https://www.portsidetavern.com/make-reservations"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Snookers",
@@ -1189,7 +1235,8 @@
           "url": "https://www.snookersri.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Gregg's Restaurant",
@@ -1215,7 +1262,8 @@
           "url": "https://www.orionsmap.com/venues/ri/east-providence/greggs-east-providence?event=0bd95e1a-2cee-4c32-bd27-1525f82cadfd"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Brass Monkey",
@@ -1242,7 +1290,8 @@
           "url": "https://theamericanoutlaws.com/chapters/providence"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Cool Pickle",
@@ -1269,7 +1318,8 @@
           "url": "https://coolpicklerestaurantbar.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "PPAC",
@@ -1295,7 +1345,8 @@
           "url": "https://www.broadway.org/theatres/providence-performing-arts-center-providence"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Jane Pickens Theater",
@@ -1321,15 +1372,18 @@
           "url": "https://spectaclelive.com/venue/jane-pickens-film-event-center/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Venue at Wilcox Tavern",
       "locality": "Charlestown",
       "roster_source": "https://purnayogashala.com/practice",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.getthevenue.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -1345,7 +1399,17 @@
           "url": "https://rhodeislandhurricane.com/"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Holiday Tree Lighting and Artisan Market at Wilcox Tavern",
+          "url": "https://rhodyoutings.com/events/holiday-tree-lighting-and-artisan-market-at-wilcox-tavern/"
+        },
+        {
+          "title": "The Venue at Wilcox Tavern, 5153 old post Road, Charlestown, RI",
+          "url": "https://www.evepla.com/US/Charlestown/821698457703692/The-Venue-at-Wilcox-Tavern"
+        }
+      ]
     },
     {
       "venue": "Untapped Games",
@@ -1369,16 +1433,28 @@
           "url": "https://www.meetup.com/rigaming/events/317599629/?eventOrigin=find_city_landing_topical_event"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "Untapped Games, Pawtucket: Riftbound Events · RiftIndex",
+          "url": "https://riftindex.com/stores/5225-untapped-games"
+        },
+        {
+          "title": "Untapped Games events calendar: 7 upcoming dates, Pawtucket, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-3f00871695f1969273df"
+        }
+      ]
     },
     {
       "venue": "New Harvest Café",
       "locality": "Providence",
       "roster_source": "https://oceanstatechess.com/event/providence-gambit-chess-club/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
-      "primary_event_candidates": 0,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://oceanstatechess.com/event/"
+      ],
+      "primary_event_candidates": 1,
       "discovery_leads": [
         {
           "title": "OSCA Monthly – Providence Gambit Chess Club (Providence, RI) – 3rd Wednesday Every Month · 5AM North Providence",
@@ -1393,7 +1469,17 @@
           "url": "https://5amnorthprovidenceri.com/ri/north-providence/events/evt_gZrU6UF7oMUb"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Dated or explicitly recurring events retrieved from venue, organizer, or authorized ticket seller.",
+      "followup_discovery_leads": [
+        {
+          "title": "OSCA Monthly – Providence Gambit Chess Club (Providence, RI) – 3rd Wednesday Every Month · 5AM North Providence",
+          "url": "https://5amnorthprovidenceri.com/events/evt_gZrU6UF7oMUb"
+        },
+        {
+          "title": "Events from December 15 – March 27, 2027 – Ocean State Chess Association",
+          "url": "https://oceanstatechess.com/event/"
+        }
+      ]
     },
     {
       "venue": "Stadium Theatre",
@@ -1419,7 +1505,8 @@
           "url": "https://www.axs.com/venues/133497/stadium-theatre-woonsocket-tickets?page=2&staticDetails=staticDetails&t_originalReferringURL="
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Contemporary Theater Company",
@@ -1445,7 +1532,8 @@
           "url": "https://gct.loud.us/venues/contemporary-theater-company"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Historic Park Theatre & Event Center",
@@ -1472,7 +1560,8 @@
           "url": "https://spectaclelive.com/venue/historic-park-theatre-and-event-center/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The VETS",
@@ -1498,7 +1587,8 @@
           "url": "https://tonightinprovidence.com/venues/the-vets/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Arctic Playhouse",
@@ -1524,7 +1614,8 @@
           "url": "https://thearcticplayhouse.com/shows/2025/g-2026/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Granite Theatre",
@@ -1550,7 +1641,8 @@
           "url": "https://www.granitetheatre.org/contact-us"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Chelsea's Restaurant",
@@ -1574,7 +1666,17 @@
           "url": "https://www.visitrhodeisland.com/listing/chelseas-restaurant/4808/"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "Chelsea's Restaurant | Middletown, RI | Discover Newport",
+          "url": "https://www.discovernewport.org/listing/chelseas-restaurant/3104/"
+        },
+        {
+          "title": "Chelsea's Restaurant | Middletown, RI 02842",
+          "url": "https://www.visitrhodeisland.com/listing/chelseas-restaurant/4808/"
+        }
+      ]
     },
     {
       "venue": "Jack's Place",
@@ -1601,7 +1703,8 @@
           "url": "https://www.findtrivia.us/ri/south-kingstown"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Myrtle",
@@ -1627,7 +1730,8 @@
           "url": "https://www.orionsmap.com/venues/ri/east-providence/myrtle?event=5bd60411-da94-4a51-a928-15a95cf34df2"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Narragansett Café",
@@ -1653,14 +1757,15 @@
           "url": "https://www.orionsmap.com/venues/ri/jamestown/narragansett-cafe?event=394e5cb9-4143-42b5-a796-4e8f3159f8b1"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Trinity Rep, Dowling Theater",
       "locality": "Providence",
       "roster_source": "https://www.broadwayworld.com/article/THE-GETAWAY-DRIVER-CYRANO-More-Set-for-Trinity-Rep-2026-27-Season-20260507",
       "discovery_search_completed": true,
-      "status": "pending",
+      "status": "blocked",
       "primary_pages": [],
       "primary_event_candidates": 0,
       "discovery_leads": [
@@ -1677,7 +1782,21 @@
           "url": "https://noelly.app/display/a-christmas-carol-trinity-rep-providence"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Venue site inaccessible; secondary sources not counted.",
+      "blocked_attempt": {
+        "url": "https://www.trinityrep.com/",
+        "reason": "No readable venue calendar returned"
+      },
+      "followup_discovery_leads": [
+        {
+          "title": "A Christmas Carol | GoProvidence",
+          "url": "https://www.goprovidence.com/events/a-christmas-carol/"
+        },
+        {
+          "title": "A Christmas Carol | Providence, RI 02903",
+          "url": "https://www.visitrhodeisland.com/event/a-christmas-carol/63625/"
+        }
+      ]
     },
     {
       "venue": "Shepherd's Run",
@@ -1703,7 +1822,8 @@
           "url": "https://www.orionsmap.com/venues/ri/narragansett/shepherds-run?event=a680a0e2-c597-4f14-9628-076d6b8c24ed"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Roberts Hall, Rhode Island College",
@@ -1731,7 +1851,8 @@
           "url": "https://stateballet.com/?page_id=31641"
         }
       ],
-      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation."
+      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "George Kent Performance Hall",
@@ -1757,7 +1878,8 @@
           "url": "https://www.chorusofwesterly.org/season68"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Homestead Restaurant",
@@ -1784,15 +1906,18 @@
           "url": "https://www.homesteadexeter.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Cranston Portuguese Club",
       "locality": "Cranston",
       "roster_source": "https://getinlineri.com/rhode-island-line-dance-lessons-and-events/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://grupofolcloricocpc.wixsite.com/cranston"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -1808,7 +1933,17 @@
           "url": "https://www.taxportal.ri.gov/rptp/portal/home/liquor_license_renewals/%21ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziTQ18nQ2NLAwCDAyDTAwCfX2DfY38vY0NDAz0C7IdFQEr-ILw/"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Discover CPC Cranston Portuguese Club Events | Tickets & Details | AllEvents",
+          "url": "https://allevents.in/org/cpc-cranston-portuguese-club/4741524"
+        },
+        {
+          "title": "Rhode Island: Providence - United States Events",
+          "url": "https://www.gifd.org/event.aspx?dateevent=2026-12-01&dateeventhigh=2026-12-31&idarea=62"
+        }
+      ]
     },
     {
       "venue": "Amica Mutual Pavilion",
@@ -1834,7 +1969,8 @@
           "url": "https://www.axs.com/venues/100898/amica-mutual-pavilion-providence-tickets"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Old Mountain Lanes",
@@ -1860,7 +1996,8 @@
           "url": "https://www.southcountyri.com/listing/old-mountain-lanes/88/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Rhode Island Philharmonic",
@@ -1886,7 +2023,8 @@
           "url": "https://www.streamriphil.org/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Jenks Auditorium",
@@ -1912,7 +2050,8 @@
           "url": "https://www.thecommunityplayers.org/directions"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "J Studio, URI Fine Arts",
@@ -1938,16 +2077,20 @@
           "url": "https://www.visitrhodeisland.com/listing/uri-theatre-robert-e-will-theater-and-j-studio/3093/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Strand Ballroom and Theatre",
       "locality": "Providence",
       "roster_source": "https://www.visitrhodeisland.com/event/blackberry-smoke-providence/112826/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
-      "primary_event_candidates": 0,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thestrandri.com/",
+        "https://thestrandri.com/event/passion-pit-spring-tour-2027/the-strand/"
+      ],
+      "primary_event_candidates": 9,
       "discovery_leads": [
         {
           "title": "The Strand Ballroom & Theatre, Providence, RI, USA Concert Setlists | setlist.fm",
@@ -1962,15 +2105,27 @@
           "url": "https://ticketsdata.com/venues/the-strand-ballroom-and-theatre-ri-providence-5363"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Dated or explicitly recurring events retrieved from venue, organizer, or authorized ticket seller.",
+      "followup_discovery_leads": [
+        {
+          "title": "The Strand Ballroom & Theatre, Providence, RI, USA Concert Setlists | setlist.fm",
+          "url": "https://www.setlist.fm/venue/the-strand-ballroom-and-theatre-providence-ri-usa-53d297e9.html"
+        },
+        {
+          "title": "The Strand Ballroom and Theatre - RI Upcoming Events",
+          "url": "https://ticketsdata.com/venues/the-strand-ballroom-and-theatre-ri-providence-5363"
+        }
+      ]
     },
     {
       "venue": "Bally's Twin River Event Center",
       "locality": "Lincoln",
       "roster_source": "https://www.visitrhodeisland.com/event/collective-soul-lincoln/112836/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://casinos.ballys.com/lincoln/event-center.htm"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -1986,7 +2141,17 @@
           "url": "https://americanarenas.com/venue/ballys-twin-river-event-center/"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Upcoming Music events Events in Lincoln, RI",
+          "url": "https://stayhappening.com/lincoln-ri--music"
+        },
+        {
+          "title": "Bally's Twin River Event Center, Lincoln: Events, program and tickets - find your favorite events in our overview",
+          "url": "https://en.perto.com/us/lincoln-7826/bally-s-twin-river-event-center-763389/"
+        }
+      ]
     },
     {
       "venue": "Pinehouse Kitchen",
@@ -2012,7 +2177,8 @@
           "url": "https://www.findtrivia.us/ri/tiverton/pinehouse-kitchen"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Track 15",
@@ -2039,7 +2205,8 @@
           "url": "https://www.orionsmap.com/venues/ri/providence/track-15?event=7b49805a-b502-4200-b619-622fb761d42b"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Narragansett Brewing Co.",
@@ -2065,7 +2232,8 @@
           "url": "https://www.findtrivia.us/ri/providence"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Guild: Warren",
@@ -2092,7 +2260,8 @@
           "url": "https://www.theguildwarren.com/contact"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "McKinley's Pub",
@@ -2116,7 +2285,17 @@
           "url": "https://www.findtrivia.us/ri/east-greenwich/mckinleys-pub"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "McKinley's Pub events calendar: 1 every week, East Greenwich, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ecde7c83be8cc80d2c0a"
+        },
+        {
+          "title": "DJ Trivia at McKinley's Pub, every Tuesday · Suumer",
+          "url": "https://suumer.com/nights/venue-ecde7c83be8cc80d2c0a/trivia-tuesday"
+        }
+      ]
     },
     {
       "venue": "VFW Post 5390",
@@ -2143,7 +2322,8 @@
           "url": "https://trivianearme.net/portsmouth-ri/venues/vfw-post-5390"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Trap",
@@ -2169,16 +2349,19 @@
           "url": "https://suumer.com/places/venue-4fb6ed05c2f8b3377134"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Stevie D's Riverside Tavern",
       "locality": "Riverside",
       "roster_source": "https://www.findtrivia.us/ri/tuesday",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
-      "primary_event_candidates": 0,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://eastprovhospitality.com/events/wednesday-double-fun-stevie-ds-w-bar-jeopardy-karaoke/2026-12-16/"
+      ],
+      "primary_event_candidates": 1,
       "discovery_leads": [
         {
           "title": "Stevie D's Riverside Tavern events calendar: 1 every week, Riverside, RI · Suumer",
@@ -2193,7 +2376,17 @@
           "url": "https://www.findtrivia.us/ri/east-providence/stevie-ds-riverside-tavern"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Dated or explicitly recurring events retrieved from venue, organizer, or authorized ticket seller.",
+      "followup_discovery_leads": [
+        {
+          "title": "Stevie D's Riverside Tavern events calendar: 1 every week, Riverside, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-785e4958d954b7f6b29b"
+        },
+        {
+          "title": "Wednesday Double Fun @ Stevie D's w/ Bar Jeopardy & Karaoke - EastProv Hospitality",
+          "url": "https://eastprovhospitality.com/events/wednesday-double-fun-stevie-ds-w-bar-jeopardy-karaoke/2026-12-16/"
+        }
+      ]
     },
     {
       "venue": "Wing Power",
@@ -2219,7 +2412,8 @@
           "url": "https://www.findtrivia.us/ri/smithfield/wing-power"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Guild: Pawtucket",
@@ -2246,7 +2440,8 @@
           "url": "https://suumer.com/places/firstparty-owner-venue-57aebf6f20f4ab7896e7"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Ave Bar & Grill",
@@ -2272,14 +2467,15 @@
           "url": "https://suumer.com/places/venue-ea53984a51adb6a050c0"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Surf Cantina",
       "locality": "Westerly",
       "roster_source": "https://www.findtrivia.us/ri/tuesday",
       "discovery_search_completed": true,
-      "status": "pending",
+      "status": "blocked",
       "primary_pages": [],
       "primary_event_candidates": 0,
       "discovery_leads": [
@@ -2296,14 +2492,28 @@
           "url": "https://www.orionsmap.com/venues/ri/westerly/surf-cantina?event=7238ff87-9973-45e1-b90d-f1ee6151c5ef"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary candidate unavailable; not counted as verified calendar.",
+      "blocked_attempt": {
+        "url": "https://surf-cantina.com/",
+        "reason": "No readable official page content from retrieval."
+      },
+      "followup_discovery_leads": [
+        {
+          "title": "Surf Cantina — Westerly, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/westerly/surf-cantina?event=308c06bd-9d93-4a26-bd7c-f192be49b4a8"
+        },
+        {
+          "title": "Surf Cantina — Westerly, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/westerly/surf-cantina?event=233a5eaf-fef4-4639-8d2b-ca2d07a1796b"
+        }
+      ]
     },
     {
       "venue": "Dev’s Tavern",
       "locality": "Burrillville",
       "roster_source": "https://www.findtrivia.us/ri/tuesday",
       "discovery_search_completed": true,
-      "status": "pending",
+      "status": "blocked",
       "primary_pages": [],
       "primary_event_candidates": 0,
       "discovery_leads": [
@@ -2320,7 +2530,21 @@
           "url": "https://www.findtrivia.us/ri/burrillville/devs-tavern"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary candidate unavailable; not counted as verified calendar.",
+      "blocked_attempt": {
+        "url": "https://wiseguystrivia.com/venue/dev-place",
+        "reason": "No readable official page content from retrieval."
+      },
+      "followup_discovery_leads": [
+        {
+          "title": "Burrillville Town Council Special Meeting Agenda – November 16, 2026",
+          "url": "https://www.burrillvilleri.gov/AgendaCenter/ViewFile/Agenda/_11162026-472#page=5"
+        },
+        {
+          "title": "# Burrillville Town Council Special Meeting Minutes – November 16, 2026",
+          "url": "https://www.burrillvilleri.gov/DocumentCenter/View/2858/12-9-2026-Regular-Meeting-PDF?bidId=#page=14"
+        }
+      ]
     },
     {
       "venue": "East Providence Yacht Club",
@@ -2346,7 +2570,8 @@
           "url": "https://eastprovhospitality.com/venue/east-providence-yacht-club/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Flat River Tavern",
@@ -2372,7 +2597,8 @@
           "url": "https://www.orionsmap.com/venues/ri/coventry/flat-river-tavern?event=3b8779f4-d993-4f82-9dee-6ead4e25446a"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Antonio's Pizza by the Slice",
@@ -2398,15 +2624,18 @@
           "url": "https://orionsmap.com/venues/ri/newport/antonios-pizza-by-the-slice"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Phantom Farms Brewery",
       "locality": "Cumberland",
       "roster_source": "https://www.findtrivia.us/ri/wednesday",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://phantomfarmsbrewing.com/pages/calendar"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -2422,15 +2651,27 @@
           "url": "https://www.findtrivia.us/ri/cumberland/phantom-farms-brewery/wednesday-trivia-1"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Trivia at Phantom Farms Brewery, Cumberland, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/cumberland/phantom-farms-brewery/wednesday-trivia"
+        },
+        {
+          "title": "Trivia at Phantom Farms Brewery, Cumberland, RI: Wednesdays 6pm",
+          "url": "https://www.findtrivia.us/ri/cumberland/phantom-farms-brewery"
+        }
+      ]
     },
     {
       "venue": "Gators",
       "locality": "North Smithfield",
       "roster_source": "https://www.findtrivia.us/ri/wednesday",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://gatorspubri.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -2446,7 +2687,17 @@
           "url": "https://www.findtrivia.us/ri/north-smithfield/gators"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Gators events calendar: 1 every week, North Smithfield, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ff3f2d2f2ad8698b4e07"
+        },
+        {
+          "title": "Gators Pub · Music venue in North Smithfield, RI | Scene Igniter",
+          "url": "https://www.scene-igniter.com/gators-pub"
+        }
+      ]
     },
     {
       "venue": "Spritzers",
@@ -2472,7 +2723,8 @@
           "url": "https://wiseguystrivia.com/venue/spritzers"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Ciro’s",
@@ -2496,7 +2748,17 @@
           "url": "https://discoverrhodeisland.com/cities-and-towns/woonsocket/"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "Trivia at Ciro’s, Woonsocket, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/woonsocket/ciros"
+        },
+        {
+          "title": "Trivia at Ciro’s, Woonsocket, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/woonsocket/ciros/wednesday-trivia"
+        }
+      ]
     },
     {
       "venue": "Black Duck Tavern",
@@ -2522,7 +2784,8 @@
           "url": "https://www.orionsmap.com/venues/ri/east-providence/black-duck-tavern?event=b8f50e95-44ed-432c-8eae-24b9ab7b769b"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "39 West Restaurant & Lounge",
@@ -2548,16 +2811,19 @@
           "url": "https://www.39westri.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Chicken Coop Kitchen and Bar",
       "locality": "Johnston",
       "roster_source": "https://www.findtrivia.us/ri/wednesday",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
-      "primary_event_candidates": 0,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thechickencoopkb.com/"
+      ],
+      "primary_event_candidates": 3,
       "discovery_leads": [
         {
           "title": "The Chicken Coop Kitchen and Bar — Johnston, Rhode Island | Orion's Map",
@@ -2572,15 +2838,27 @@
           "url": "https://www.orionsmap.com/venues/ri/johnston/the-chicken-coop-kitchen-and-bar?event=d2544bec-76b7-4fa8-9a93-5aa1afdb1fcd"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Dated or explicitly recurring events retrieved from venue, organizer, or authorized ticket seller.",
+      "followup_discovery_leads": [
+        {
+          "title": "The Chicken Coop Kitchen and Bar — Johnston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/johnston/the-chicken-coop-kitchen-and-bar?event=0a2529de-ef59-4da1-92d1-c0deebc641d6"
+        },
+        {
+          "title": "The Chicken Coop Kitchen and Bar events calendar: 1 every week, Johnston, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ffb402f6541a4dbf83fe"
+        }
+      ]
     },
     {
       "venue": "Pizza J",
       "locality": "Providence",
       "roster_source": "https://www.findtrivia.us/ri/wednesday",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://pizzajprovidence.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -2596,7 +2874,17 @@
           "url": "https://triviascout.com/bar/pizza-j"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Pizza J · Providence: shows and what’s on, 6 coming up | SideQuest",
+          "url": "https://dosidequests.com/us/ri/providence/places/pizza-j"
+        },
+        {
+          "title": "Pizza J events calendar: 26 upcoming dates, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-45fe85845a0c66762510"
+        }
+      ]
     },
     {
       "venue": "Providence Coal Fired Pizza",
@@ -2622,7 +2910,26 @@
           "url": "https://suumer.com/nights/venue-8cbb95434893f0c77a24/trivia-wednesday"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     }
-  ]
+  ],
+  "discovery_followup": "Second/third pass on pending sources; primary page retrieval counted separately from complete schedule validation. Venue source audit is per candidate, not unique website or number of full official calendars. When an event is confirmed on an organizer page rather than venue page, that organizer URL is identified.",
+  "priority_sources": [
+    {
+      "name": "94 HJY",
+      "status": "calendar retrieved; no new qualifying in-state entertainment announcement confirmed in retrieved calendar"
+    },
+    {
+      "name": "WHJJ",
+      "status": "page retrieval blocked"
+    },
+    {
+      "name": "WPRO",
+      "status": "page retrieval blocked"
+    }
+  ],
+  "major_ticket_watch": {
+    "new_in_calendar": "Josh Turner and Passion Pit"
+  }
 }
