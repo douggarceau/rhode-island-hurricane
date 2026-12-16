@@ -1,0 +1,2628 @@
+{
+  "edition": "ri",
+  "run_date": "2026-12-16",
+  "run_type": "one_time_midday",
+  "rules_version": "2026-12-16.7",
+  "roster_candidates": 100,
+  "discovery_searches": 100,
+  "category_searches": 68,
+  "coverage_limitations": "One discovery query per category and venue; not all keyword variants or individual social accounts. Direct primary retrieval does not establish full date-level validation. Recurring schedules applied only to advertised days of the immediate week; holiday/special changes still require rechecking. No paid scraping.",
+  "counts": {
+    "primary_retrieved": 82,
+    "blocked": 1,
+    "pending": 17,
+    "venues_with_extracted_events": 57,
+    "new_events": 78,
+    "updated_existing": 4,
+    "duplicate_candidates_merged": 5,
+    "confirmed_cancellations": 0,
+    "skipped": []
+  },
+  "venues": [
+    {
+      "venue": "Torpedo Bar & Lounge",
+      "locality": "Newport",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.newportharborisland.com/dine/1639/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Torpedo Bar & Lounge events calendar: 2 every week, Newport, RI · Suumer",
+          "url": "https://suumer.com/places/venue-3d336d0f029dc273b1c2"
+        },
+        {
+          "title": "Music Bingo & Game Show at Torpedo Bar & Lounge, Newport, RI: Mondays & Wednesdays",
+          "url": "https://www.findtrivia.us/ri/newport/torpedo-bar-lounge"
+        },
+        {
+          "title": "1639 - Waterfront Restaurant in Newport, Rhode Island",
+          "url": "https://www.newportharborisland.com/dine/1639/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Runway 41",
+      "locality": "Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://runway41bar.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Runway 41 Sports Bar & Grill — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/runway-41-sports-bar-and-grill?event=a4702904-94af-4c12-ba61-5ee6679eb538"
+        },
+        {
+          "title": "Runway 41 Sports Bar & Grill — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/runway-41-sports-bar-and-grill?event=c52c7472-6bc0-43af-9a41-07b52d111010"
+        },
+        {
+          "title": "Runway 41 Sports Bar & Grill – Warwick RI",
+          "url": "https://runway41bar.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Wally's Weiners PVD",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Wally's Weiners PVD events calendar: 1 every week, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/venue-85b8a3dbf5aec8bab87d"
+        },
+        {
+          "title": "Trivia at Wally's Weiners PVD, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-85b8a3dbf5aec8bab87d/trivia-wednesday"
+        },
+        {
+          "title": "Trivia at Wally's Weiners PVD, Providence, RI: Wednesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/providence/wallys-weiners-pvd"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Dave's Bar and Grill",
+      "locality": "Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.davesbarandgrillri.com/events",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events - Dave's Bar and Grill - Sport's Bar",
+          "url": "https://www.davesbarandgrillri.com/events"
+        },
+        {
+          "title": "Home - Dave's Bar and Grill - Sport's Bar",
+          "url": "https://www.davesbarandgrillri.com/"
+        },
+        {
+          "title": "Dave's Bar and Grill events calendar: 1 every week, Warwick, RI · Suumer",
+          "url": "https://suumer.com/places/venue-e594d69a2f76dee60051"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Black Sheep",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Black Sheep Providence events calendar: 2 upcoming dates, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/venue-f26795e656f865c0592a"
+        },
+        {
+          "title": "Black Sheep Providence — Upcoming Events & Tickets",
+          "url": "https://thecoastlist.com/venues/black-sheep-providence-providence"
+        },
+        {
+          "title": "Board of Licenses - Regular Meeting - Nov 19, 2026 4:30 PM",
+          "url": "https://s3.amazonaws.com/pvdmeetings-elixir-prod-789890001351/minutes/providence-board-of-licenses/1096147/572325.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3P2I45HD556J3DHU%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T081417Z&X-Amz-Expires=3600&X-Amz-Signature=b44bb9a197541db1cef54208aca3526524f49a92be8cd9c5977496356169d242&X-Amz-SignedHeaders=host#page=2"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Shannon View Inn",
+      "locality": "Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Shannon View Inn events calendar: 2 every week, Warwick, RI · Suumer",
+          "url": "https://suumer.com/places/venue-abcb14062688c6c080b5"
+        },
+        {
+          "title": "Shannon View Inn — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/shannon-view-inn"
+        },
+        {
+          "title": "Trivia & Music Bingo at Shannon View Inn, Warwick, RI: Saturdays & Sundays",
+          "url": "https://www.findtrivia.us/ri/warwick/shannon-view-inn"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "LJ's Kitchen",
+      "locality": "Woonsocket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ljskitchenri.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Lj's Kitchen",
+          "url": "https://www.ljskitchenri.com/"
+        },
+        {
+          "title": "Event Calendar | WOON 1240 AM / 99.5 FM",
+          "url": "https://www.woonsocketradioandtv.com/event-calendar.php"
+        },
+        {
+          "title": "Event Calendar | WOON 1240 AM / 99.5 FM",
+          "url": "https://www.woonsocketradioandtv.com/page.php?file=event-calendar.php&title=Event+Calendar&type=custom_page"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "St Joseph Veterans Association",
+      "locality": "Woonsocket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Show Dates",
+          "url": "https://newenglandforthehobbycardshow.com/show-dates"
+        },
+        {
+          "title": "St Joseph Veterans Association events calendar: 1 every week, Woonsocket, RI · Suumer",
+          "url": "https://suumer.com/places/venue-797ff474c921e07cafe7"
+        },
+        {
+          "title": "Karaoke at St Joseph Veterans Association, every Thursday · Suumer",
+          "url": "https://suumer.com/nights/venue-797ff474c921e07cafe7/karaoke-thursday"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Jack's Irish & Italian Pizza Pub",
+      "locality": "Smithfield",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Jack's Irish & Italian Pizza Pub events calendar: 1 every week, Smithfield, RI · Suumer",
+          "url": "https://suumer.com/places/venue-34d7c1a24bda6aa9386b"
+        },
+        {
+          "title": "Trivia at Jack's Irish & Italian Pizza Pub, Smithfield, RI: Wednesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/smithfield/jacks-irish-italian-pizza-pub"
+        },
+        {
+          "title": "Trivia at Jack's Irish & Italian Pizza Pub, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-34d7c1a24bda6aa9386b/trivia-wednesday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "River Falls",
+      "locality": "Woonsocket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "River Falls — Woonsocket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/woonsocket/river-falls?event=d00652d9-efc4-446d-b38f-476ab09968e4"
+        },
+        {
+          "title": "River Falls events calendar: 1 upcoming date, Woonsocket, RI · Suumer",
+          "url": "https://suumer.com/places/venue-e59491e798c733301eed"
+        },
+        {
+          "title": "River Falls — Woonsocket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/woonsocket/river-falls?event=1a7ec116-7803-4a56-a4ed-b823e0c93dfc"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Spumoni's Restaurant",
+      "locality": "Pawtucket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.spumonisrestaurant.com/events",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Spumoni's — Pawtucket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/pawtucket/spumonis?event=2647cbd5-6ef2-44eb-b315-9d939b76384a"
+        },
+        {
+          "title": "Italian Event Venue in Pawtucket RI – Spumoni’s near me | Spumoni's Restaurant",
+          "url": "https://www.spumonisrestaurant.com/events"
+        },
+        {
+          "title": "Spumoni's — Pawtucket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/pawtucket/spumonis?event=703c4c79-b1b0-4e75-b4f3-887d476c9c89"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Khoo Restaurant",
+      "locality": "West Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Khoo Restaurant — West Warwick, Rhode Island | Orion's Map",
+          "url": "https://orionsmap.com/venues/ri/west-warwick/khoo-restaurant"
+        },
+        {
+          "title": "Khoo Restaurant events calendar: 1 every week, West Warwick, RI · Suumer",
+          "url": "https://suumer.com/places/venue-0408028bc26d1ded0e3c"
+        },
+        {
+          "title": "Upcoming Events at Khoo Restaurant",
+          "url": "https://www.meetdaisy.co/calendars/khoo-restaurant"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Moniker Brewery",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.monikerbrewery.com/providenceevents",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Moniker Brewery — Moniker Brewery Providence",
+          "url": "https://www.monikerbrewery.com/providenceevents"
+        },
+        {
+          "title": "Moniker Brewery — Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/moniker-brewery?event=cedbd115-e8ed-4172-af85-3e47cc9c04b7"
+        },
+        {
+          "title": "Moniker Brewery — Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/moniker-brewery?event=d91985fc-6eab-42c7-a171-1235e8d71458"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Chan's Fine Oriental Dining",
+      "locality": "Woonsocket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Chan's Fine Oriental Dining — Woonsocket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/woonsocket/chans-fine-oriental-dining?event=557c1b98-28c9-4fd7-846b-bfa83c37fbae"
+        },
+        {
+          "title": "Chan's Fine Oriental Dining — Woonsocket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/woonsocket/chans-fine-oriental-dining?event=9756bc68-d69d-4c9e-8fe9-6ec60e47fcad"
+        },
+        {
+          "title": "Chan's Fine Oriental Dining — Woonsocket, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/woonsocket/chans-fine-oriental-dining?event=9fb8ef57-7182-43ba-b7ea-057b92e9588b"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Miller's Crossing",
+      "locality": "Cranston",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Miller's Crossing — Cranston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/millers-crossing?event=a567c8f0-2f29-42bc-b9f3-9afe6208be1e"
+        },
+        {
+          "title": "Miller's Crossing — Cranston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/millers-crossing?event=b1cee792-77c8-431b-b254-6c7d38b9e91d"
+        },
+        {
+          "title": "Miller's Crossing — Cranston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/millers-crossing?event=184963a9-baab-4044-b23f-0d67acf9d407"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "PB & Js",
+      "locality": "Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia at PB & Js, Warwick, RI: Thursdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/warwick/pb-js"
+        },
+        {
+          "title": "PB & Js events calendar: 1 every week, Warwick, RI · Suumer",
+          "url": "https://suumer.com/places/venue-9bc866f85094e8dca5d1"
+        },
+        {
+          "title": "Trivia at PB & Js, every Thursday · Suumer",
+          "url": "https://suumer.com/nights/venue-9bc866f85094e8dca5d1/trivia-thursday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Foolproof Brewery",
+      "locality": "Pawtucket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.foolproofbrewing.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Your Life. Your Beer. | Foolproof Brewing Company",
+          "url": "https://www.foolproofbrewing.com/"
+        },
+        {
+          "title": "Foolproof Brewery events calendar: 1 every week, Pawtucket, RI · Suumer",
+          "url": "https://suumer.com/places/venue-5d9d9dd597c601ccaa85"
+        },
+        {
+          "title": "Foolproof Brewing Company - PAWTUCKET: Next Dec 12 | VenuNite",
+          "url": "https://venunite.com/ri/venues/foolproof-brewing-company-pawtucket-pawtucket-ri"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Skeff's Pub",
+      "locality": "East Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.skeffspub.com/skeffsevents",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Events | Skeff's Pub",
+          "url": "https://www.skeffspub.com/skeffsevents"
+        },
+        {
+          "title": "Skeff's Pub | Irish Pub | 507 North Broadway, East Providence, RI, USA",
+          "url": "https://www.skeffspub.com/"
+        },
+        {
+          "title": "Skeff's Pub events calendar: 2 every week, East Providence, RI · Suumer",
+          "url": "https://suumer.com/places/venue-42f948cbaa2428d1d4ea"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Sullivans Publick House",
+      "locality": "Pawtucket",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Sullivans Publick House events calendar: 2 every week, Pawtucket, RI · Suumer",
+          "url": "https://suumer.com/places/venue-40693e145fdc5a3b108e"
+        },
+        {
+          "title": "Trivia & Music Bingo at Sullivans Publick House, Pawtucket, RI: Thursdays & Saturdays",
+          "url": "https://www.findtrivia.us/ri/pawtucket/sullivans-publick-house"
+        },
+        {
+          "title": "Trivia at Sullivans Publick House, every Thursday · Suumer",
+          "url": "https://suumer.com/nights/venue-40693e145fdc5a3b108e/trivia-thursday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Picasso's Pizza",
+      "locality": "Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Picasso's Pizza — Warwick, Rhode Island | Orion's Map",
+          "url": "https://orionsmap.com/venues/ri/warwick/picassos-pizza"
+        },
+        {
+          "title": "Picasso's Pizza — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/picassos-pizza?event=8ce235b1-41aa-4e71-af49-2a844f7c14db"
+        },
+        {
+          "title": "Picasso's Pizza — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/picassos-pizza?event=6a9b51e0-e03e-45d0-9da4-04ecc907e95b"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Finn's Harborside",
+      "locality": "East Greenwich",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.finnsharborside.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Finn's Harborside — East Greenwich, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-greenwich/finns-harborside?event=d05a0a5d-bb94-4bc8-bf89-224745d98112"
+        },
+        {
+          "title": "Home - Finn's Harborside",
+          "url": "https://www.finnsharborside.com/"
+        },
+        {
+          "title": "Finn's Harborside — East Greenwich, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-greenwich/finns-harborside?event=e5fd3bc4-2227-4792-8286-639253a504b7"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Mirabar",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://mirabarpvd.com/schedule.html",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Mirabar | Schedule",
+          "url": "https://mirabarpvd.com/schedule.html"
+        },
+        {
+          "title": "Board of Licenses - Regular Meeting - Nov 19, 2026 4:30 PM",
+          "url": "https://s3.amazonaws.com/pvdmeetings-elixir-prod-789890001351/minutes/providence-board-of-licenses/1096147/572325.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3P2I45HD556J3DHU%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T081417Z&X-Amz-Expires=3600&X-Amz-Signature=b44bb9a197541db1cef54208aca3526524f49a92be8cd9c5977496356169d242&X-Amz-SignedHeaders=host#page=2"
+        },
+        {
+          "title": "Mirabar events calendar: 1 upcoming date, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/venue-807cd7a2f692b13c6bb5"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Koury's Tavern",
+      "locality": "Cumberland",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://kourystavern.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Best American Restaurant in Cumberland | Koury's Tavern",
+          "url": "https://kourystavern.com/"
+        },
+        {
+          "title": "Koury's Tavern - Events",
+          "url": "https://kourystavern.com/cumberland-koury-s-tavern-events"
+        },
+        {
+          "title": "Koury's Tavern — Cumberland, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/cumberland/kourys-tavern"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "McBride's Pub",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://mcbrides-pub.com/events",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Events",
+          "url": "https://mcbrides-pub.com/events"
+        },
+        {
+          "title": "McBride's Pub — Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/mcbrides-pub?event=85133a15-6716-40f6-a2a0-84f8b1d6bceb"
+        },
+        {
+          "title": "McBride's Irish Pub - Best Irish Bar & Restaurant in Providence, RI",
+          "url": "https://mcbrides-pub.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "O'Rourkes Bar & Grill",
+      "locality": "Warwick",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.orourkesbarandgrill.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Home - O'Rourkes Bar & Grill - Pub in Warwick, RI",
+          "url": "https://www.orourkesbarandgrill.com/"
+        },
+        {
+          "title": "O'Rourkes Bar & Grill — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/orourkes-bar-and-grill?event=57d96600-effc-4c70-ba3a-bd70d89303c8"
+        },
+        {
+          "title": "O'Rourkes Bar & Grill — Warwick, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warwick/orourkes-bar-and-grill?event=4d77207b-c572-4e81-bc25-d213a150b06e"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Long Live Beerworks",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.longlivebeerworks.com/providence-taproom",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Providence Brewery + Taproom — Long Live Beerworks",
+          "url": "https://www.longlivebeerworks.com/providence-taproom"
+        },
+        {
+          "title": "Skip the Small Talk Night at Long Live Beerworks | GoProvidence",
+          "url": "https://www.goprovidence.com/events/skip-the-small-talk-night-at-long-live-beerworks/"
+        },
+        {
+          "title": "Upcoming Events at Long Live Beerworks",
+          "url": "https://www.meetdaisy.co/calendars/long-live-beerworks"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Twin Willows Restaurant",
+      "locality": "Narragansett",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.twinwillowsri.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Home - Twin Willows - Narragansett American Restaurant",
+          "url": "https://www.twinwillowsri.com/"
+        },
+        {
+          "title": "Twin Willows — Narragansett, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/narragansett/twin-willows?event=93269ab5-52b5-482c-a849-54aaae05c589"
+        },
+        {
+          "title": "Twin Willows Restaurant events calendar: 12 upcoming dates, Narragansett, RI · Suumer",
+          "url": "https://suumer.com/places/venue-14075c2c7cbcd1ec7fbb"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Ogie's Trailer Park",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ogiestrailerpark.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Home | Ogie's Trailer Park",
+          "url": "https://www.ogiestrailerpark.com/"
+        },
+        {
+          "title": "Ogie's Trailer Park events calendar: 1 every week, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/venue-3de105b2852cc9d35a47"
+        },
+        {
+          "title": "Trivia at Ogie's Trailer Park, Providence, RI: Tuesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/providence/ogies-trailer-park"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Hometown Tavern",
+      "locality": "Warren",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.hometowntavernri.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Livemusic | Hometown Tavern | Warren",
+          "url": "https://www.hometowntavernri.com/"
+        },
+        {
+          "title": "Events | Hometown Tavern",
+          "url": "https://www.hometowntavernri.com/specialevents"
+        },
+        {
+          "title": "Hometown Tavern — Warren, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/warren/hometown-tavern?event=bb493a38-9620-42a9-aa76-dbedf45c1d68"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Providence Eagle",
+      "locality": "Providence",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.eagle-pvd.com/calendar-1",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Calendar | Discover Events—Join Us Today — The Providence Eagle",
+          "url": "https://www.eagle-pvd.com/calendar-1"
+        },
+        {
+          "title": "Providence Eagle, live music in Providence, RI | BandSlate",
+          "url": "https://www.bandslate.com/venue/providence-eagle-providence"
+        },
+        {
+          "title": "Providence Eagle events calendar: 1 every week, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ff9198fdba67789d35d9"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Newport Vineyards",
+      "locality": "Rhode Island",
+      "roster_source": "https://mccaugheystandardtrivia.com/calendar",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.newportvineyards.com/venue/newport-vineyards/",
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Newport Vineyards - Newport Vineyards",
+          "url": "https://www.newportvineyards.com/venue/newport-vineyards/"
+        },
+        {
+          "title": "Events for December 2026 – Newport Vineyards",
+          "url": "https://newportvineyards.com/upcoming-events/"
+        },
+        {
+          "title": "Winter Events in Newport - Newport Vineyards",
+          "url": "https://newportvineyards.com/winter-events-in-newport/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Pivotal Brewing",
+      "locality": "Rhode Island",
+      "roster_source": "https://mccaugheystandardtrivia.com/calendar",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://pivotalbrewing.com/",
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Pivotal Brewing Company Bristol — Bristol, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/bristol/pivotal-brewing-company-bristol?event=a106337b-9f64-4b70-ac30-07ded21a8fe4"
+        },
+        {
+          "title": "Pivotal Brewing Company | Bristol, RI | Discover Newport",
+          "url": "https://www.discovernewport.org/listing/pivotal-brewing-company/4783/"
+        },
+        {
+          "title": "Must-Try Brewery in Bristol, RI | Pivotal Brewing Company",
+          "url": "https://pivotalbrewing.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Newport Craft",
+      "locality": "Rhode Island",
+      "roster_source": "https://mccaugheystandardtrivia.com/calendar",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://newportcraft.com/",
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Newport Craft Brewing - Beer, Spirits & Taproom in Rhode Island",
+          "url": "https://newportcraft.com/"
+        },
+        {
+          "title": "Newport Craft Brewing & Distilling Co. — Newport, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/newport/newport-craft-brewing-and-distilling-co?event=fc99494f-67b7-4cf6-9d91-3645f857cac3"
+        },
+        {
+          "title": "Newport Craft Brewing & Distilling Co. — Newport, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/newport/newport-craft-brewing-and-distilling-co?event=6f54a35b-ec9b-48db-be28-9729674e81c2"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Escada Bar & Grill",
+      "locality": "Johnston",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Escada Bar & Grill events calendar: 1 every week, Johnston, RI · Suumer",
+          "url": "https://suumer.com/places/venue-faf4581e1aaedc1e34dd"
+        },
+        {
+          "title": "Trivia at Escada Bar & Grill, every Monday · Suumer",
+          "url": "https://suumer.com/nights/venue-faf4581e1aaedc1e34dd/trivia-monday"
+        },
+        {
+          "title": "Trivia at Escada Bar & Grill, Johnston, RI: Mondays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/johnston/escada-bar-grill"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Brick Pizza Co.",
+      "locality": "Bristol",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Brick Pizza Co. — Bristol, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/bristol/brick-pizza-co?event=a147aa42-3257-4a12-8f99-64e62249114e"
+        },
+        {
+          "title": "Brick Pizza Co. | Bristol, RI 02809",
+          "url": "https://www.visitrhodeisland.com/listing/brick-pizza-co/10039/"
+        },
+        {
+          "title": "Christmas Classics Trivia | Bristol, RI 02809",
+          "url": "https://www.visitrhodeisland.com/event/christmas-classics-trivia/112935/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Harmony Cafe",
+      "locality": "Manville",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Harmony Cafe, Manville (Lincoln), RI: Mondays 7pm",
+          "url": "https://www.findtrivia.us/ri/lincoln/harmony-cafe"
+        },
+        {
+          "title": "Explore Local Events Happening in Manville, RI",
+          "url": "https://happeningnext.com/manville-ri"
+        },
+        {
+          "title": "Harmony Cafe: Trivia Nights, Lincoln RI | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/harmony-cafe-lincoln"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Malted Barley",
+      "locality": "Providence",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://themaltedbarley.com/providence-downcity-the-malted-barley-events",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "The Malted Barley - events",
+          "url": "https://themaltedbarley.com/providence-downcity-the-malted-barley-events"
+        },
+        {
+          "title": "The Malted Barley - Must-Try Gastropub in Providence, RI",
+          "url": "https://themaltedbarley.com/"
+        },
+        {
+          "title": "Trivia at The Malted Barley, Providence, RI: Mondays & Wednesdays",
+          "url": "https://www.findtrivia.us/ri/providence/the-malted-barley"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Breachway Grill",
+      "locality": "Charlestown",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.breachwaygrill.com/",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Events at The Breachway Grill",
+          "url": "https://www.meetdaisy.co/calendars/the-breachway-grill"
+        },
+        {
+          "title": "Town Council - Regular Council Meeting - Nov 9, 2026 7:00 PM",
+          "url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3962%5C2026%5C570657.pdf#page=5"
+        },
+        {
+          "title": "Must-Visit Seafood in Charlestown, RI | Breachway Grill",
+          "url": "https://www.breachwaygrill.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Camp Nowhere",
+      "locality": "North Providence",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.campnowhereri.com/",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Camp Nowhere, North Providence, RI: Mondays 8pm",
+          "url": "https://www.findtrivia.us/ri/north-providence/camp-nowhere"
+        },
+        {
+          "title": "Camp Nowhere RI | Best Sliders in RI | 1838 Smith St, North Providence, RI 02911, USA",
+          "url": "https://www.campnowhereri.com/"
+        },
+        {
+          "title": "Camp Nowhere: Trivia Nights, North Providence RI | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/camp-nowhere-north-providence"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Aidan's Pub",
+      "locality": "Bristol",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://aidanspub.com/",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Aidan's Pub - A Bristol Waterfront Tradition Since 1992",
+          "url": "https://aidanspub.com/"
+        },
+        {
+          "title": "Aidan's Pub — Bristol, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/bristol/aidans-pub?event=20c20e88-ce9e-401d-bf4a-3fa57474e5a7"
+        },
+        {
+          "title": "Aidan's Pub — Bristol, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/bristol/aidans-pub?event=5e72e72d-7162-471b-b489-fc466fa29fcb"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Our Spot",
+      "locality": "Pawtucket",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ourspotbarandgrill.com/",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "HOME | Our Spot Bar & Grill - Pawtucket's Neighborhood Hidden Gem",
+          "url": "https://www.ourspotbarandgrill.com/"
+        },
+        {
+          "title": "Trivia at Our Spot, Pawtucket, RI: Tuesdays 7pm | FindTrivia",
+          "url": "https://www.findtrivia.us/ri/pawtucket/our-spot"
+        },
+        {
+          "title": "Our Spot Bar & Grill, 562 Newport Avenue, Pawtucket, RI",
+          "url": "https://www.foodyas.com/US/Pawtucket/401185926401872/Our-Spot-Bar-%26-Grill"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Gregg's Restaurant",
+      "locality": "Warwick",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Gregg's Restaurant, Warwick, RI: Tuesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/warwick/greggs-restaurant"
+        },
+        {
+          "title": "Trivia at Gregg's Restaurant, East Providence, RI: Wednesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/east-providence/greggs-restaurant"
+        },
+        {
+          "title": "Upcoming Trivia Events at Gregg's Restaurant | TriviaScout",
+          "url": "https://triviascout.com/bar/greggs-restaurants"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Portside Tavern",
+      "locality": "Bristol",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.portsidetavern.com/live-music",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Live Music At Portside Tavern Located In Bristol, Rhode Island — Portside Tavern",
+          "url": "https://www.portsidetavern.com/live-music"
+        },
+        {
+          "title": "Trivia at Portside Tavern, Bristol, RI: Wednesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/bristol/portside-tavern"
+        },
+        {
+          "title": "Make Reservations At Portside Tavern In Bristol, Rhode Island — Portside Tavern",
+          "url": "https://www.portsidetavern.com/make-reservations"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Snookers",
+      "locality": "Providence",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.snookersri.com/events/",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events | Snookers in Providence, RI",
+          "url": "https://www.snookersri.com/events/"
+        },
+        {
+          "title": "Hours & Location | Snookers in Providence, RI",
+          "url": "https://www.snookersri.com/location/snookers/"
+        },
+        {
+          "title": "Snookers - Craft Beer, Billiards and American Sports Bar - Providence, RI",
+          "url": "https://www.snookersri.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Gregg's Restaurant",
+      "locality": "East Providence",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Gregg's - East Providence — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-providence/greggs-east-providence?event=6ed8eb88-69e4-4c0f-9b67-940935b7a385"
+        },
+        {
+          "title": "Gregg's - East Providence — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-providence/greggs-east-providence?event=ae2385aa-11ee-477e-a8ed-82a1453d885b"
+        },
+        {
+          "title": "Gregg's - East Providence — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-providence/greggs-east-providence?event=0bd95e1a-2cee-4c32-bd27-1525f82cadfd"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Brass Monkey",
+      "locality": "Providence",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.brassmonkeyri.com/",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Brass Monkey",
+          "url": "https://www.brassmonkeyri.com/"
+        },
+        {
+          "title": "ABOUT — Brass Monkey",
+          "url": "https://www.brassmonkeyri.com/about"
+        },
+        {
+          "title": "American Outlaws - American Outlaws Providence",
+          "url": "https://theamericanoutlaws.com/chapters/providence"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Cool Pickle",
+      "locality": "Albion",
+      "roster_source": "https://thenewenglandtriviacompany.com/?page_id=5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://coolpicklerestaurantbar.com/-events?destination=events&promotion=rum_day&source=header&spot_id=333102",
+        "https://thenewenglandtriviacompany.com/?page_id=5"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Cool Pickle Restaurant & Bar - Events",
+          "url": "https://coolpicklerestaurantbar.com/-events?destination=events&promotion=rum_day&source=header&spot_id=333102"
+        },
+        {
+          "title": "Trivia at Cool Pickle Restaurant & Bar in Lincoln, RI",
+          "url": "https://trivianearme.net/lincoln-ri/venues/cool-pickle-restaurant-bar"
+        },
+        {
+          "title": "Best American in Lincoln, RI | Cool Pickle",
+          "url": "https://coolpicklerestaurantbar.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "PPAC",
+      "locality": "Providence",
+      "roster_source": "https://www.ppacri.org/news/detail/ppac-unveils-the-20262027-broadway-season",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ppacri.org/events?ipid=promo-link-block2"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Providence Performing Arts Center | PFM - Providence Performing Arts Center",
+          "url": "https://ppac.evenue.net/list/PPAC"
+        },
+        {
+          "title": "Events | Providence Performing Arts Center",
+          "url": "https://www.ppacri.org/events?ipid=promo-link-block2"
+        },
+        {
+          "title": "Providence Performing Arts Center - Providence - Broadway.org - Presented by The Broadway League",
+          "url": "https://www.broadway.org/theatres/providence-performing-arts-center-providence"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Jane Pickens Theater",
+      "locality": "Newport",
+      "roster_source": "https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-the-holidays-at-the-jpt/113055/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://spectaclelive.com/venue/jane-pickens-film-event-center/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Jane Pickens Theater - Newport Life Magazine",
+          "url": "https://www.newportlifemagazine.com/venue/jane-pickens-theater/"
+        },
+        {
+          "title": "Things To Do This December | Newport Seasonal Highlights",
+          "url": "https://www.discovernewport.org/blog/post/things-to-do-in-december/"
+        },
+        {
+          "title": "Jane Pickens Film & Event Center | Spectacle Live | Venue Management in New England",
+          "url": "https://spectaclelive.com/venue/jane-pickens-film-event-center/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Venue at Wilcox Tavern",
+      "locality": "Charlestown",
+      "roster_source": "https://purnayogashala.com/practice",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Venue at Wilcox Tavern, 5153 old post Road, Charlestown, RI",
+          "url": "https://www.evepla.com/US/Charlestown/821698457703692/The-Venue-at-Wilcox-Tavern"
+        },
+        {
+          "title": "Holiday Tree Lighting and Artisan Market at Wilcox Tavern",
+          "url": "https://rhodyoutings.com/events/holiday-tree-lighting-and-artisan-market-at-wilcox-tavern/"
+        },
+        {
+          "title": "Rhode Island Hurricane",
+          "url": "https://rhodeislandhurricane.com/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Untapped Games",
+      "locality": "Pawtucket",
+      "roster_source": "https://www.meetup.com/rigaming/events/317001758/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Untapped Games — Pawtucket",
+          "url": "https://tavernfinder.com/en/venues/untapped-games-pawtucket"
+        },
+        {
+          "title": "Untapped Games events calendar: 7 upcoming dates, Pawtucket, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-3f00871695f1969273df"
+        },
+        {
+          "title": "Dungeons & Dragons Night @ Untapped Games, Wed, Dec 16, 2026, 6:00 PM | Meetup",
+          "url": "https://www.meetup.com/rigaming/events/317599629/?eventOrigin=find_city_landing_topical_event"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "New Harvest Café",
+      "locality": "Providence",
+      "roster_source": "https://oceanstatechess.com/event/providence-gambit-chess-club/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "OSCA Monthly – Providence Gambit Chess Club (Providence, RI) – 3rd Wednesday Every Month · 5AM North Providence",
+          "url": "https://5amnorthprovidenceri.com/events/evt_gZrU6UF7oMUb"
+        },
+        {
+          "title": "Events from December 15 – March 27, 2027 – Ocean State Chess Association",
+          "url": "https://oceanstatechess.com/event/"
+        },
+        {
+          "title": "OSCA Monthly – Providence Gambit Chess Club (Providence, RI) – 3rd Wednesday Every Month · 5AM North Providence",
+          "url": "https://5amnorthprovidenceri.com/ri/north-providence/events/evt_gZrU6UF7oMUb"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Stadium Theatre",
+      "locality": "Woonsocket",
+      "roster_source": "https://stadiumtheatre.csstix.com/tickets.php?c=4109&d=4243&e=2941&step=1&type=interactive-chart",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.stadiumtheatre.com/shows-tickets/upcoming-shows"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Official Website | Stadium Theatre | Upcoming Shows",
+          "url": "https://www.stadiumtheatre.com/shows-tickets/upcoming-shows"
+        },
+        {
+          "title": "Stadium Theatre - Woonsocket - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/133497/stadium-theatre-woonsocket-tickets/staticDetails"
+        },
+        {
+          "title": "Stadium Theatre - Woonsocket - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/133497/stadium-theatre-woonsocket-tickets?page=2&staticDetails=staticDetails&t_originalReferringURL="
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Contemporary Theater Company",
+      "locality": "Wakefield, South Kingstown",
+      "roster_source": "https://www.contemporarytheatercompany.com/season",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.contemporarytheatercompany.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Contemporary Theater Company | Wakefield, RI",
+          "url": "https://www.contemporarytheatercompany.com/"
+        },
+        {
+          "title": "Season | Contemporary Theater Company | Wakefield, RI",
+          "url": "https://www.contemporarytheatercompany.com/season"
+        },
+        {
+          "title": "Contemporary Theater Company Tickets - Events in Wakefield, RI | Gold Coast Tickets",
+          "url": "https://gct.loud.us/venues/contemporary-theater-company"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Historic Park Theatre & Event Center",
+      "locality": "Cranston",
+      "roster_source": "https://theparkri.com/venue/the-historic-park-theatre-event-center/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://theparkri.com/venue/the-historic-park-theatre-event-center/",
+        "https://theparkri.com/event/josh-turner-25th-anniversary-tour/the-historic-park-theatre-event-center/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "The Historic Park Theatre & Event Center - Park Theatre, Cranston, RI",
+          "url": "https://theparkri.com/venue/the-historic-park-theatre-event-center/"
+        },
+        {
+          "title": "Park Theatre & Event Center - Park Theatre, Cranston, RI",
+          "url": "https://theparkri.com/"
+        },
+        {
+          "title": "Historic Park Theatre and Event Center | Spectacle Live | Venue Management in New England",
+          "url": "https://spectaclelive.com/venue/historic-park-theatre-and-event-center/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The VETS",
+      "locality": "Providence",
+      "roster_source": "https://thevets.evenue.net/events/NT26",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thevets.evenue.net/list/VETS"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Veteran's Memorial Auditorium | PFM - Veterans Memorial Auditorium",
+          "url": "https://thevets.evenue.net/list/VETS"
+        },
+        {
+          "title": "The VETS | Providence Performing Arts Center",
+          "url": "https://www.ppacri.org/venues/detail/the-vets"
+        },
+        {
+          "title": "The VETS Providence – Upcoming Shows and Tickets",
+          "url": "https://tonightinprovidence.com/venues/the-vets/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Arctic Playhouse",
+      "locality": "West Warwick",
+      "roster_source": "https://app.arts-people.com/index.php?show=305785",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thearcticplayhouse.com/shows-events/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Shows & Events - The Arctic Playhouse",
+          "url": "https://thearcticplayhouse.com/shows-events/"
+        },
+        {
+          "title": "The Arctic Playhouse / West Warwick, RI",
+          "url": "https://thearcticplayhouse.com/"
+        },
+        {
+          "title": "A Christmas Carol - The Arctic Playhouse",
+          "url": "https://thearcticplayhouse.com/shows/2025/g-2026/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Granite Theatre",
+      "locality": "Westerly",
+      "roster_source": "https://therenaissancecitytheatre.thundertix.com/events/254639",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.granitetheatre.org/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Granite Theatre | Live Theatre in Westerly, RI",
+          "url": "https://www.granitetheatre.org/"
+        },
+        {
+          "title": "Granite Theatre | Westerly, RI 02891",
+          "url": "https://www.visitrhodeisland.com/listing/granite-theatre/8712/"
+        },
+        {
+          "title": "Contact Us | Granite Theatre",
+          "url": "https://www.granitetheatre.org/contact-us"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Chelsea's Restaurant",
+      "locality": "Middletown",
+      "roster_source": "https://w1sye.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Chelsea's Restaurant in Middletown, RI",
+          "url": "https://www.visitnewportri.org/directory/restaurants/chelseas-restaurant"
+        },
+        {
+          "title": "Chelsea's Restaurant | Middletown, RI | Discover Newport",
+          "url": "https://www.discovernewport.org/listing/chelseas-restaurant/3104/"
+        },
+        {
+          "title": "Chelsea's Restaurant | Middletown, RI 02842",
+          "url": "https://www.visitrhodeisland.com/listing/chelseas-restaurant/4808/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Jack's Place",
+      "locality": "South Kingstown",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://jacksplace501.com/events",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Jack's Place - Events",
+          "url": "https://jacksplace501.com/events"
+        },
+        {
+          "title": "Trivia at Jack's Place, Peacedale (South Kingstown), RI: Thursdays 8pm",
+          "url": "https://www.findtrivia.us/ri/south-kingstown/jacks-place"
+        },
+        {
+          "title": "Trivia Nights in South Kingstown & Peacedale, RI: 2 Weekly Games",
+          "url": "https://www.findtrivia.us/ri/south-kingstown"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Myrtle",
+      "locality": "East Providence",
+      "roster_source": "https://www.songkick.com/metro-areas/5274-us-providence/genre/rock",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.givemyrtle.com/visit"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Myrtle — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-providence/myrtle?event=1003567e-c118-4a1b-a3ca-59554a65130f"
+        },
+        {
+          "title": "Myrtle: Booking at Myrtle",
+          "url": "https://www.givemyrtle.com/visit"
+        },
+        {
+          "title": "Myrtle — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-providence/myrtle?event=5bd60411-da94-4a51-a928-15a95cf34df2"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Narragansett Café",
+      "locality": "Jamestown",
+      "roster_source": "https://narragansettcaferi.com/event/king-vintage-band-3/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://narragansettcaferi.com/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "The Narragansett Cafe | Live Music + Pub Fare | Jamestown RI",
+          "url": "https://narragansettcaferi.com/"
+        },
+        {
+          "title": "The Narragansett Cafe events calendar: 90 upcoming dates, Jamestown, RI · Suumer",
+          "url": "https://suumer.com/places/venue-1d37276dfb32074c6246"
+        },
+        {
+          "title": "Narragansett Cafe — Jamestown, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/jamestown/narragansett-cafe?event=394e5cb9-4143-42b5-a796-4e8f3159f8b1"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Trinity Rep, Dowling Theater",
+      "locality": "Providence",
+      "roster_source": "https://www.broadwayworld.com/article/THE-GETAWAY-DRIVER-CYRANO-More-Set-for-Trinity-Rep-2026-27-Season-20260507",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "A Christmas Carol | GoProvidence",
+          "url": "https://www.goprovidence.com/events/a-christmas-carol/"
+        },
+        {
+          "title": "A Christmas Carol | Providence, RI 02903",
+          "url": "https://www.visitrhodeisland.com/event/a-christmas-carol/63625/"
+        },
+        {
+          "title": "A Christmas Carol 2026 — Providence, RI | Noelly",
+          "url": "https://noelly.app/display/a-christmas-carol-trinity-rep-providence"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Shepherd's Run",
+      "locality": "South Kingstown",
+      "roster_source": "https://swimri.org/practice-schedules",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://shepherds.run/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Shepherd's Run",
+          "url": "https://shepherds.run/"
+        },
+        {
+          "title": "Shepherd's Run — South Kingstown, Rhode Island | Orion's Map",
+          "url": "https://orionsmap.com/venues/ri/narragansett/shepherds-run?event=881c80fa-972a-45d8-a203-413f1c8d3693"
+        },
+        {
+          "title": "Shepherd's Run — South Kingstown, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/narragansett/shepherds-run?event=a680a0e2-c597-4f14-9628-076d6b8c24ed"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Roberts Hall, Rhode Island College",
+      "locality": "Providence",
+      "roster_source": "https://www.providenceballet.com/twas-the-night-before-christmas.html",
+      "discovery_search_completed": true,
+      "status": "blocked",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "blocked_attempt": {
+        "url": "https://stage.ric.edu/visitors-arts-events",
+        "reason": "Internal Error ()\n<Cite ref={\"turn230978000view0\"} /> [wordlim: 200] Source: open({\"ref_id\":\"turn887478337search0\",\"lineno\":null}); \nURL https://stage.ric.edu/visitors-arts-events is not accessible via this tool."
+      },
+      "discovery_leads": [
+        {
+          "title": "Visitors | Arts & Events | Rhode Island College",
+          "url": "https://stage.ric.edu/visitors-arts-events"
+        },
+        {
+          "title": "Twas the Night Before Christmas! - Providence Ballet Theatre",
+          "url": "https://providence.kidsoutandabout.com/content/twas-night-christmas-providence-ballet-theatre-0"
+        },
+        {
+          "title": "State Ballet of Rhode Island | Classical Ballet Since 1960",
+          "url": "https://stateballet.com/?page_id=31641"
+        }
+      ],
+      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation."
+    },
+    {
+      "venue": "George Kent Performance Hall",
+      "locality": "Westerly",
+      "roster_source": "https://ci.ovationtix.com/35378/production/1274584",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.chorusofwesterly.org/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Home | chorusofwesterly",
+          "url": "https://www.chorusofwesterly.org/"
+        },
+        {
+          "title": "George Kent Performance Hall Tickets & Ticket Prices | TicketData",
+          "url": "https://www.ticketdata.com/venue/george-kent-performance-hall"
+        },
+        {
+          "title": "Season 68 Concerts | Chorus of Westerly",
+          "url": "https://www.chorusofwesterly.org/season68"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Homestead Restaurant",
+      "locality": "Exeter",
+      "roster_source": "https://www.wrikdj.com/nightlife/schedule",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.homesteadexeter.com/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Trivia & Music Bingo at Homestead Restaurant & Pub, Exeter, RI: Mondays & Wednesdays",
+          "url": "https://www.findtrivia.us/ri/exeter/homestead-restaurant-pub"
+        },
+        {
+          "title": "Homestead Restaurant & Pub events calendar: 2 every week, Exeter, RI · Suumer",
+          "url": "https://suumer.com/places/venue-8687d1f684f38acb8592"
+        },
+        {
+          "title": "Homestead Restaurant Exeter RI | Lincoln, RI | Homestead Restaurant & Pub",
+          "url": "https://www.homesteadexeter.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Cranston Portuguese Club",
+      "locality": "Cranston",
+      "roster_source": "https://getinlineri.com/rhode-island-line-dance-lessons-and-events/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Discover CPC Cranston Portuguese Club Events | Tickets & Details | AllEvents",
+          "url": "https://allevents.in/org/cpc-cranston-portuguese-club/4741524"
+        },
+        {
+          "title": "Twin Oaks, Inc. d/b/a Twin Oaks located at 100 Sabra St.",
+          "url": "https://www.cranstonri.gov/_resources/common/userfiles/file/City%20Clerk/2024_11_13%20Safety%20Services%20and%20Licenses.pdf#page=6"
+        },
+        {
+          "title": "Liquor License Renewals - Certificates of Good Standing",
+          "url": "https://www.taxportal.ri.gov/rptp/portal/home/liquor_license_renewals/%21ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziTQ18nQ2NLAwCDAyDTAwCfX2DfY38vY0NDAz0C7IdFQEr-ILw/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Amica Mutual Pavilion",
+      "locality": "Providence",
+      "roster_source": "https://www.amicamutualpavilion.com/events/detail/disney-on-ice-presents-magic-in-the-stars",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ticketmaster.com/amica-mutual-pavilion-tickets-providence/venue/8231?language=en-us&tt_scene=anchor_view"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Amica Mutual Pavilion - Providence, RI | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/amica-mutual-pavilion-tickets-providence/venue/8231?language=en-us&tt_scene=anchor_view"
+        },
+        {
+          "title": "Amica Mutual Pavilion - Providence, RI | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/amica-mutual-pavilion-tickets-providence/venue/8231?tt_scene=anchor_view"
+        },
+        {
+          "title": "Amica Mutual Pavilion - Providence - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/100898/amica-mutual-pavilion-providence-tickets"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Old Mountain Lanes",
+      "locality": "South Kingstown",
+      "roster_source": "https://w1sye.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://oldmountainlanesri.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Welcome to Old Mountain Lanes",
+          "url": "https://oldmountainlanesri.com/"
+        },
+        {
+          "title": "Old Mountain Lanes — Wakefield, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/narragansett/old-mountain-lanes?event=08f62b46-4bf1-4d48-939e-1af61109f461"
+        },
+        {
+          "title": "Old Mountain Lanes | South Kingstown, RI",
+          "url": "https://www.southcountyri.com/listing/old-mountain-lanes/88/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Rhode Island Philharmonic",
+      "locality": "Providence",
+      "roster_source": "https://www.riphil.org/2026-2027-season",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.riphil.org/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Rhode Island Philharmonic Orchestra & Music School",
+          "url": "https://www.riphil.org/"
+        },
+        {
+          "title": "The VETS | Providence Performing Arts Center",
+          "url": "https://www.ppacri.org/venues/detail/the-vets"
+        },
+        {
+          "title": "Stream RIPHIL.ORG",
+          "url": "https://www.streamriphil.org/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Jenks Auditorium",
+      "locality": "Pawtucket",
+      "roster_source": "https://app.arts-people.com/index.php?ticketing=tcpri",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.thecommunityplayers.org/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Bye Bye Birdie | Pawtucket, RI 02860",
+          "url": "https://www.visitrhodeisland.com/event/bye-bye-birdie/111847/"
+        },
+        {
+          "title": "Home | Community Players",
+          "url": "https://www.thecommunityplayers.org/"
+        },
+        {
+          "title": "Directions | Community Players",
+          "url": "https://www.thecommunityplayers.org/directions"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "J Studio, URI Fine Arts",
+      "locality": "South Kingstown",
+      "roster_source": "https://app.arts-people.com/index.php?ticketing=uri",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.uri.edu/news/2026/09/uri-theatres-season-lineup-includes-long-awaited-return-of-cabaret-proof-charlottes-web/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "URI Theatre’s season lineup includes long-awaited return of ‘Cabaret,’ ‘Proof,’ ‘Charlotte’s Web’ – Rhody Today",
+          "url": "https://www.uri.edu/news/2026/09/uri-theatres-season-lineup-includes-long-awaited-return-of-cabaret-proof-charlottes-web/"
+        },
+        {
+          "title": "URI Fine Arts Center — Upcoming Events & Tickets",
+          "url": "https://thecoastlist.com/venues/uri-fine-arts-center-south-kingstown"
+        },
+        {
+          "title": "URI Theatre - Robert E. Will Theater and J Studio | South Kingstown, RI 02881",
+          "url": "https://www.visitrhodeisland.com/listing/uri-theatre-robert-e-will-theater-and-j-studio/3093/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Strand Ballroom and Theatre",
+      "locality": "Providence",
+      "roster_source": "https://www.visitrhodeisland.com/event/blackberry-smoke-providence/112826/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Strand Ballroom & Theatre, Providence, RI, USA Concert Setlists | setlist.fm",
+          "url": "https://www.setlist.fm/venue/the-strand-ballroom-and-theatre-providence-ri-usa-53d297e9.html"
+        },
+        {
+          "title": "The Strand Ballroom and Theatre - RI | Live Events in Providence, RI",
+          "url": "https://www.ticketsmarter.com/venues/the-strand-ballroom-and-theatre-ri"
+        },
+        {
+          "title": "The Strand Ballroom and Theatre - RI Upcoming Events",
+          "url": "https://ticketsdata.com/venues/the-strand-ballroom-and-theatre-ri-providence-5363"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Bally's Twin River Event Center",
+      "locality": "Lincoln",
+      "roster_source": "https://www.visitrhodeisland.com/event/collective-soul-lincoln/112836/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Buy Bally's Twin River Event Center Tickets at Seat Outlet",
+          "url": "https://seatoutlet.com/venue/ballys-twin-river-event-center"
+        },
+        {
+          "title": "Bally's Twin River Event Center | Live Events in Lincoln, RI",
+          "url": "https://www.ticketsmarter.com/venues/ballys-twin-river-event-center"
+        },
+        {
+          "title": "Bally's Twin River Event Center Events & Tickets 2026-2027",
+          "url": "https://americanarenas.com/venue/ballys-twin-river-event-center/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Pinehouse Kitchen",
+      "locality": "Tiverton",
+      "roster_source": "https://www.findtrivia.us/ri/monday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Pinehouse Kitchen events calendar: 1 every week, Tiverton, RI · Suumer",
+          "url": "https://suumer.com/places/venue-e3d818f4d834a4424eac"
+        },
+        {
+          "title": "Trivia Night at Pinehouse Kitchen, every Monday · Suumer",
+          "url": "https://suumer.com/nights/venue-e3d818f4d834a4424eac/trivia-monday"
+        },
+        {
+          "title": "Trivia at Pinehouse Kitchen, Tiverton, RI: Mondays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/tiverton/pinehouse-kitchen"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Track 15",
+      "locality": "Providence",
+      "roster_source": "https://www.findtrivia.us/ri/monday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://track15ri.com/events/",
+        "https://www.wrikdj.com/nightlife/schedule"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Events – Track 15",
+          "url": "https://track15ri.com/events/"
+        },
+        {
+          "title": "Track 15 — Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/track-15?event=23e94f39-583f-4d28-bb39-d30f2a05fc6d"
+        },
+        {
+          "title": "Track 15 — Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/track-15?event=7b49805a-b502-4200-b619-622fb761d42b"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Narragansett Brewing Co.",
+      "locality": "Providence",
+      "roster_source": "https://www.findtrivia.us/ri/monday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://mccaugheystandardtrivia.com/venues"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Venues — McCaughey Standard Trivia",
+          "url": "https://mccaugheystandardtrivia.com/venues"
+        },
+        {
+          "title": "Trivia at Narragansett Brewing Co., Providence, RI: Mondays 7pm",
+          "url": "https://www.findtrivia.us/ri/providence/narragansett-brewing-co"
+        },
+        {
+          "title": "Trivia Nights in Providence, RI: 17 Weekly Games",
+          "url": "https://www.findtrivia.us/ri/providence"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Guild: Warren",
+      "locality": "Warren",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.theguildwarren.com/",
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Guild: Warren Beer Hall & Brewery",
+          "url": "https://www.theguildwarren.com/"
+        },
+        {
+          "title": "The Guild: Warren events calendar: 1 every week, Warren, RI · Suumer",
+          "url": "https://suumer.com/places/venue-4ad1c0438265b3473ef6"
+        },
+        {
+          "title": "Contact | The Guild: Warren Beer Hall & Brewery",
+          "url": "https://www.theguildwarren.com/contact"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "McKinley's Pub",
+      "locality": "East Greenwich",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "McKinley's Pub events calendar: 1 every week, East Greenwich, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ecde7c83be8cc80d2c0a"
+        },
+        {
+          "title": "DJ Trivia at McKinley's Pub, every Tuesday · Suumer",
+          "url": "https://suumer.com/nights/venue-ecde7c83be8cc80d2c0a/trivia-tuesday"
+        },
+        {
+          "title": "Trivia at McKinley's Pub, East Greenwich, RI: Tuesdays 7pm",
+          "url": "https://www.findtrivia.us/ri/east-greenwich/mckinleys-pub"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "VFW Post 5390",
+      "locality": "Portsmouth",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://vfwpost5390.com/",
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "VFW Post 5390 – Veterans of Foreign Wars, Portsmouth RI",
+          "url": "https://vfwpost5390.com/"
+        },
+        {
+          "title": "TCM 11/9/26",
+          "url": "https://portsmouthri.gov/AgendaCenter/ViewFile/Agenda/_11092026-1559#page=2"
+        },
+        {
+          "title": "Trivia at VFW Post 5390 in Portsmouth, RI | TriviaNearMe",
+          "url": "https://trivianearme.net/portsmouth-ri/venues/vfw-post-5390"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Trap",
+      "locality": "Smithfield",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thetrapri.com/events/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events | The Trap Rhode Island",
+          "url": "https://thetrapri.com/events/"
+        },
+        {
+          "title": "The Trap Rhode Island | Easy to get to, hard to leave",
+          "url": "https://thetrapri.com/"
+        },
+        {
+          "title": "The Trap events calendar: 1 every week, Smithfield, RI · Suumer",
+          "url": "https://suumer.com/places/venue-4fb6ed05c2f8b3377134"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Stevie D's Riverside Tavern",
+      "locality": "Riverside",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Stevie D's Riverside Tavern events calendar: 1 every week, Riverside, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-785e4958d954b7f6b29b"
+        },
+        {
+          "title": "Stevie D's Riverside Tavern schedule: 6 upcoming shows, Riverside",
+          "url": "https://dosidequests.com/us/ri/riverside/places/stevie-d-s-riverside-tavern"
+        },
+        {
+          "title": "Trivia at Stevie D's Riverside Tavern, Riverside (East Providence), RI: Tuesdays & Wednesdays",
+          "url": "https://www.findtrivia.us/ri/east-providence/stevie-ds-riverside-tavern"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Wing Power",
+      "locality": "Smithfield",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wingpowerri.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Home | Wing Power",
+          "url": "https://www.wingpowerri.com/"
+        },
+        {
+          "title": "Wing Power events calendar: 1 every week, Smithfield, RI · Suumer",
+          "url": "https://suumer.com/places/venue-567589c43dd40f5ee2fe"
+        },
+        {
+          "title": "Trivia at Wing Power, Smithfield, RI: Tuesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/smithfield/wing-power"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Guild: Pawtucket",
+      "locality": "Pawtucket",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.theguildpawtucket.com/",
+        "https://mccaugheystandardtrivia.com/calendar"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Guild: Pawtucket Beer Hall",
+          "url": "https://www.theguildpawtucket.com/"
+        },
+        {
+          "title": "Calendar — McCaughey Standard Trivia",
+          "url": "https://mccaugheystandardtrivia.com/calendar"
+        },
+        {
+          "title": "The Guild events calendar: 6 upcoming dates, Pawtucket, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-57aebf6f20f4ab7896e7"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Ave Bar & Grill",
+      "locality": "Johnston",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.theavebarandgrill.com/events/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events - The Ave Bar and Grill - Bar & Grill in Johnston, RI",
+          "url": "https://www.theavebarandgrill.com/events/"
+        },
+        {
+          "title": "Home - The Ave Bar and Grill - Bar & Grill in Johnston, RI",
+          "url": "https://www.theavebarandgrill.com/"
+        },
+        {
+          "title": "The Ave Bar & Grill events calendar: 1 every week, Johnston, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ea53984a51adb6a050c0"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Surf Cantina",
+      "locality": "Westerly",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Surf Cantina — Westerly, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/westerly/surf-cantina?event=308c06bd-9d93-4a26-bd7c-f192be49b4a8"
+        },
+        {
+          "title": "Surf Cantina — Westerly, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/westerly/surf-cantina?event=233a5eaf-fef4-4639-8d2b-ca2d07a1796b"
+        },
+        {
+          "title": "Surf Cantina — Westerly, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/westerly/surf-cantina?event=7238ff87-9973-45e1-b90d-f1ee6151c5ef"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Dev’s Tavern",
+      "locality": "Burrillville",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Burrillville Town Council Special Meeting Agenda – November 16, 2026",
+          "url": "https://www.burrillvilleri.gov/AgendaCenter/ViewFile/Agenda/_11162026-472#page=5"
+        },
+        {
+          "title": "# Burrillville Town Council Special Meeting Minutes – November 16, 2026",
+          "url": "https://www.burrillvilleri.gov/DocumentCenter/View/2858/12-9-2026-Regular-Meeting-PDF?bidId=#page=14"
+        },
+        {
+          "title": "Music Bingo at Dev’s Tavern, Burrillville, RI: Paused",
+          "url": "https://www.findtrivia.us/ri/burrillville/devs-tavern"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "East Providence Yacht Club",
+      "locality": "East Providence",
+      "roster_source": "https://www.findtrivia.us/ri/tuesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://eastprovhospitality.com/venue/east-providence-yacht-club/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "East Providence Yacht Club — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/east-providence-yacht-club?event=656a4273-430c-4bad-a422-5462a711e4d6"
+        },
+        {
+          "title": "East Providence Yacht Club — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/providence/east-providence-yacht-club?event=76c4874b-9e52-4101-8cae-bfb8565e763e"
+        },
+        {
+          "title": "East Providence Yacht Club – EastProv Hospitality",
+          "url": "https://eastprovhospitality.com/venue/east-providence-yacht-club/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Flat River Tavern",
+      "locality": "Coventry",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://flatrivertavern.com/coventry-flat-river-tavern-events"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Flat River Tavern - events",
+          "url": "https://flatrivertavern.com/coventry-flat-river-tavern-events"
+        },
+        {
+          "title": "Flat River Tavern — Coventry, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/coventry/flat-river-tavern?event=0cd6c843-b453-4141-aea1-570de7e503ef"
+        },
+        {
+          "title": "Flat River Tavern — Coventry, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/coventry/flat-river-tavern?event=3b8779f4-d993-4f82-9dee-6ead4e25446a"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Antonio's Pizza by the Slice",
+      "locality": "Pawtucket",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://antoniospizza.com/locations/pawtucket/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Pizza by the Slice in Pawtucket, RI | Antonio's Pizza",
+          "url": "https://antoniospizza.com/locations/pawtucket/"
+        },
+        {
+          "title": "Antonio's Pizza by the Slice — Newport, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/newport/antonios-pizza-by-the-slice?event=1e642f73-5a20-424f-853f-285ade8b9f4d"
+        },
+        {
+          "title": "Antonio's Pizza by the Slice — Newport, Rhode Island | Orion's Map",
+          "url": "https://orionsmap.com/venues/ri/newport/antonios-pizza-by-the-slice"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Phantom Farms Brewery",
+      "locality": "Cumberland",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Phantom Farms Brewery, Cumberland, RI: Wednesdays 6pm",
+          "url": "https://www.findtrivia.us/ri/cumberland/phantom-farms-brewery"
+        },
+        {
+          "title": "Trivia at Phantom Farms Brewery, Cumberland, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/cumberland/phantom-farms-brewery/wednesday-trivia"
+        },
+        {
+          "title": "Trivia at Phantom Farms Brewery, Cumberland, RI: Wednesdays",
+          "url": "https://www.findtrivia.us/ri/cumberland/phantom-farms-brewery/wednesday-trivia-1"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Gators",
+      "locality": "North Smithfield",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Gators events calendar: 1 every week, North Smithfield, RI · Suumer",
+          "url": "https://suumer.com/places/venue-ff3f2d2f2ad8698b4e07"
+        },
+        {
+          "title": "Trivia Night at Gators, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-ff3f2d2f2ad8698b4e07/trivia-wednesday"
+        },
+        {
+          "title": "Trivia at Gators, North Smithfield, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/north-smithfield/gators"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Spritzers",
+      "locality": "Pascoag",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://wiseguystrivia.com/venue/spritzers"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia & Music Bingo at Spritzers, Pascoag (Burrillville), RI: Wednesdays & Thursdays",
+          "url": "https://www.findtrivia.us/ri/burrillville/spritzers"
+        },
+        {
+          "title": "# Burrillville Town Council Special Meeting Minutes – November 16, 2026",
+          "url": "https://www.burrillvilleri.gov/DocumentCenter/View/2858/12-9-2026-Regular-Meeting-PDF?bidId=#page=14"
+        },
+        {
+          "title": "Spritzers | Wise Guys Trivia",
+          "url": "https://wiseguystrivia.com/venue/spritzers"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Ciro’s",
+      "locality": "Woonsocket",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Ciro’s, Woonsocket, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/woonsocket/ciros"
+        },
+        {
+          "title": "Trivia at Ciro’s, Woonsocket, RI: Wednesdays 6:30pm",
+          "url": "https://www.findtrivia.us/ri/woonsocket/ciros/wednesday-trivia"
+        },
+        {
+          "title": "Woonsocket | Discover Rhode Island",
+          "url": "https://discoverrhodeisland.com/cities-and-towns/woonsocket/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Black Duck Tavern",
+      "locality": "East Providence",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.blackducktavern.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Black Duck Tavern | Speakeasy Cocktail Bar in East Providence, RI",
+          "url": "https://www.blackducktavern.com/"
+        },
+        {
+          "title": "Live Music/Events | Black Duck Tavern",
+          "url": "https://www.blackducktavern.com/events"
+        },
+        {
+          "title": "Black Duck Tavern — East Providence, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/east-providence/black-duck-tavern?event=b8f50e95-44ed-432c-8eae-24b9ab7b769b"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "39 West Restaurant & Lounge",
+      "locality": "Cranston",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.39westri.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "39 West Restaurant & Lounge — Cranston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/cranston/39-west-restaurant-and-lounge?event=109cd2bd-9bc4-40b0-b7a0-3d4724c6d4a0"
+        },
+        {
+          "title": "39 West Restaurant & Lounge — Cranston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/cranston/39-west-restaurant-and-lounge?event=38556df0-1d41-4b24-87f1-cd77fb8a8b8d"
+        },
+        {
+          "title": "39 West Restaurant | Italian Dining in Knightsville, Cranston",
+          "url": "https://www.39westri.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Chicken Coop Kitchen and Bar",
+      "locality": "Johnston",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Chicken Coop Kitchen and Bar — Johnston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/johnston/the-chicken-coop-kitchen-and-bar?event=0a2529de-ef59-4da1-92d1-c0deebc641d6"
+        },
+        {
+          "title": "The Chicken Coop Kitchen and Bar — Johnston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/johnston/the-chicken-coop-kitchen-and-bar?event=8944065c-ec7f-4334-8da3-a63b9aa8b2e4"
+        },
+        {
+          "title": "The Chicken Coop Kitchen and Bar — Johnston, Rhode Island | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ri/johnston/the-chicken-coop-kitchen-and-bar?event=d2544bec-76b7-4fa8-9a93-5aa1afdb1fcd"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Pizza J",
+      "locality": "Providence",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Pizza J · Providence: shows and what’s on, 6 coming up | SideQuest",
+          "url": "https://dosidequests.com/us/ri/providence/places/pizza-j"
+        },
+        {
+          "title": "Pizza J events calendar: 26 upcoming dates, Providence, RI · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-45fe85845a0c66762510"
+        },
+        {
+          "title": "Upcoming Trivia Events at Pizza J | TriviaScout",
+          "url": "https://triviascout.com/bar/pizza-j"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Providence Coal Fired Pizza",
+      "locality": "North Kingstown",
+      "roster_source": "https://www.findtrivia.us/ri/wednesday",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://northkingstown.providencecoalfiredpizza.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Providence Coal Fired Pizza events calendar: 2 every week, North Kingstown, RI · Suumer",
+          "url": "https://suumer.com/places/venue-8cbb95434893f0c77a24"
+        },
+        {
+          "title": "Must-Try Pizza in North Kingstown | PVD Coal Fired Pizza",
+          "url": "https://northkingstown.providencecoalfiredpizza.com/"
+        },
+        {
+          "title": "DJ Trivia at Providence Coal Fired Pizza, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-8cbb95434893f0c77a24/trivia-wednesday"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    }
+  ]
+}
