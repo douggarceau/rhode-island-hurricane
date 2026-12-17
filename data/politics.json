@@ -130,6 +130,54 @@
    }
   },
   {
+   "id": "ri-pol-1215-anderbois-ethics",
+   "date": "2026-12-15",
+   "kind": "Ethics Commission",
+   "headline": "Ethics Commission clears Sue AnderBois to join the Morales administration without a one-year wait",
+   "body": [
+    "The Rhode Island Ethics Commission voted 6-1 on Dec. 15 to reject a staff opinion that outgoing Providence City Councilor Sue AnderBois would violate the state's revolving door policy by becoming chief of policy for Mayor-elect David Morales, Rhode Island Current reported. Vice Chair Holly Susi cast the only vote for the staff opinion. Commissioners then voted unanimously to waive the one-year wait and asked staff to write a new advisory opinion. AnderBois still may not appear before the City Council for one year after she takes the job.",
+    "Staff attorney Teodora Popova Papa cited a 2016 opinion that denied a Providence School Board member an exception for a city policy director job. AnderBois's attorney, Miriam Weizenbaum, argued that the cases differ. AnderBois said she was approached and interviewed by Morales and his team and that there was no formal application process.",
+    "“I worry that when we give exceptions to the revolving door, we are making it a problem in the future,” Susi said. AnderBois told Rhode Island Current, “I personally didn't want any appearance of there being any sort of conflict.” John Marion of Common Cause Rhode Island criticized the decision, writing that commissioners had “placed the revolving door on a slippery slope.” The Morales transition team did not respond to the outlet's requests for comment."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/node/442597"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-anderbois-ethics.svg",
+    "alt": "Graphic: Ethics panel waives one-year job wait, Rhode Island Ethics Commission",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1215-ocean-deputy",
+   "date": "2026-12-15",
+   "kind": "Governor-elect",
+   "headline": "Foulkes names Lloyd Ocean deputy chief of staff as state agencies face leadership openings",
+   "body": [
+    "Governor-elect Helena Foulkes named Lloyd Ocean deputy chief of staff, Rhode Island Current reported Dec. 15. The announcement came with her choice of Jon Romano as chief of staff, and the two are the first hires she has announced for her administration. Ocean has been a senior adviser in the Executive Office of Commerce since October 2025. He is a former U.S. Army Reserve officer and was a special assistant attorney general for three years. “Jon and Lloyd bring experience, sound judgment, and a deep commitment to public service,” Foulkes said in a statement.",
+    "Foulkes takes office Jan. 5 with several senior posts open or changing hands, according to Rhode Island Current. Education Commissioner Angélica Infante-Green has announced plans to step down. State budget director Brian Daniels had his last day Dec. 11, and Rebecca Webber was named as a temporary replacement. Chief Digital Officer Brian Tardiff left in November. Labor and Training Director Matt Weldon leaves Jan. 5 to become chief of staff to Attorney General-elect Kim Ahern."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current",
+     "https://rhodeislandcurrent.com/2026/12/15/gov-elect-foulkes-names-chief-of-staff-deputy-as-first-hires-of-her-administration/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-ocean-deputy.svg",
+    "alt": "Graphic: Foulkes names deputy chief of staff, Governor-elect transition",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   },
+   "follows": [
+    "ri-pol-1214-romano-chief-of-staff"
+   ]
+  },
+  {
    "id": "ri-pol-1214-romano-chief-of-staff",
    "date": "2026-12-14",
    "kind": "Governor-elect",
@@ -236,7 +284,7 @@
    ],
    "status": "open",
    "watch": "Court dates in Washington County Superior Court; Attorney General filings; plea or trial",
-   "next": "Hearing was set for Dec. 1, 2026; check the outcome and next date",
+   "next": "Hearing was set for Dec. 1, 2026; no public report of the outcome found as of Dec. 17. Check for the next date.",
    "sources": [
     "https://turnto10.com/news/local/north-kingstown-police-officer-charged-with-sexual-assault-second-degree-washington-county-court-state-police-attorney-general-november-10-2026"
    ]
@@ -276,14 +324,31 @@
    "opened": "2026-12-11",
    "storyIds": [
     "ri-pol-1211-inauguration-plans",
-    "ri-pol-1214-romano-chief-of-staff"
+    "ri-pol-1214-romano-chief-of-staff",
+    "ri-pol-1215-ocean-deputy"
    ],
    "status": "open",
-   "watch": "Cabinet and staff appointments; inaugural committee donors if disclosed; Jan. 5 swearing-in",
+   "watch": "Cabinet and staff appointments, including education commissioner, budget director, chief digital officer and labor director; inaugural committee donors if disclosed; Jan. 5 swearing-in",
    "next": "Inauguration Jan. 5, 2027",
    "sources": [
     "https://www.newsfromthestates.com/node/442123",
-    "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026"
+    "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026",
+    "https://rhodeislandcurrent.com/2026/12/15/gov-elect-foulkes-names-chief-of-staff-deputy-as-first-hires-of-her-administration/"
+   ]
+  },
+  {
+   "id": "ri-anderbois-ethics",
+   "title": "AnderBois revolving door decision",
+   "opened": "2026-12-15",
+   "storyIds": [
+    "ri-pol-1215-anderbois-ethics"
+   ],
+   "status": "open",
+   "watch": "Text of the new advisory opinion; AnderBois's start date; similar requests to the commission",
+   "next": "Staff to write a new advisory opinion",
+   "sources": [
+    "https://www.newsfromthestates.com/node/442597",
+    "https://ethics.ri.gov/about-commission/meetings"
    ]
   }
  ]
