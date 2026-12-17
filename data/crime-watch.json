@@ -10,7 +10,7 @@
    "dept": "PPD",
    "headline": "Woman stabbed near Providence pedestrian bridge; police say a suspect is in custody",
    "body": [
-    "Providence police are investigating two assaults on women between South Water Street and Dyer Street on the evening of Dec. 15, NBC 10 reported. A 34-year-old woman reported being kicked in the arm on South Water Street, and soon after a 22-year-old woman, identified in a Brown University community message as a student, was stabbed near Dyer Street.",
+    "Providence police are investigating two assaults on women between South Water Street and Dyer Street on the evening of Dec. 15, NBC 10 reported. A 34-year-old woman reported being kicked in the arm on South Water Street, and soon after a 22-year-old woman was stabbed near Dyer Street.",
     "The stabbing victim was taken to a hospital with injuries believed not to be life-threatening. Police told NBC 10 they had a suspect in custody and were working to determine whether the two incidents are related."
    ],
    "sources": [
@@ -86,7 +86,7 @@
    "dept": "PPD",
    "headline": "Providence police arrest four in November shooting that sent 41 rounds into a family home",
    "body": [
-    "Providence police arrested Jaiden Sousa, 19, Andrew Hills, 19, Jahmel Bruen, 19, and Isaiah Guichardo, 22, on Dec. 6 in connection with the Nov. 6 shooting at 112 Colfax Street, where investigators say 41 rounds were fired into a home with several residents, including young children. No one was hurt.",
+    "Providence police arrested Jaiden Sousa, 19, Andrew Hills, 19, Jahmel Bruen, 19, and Isaiah Guichardo, 22, on Dec. 6 in connection with the Nov. 6 shooting on Colfax Street, where investigators say 41 rounds were fired into a home with several residents, including young children. No one was hurt.",
     "The four face felony charges including felony assault, conspiracy and firearms offenses and were to be arraigned in District Court on Dec. 8. Two other men arrested in the same operation face unrelated firearms and conspiracy charges. The investigation is continuing."
    ],
    "statement": {
@@ -108,10 +108,10 @@
    "kind": "Stabbing",
    "area": "Pawtucket",
    "dept": "POLICE",
-   "headline": "Pawtucket stabbing suspect ordered held without bail",
+   "headline": "Man charged in Pawtucket stabbing ordered held without bail",
    "body": [
-    "Shonell Warner, 47, was ordered held without bail on Dec. 2 in the stabbing of a 65-year-old man in an apartment at 175 Broad Street in Pawtucket, NBC 10 reported. The man was stabbed in the abdomen and taken to Rhode Island Hospital in critical condition.",
-    "Investigators believe the attack followed an argument. Prosecutors said Warner was arrested in Central Falls with fresh cuts on his hand. He is also accused of violating probation in an October domestic violence case in Providence."
+    "Shonell Warner, 47, charged in the stabbing of a 65-year-old man in an apartment on Broad Street in Pawtucket, was ordered held without bail on Dec. 2, NBC 10 reported. The man was stabbed in the abdomen and taken to Rhode Island Hospital in critical condition.",
+    "Investigators believe the alleged attack followed an argument. Prosecutors said Warner was arrested in Central Falls with fresh cuts on his hand. He is also accused of violating probation in an October domestic violence case in Providence."
    ],
    "sources": [
     [
@@ -165,5 +165,100 @@
    "https://broadcastify.com/listen/feed/6502",
    "Broadcastify"
   ]
+ ],
+ "openCases": [
+  {
+   "id": "ri-providence-bridge-stabbing",
+   "title": "Stabbing near the Providence pedestrian bridge (Dec. 15)",
+   "area": "Providence",
+   "opened": "2026-12-15",
+   "storyIds": [
+    "ri-1215-providence-bridge"
+   ],
+   "status": "open: suspect in custody; charges not yet reported",
+   "watch": [
+    "charges",
+    "arraignment",
+    "Providence Police statements",
+    "whether the two assaults are linked"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/providence-police-investigating-two-separate-assaults-near-pedestrian-bridge-one-woman-stabbed-one-woman-kicked-dec-15-26"
+   ]
+  },
+  {
+   "id": "ri-north-providence-police-shooting",
+   "title": "North Providence police shooting at Mineral Spring Avenue gas station (Dec. 7)",
+   "area": "North Providence",
+   "opened": "2026-12-09",
+   "storyIds": [
+    "ri-1209-north-providence"
+   ],
+   "status": "open: State Police and Attorney General investigating",
+   "watch": [
+    "Attorney General findings",
+    "body camera release"
+   ],
+   "next": "",
+   "sources": [
+    "https://94hjy.iheart.com/content/2026-12-09-north-providence-probe-into-officer-involved-shooting-continues/"
+   ]
+  },
+  {
+   "id": "ri-colfax-st-shooting",
+   "title": "Colfax Street shooting into a family home (Nov. 6)",
+   "area": "Providence",
+   "opened": "2026-12-08",
+   "storyIds": [
+    "ri-1208-colfax-st"
+   ],
+   "status": "open: four charged; investigation continuing",
+   "watch": [
+    "court dates",
+    "indictments",
+    "more arrests"
+   ],
+   "next": "",
+   "sources": [
+    "https://ppd.providenceri.gov/2026/12/08/providence-police-arrest-four-individuals-in-connection-with-november-shooting-on-colfax-street/"
+   ]
+  },
+  {
+   "id": "ri-pawtucket-stabbing",
+   "title": "Broad Street stabbing in Pawtucket (Dec. 1)",
+   "area": "Pawtucket",
+   "opened": "2026-12-02",
+   "storyIds": [
+    "ri-1202-pawtucket-stabbing"
+   ],
+   "status": "open: suspect held without bail",
+   "watch": [
+    "charges",
+    "court dates"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/newsletter-daily/suspect-in-pawtucket-stabbing-ordered-held-without-bail"
+   ]
+  },
+  {
+   "id": "ri-harris-ave-case",
+   "title": "Harris Avenue double killing (2020)",
+   "area": "Providence",
+   "opened": "2026-12-11",
+   "storyIds": [
+    "ri-1211-harris-ave-insanity"
+   ],
+   "status": "open: not guilty by reason of insanity; held pending further court action",
+   "watch": [
+    "commitment hearing",
+    "court orders"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/superior-court-judge-finds-murder-defendant-not-guilty-by-reason-of-insanity-in-providence-deaths-december-11-2026"
+   ]
+  }
  ]
 }
