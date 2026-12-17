@@ -3,6 +3,46 @@
  "dept": "POLICE",
  "stories": [
   {
+   "id": "ri-1216-providence-bridge-charges",
+   "date": "2026-12-16",
+   "kind": "Follow-up",
+   "area": "Providence",
+   "dept": "PPD",
+   "headline": "Man charged after two women attacked near Providence pedestrian bridge",
+   "body": [
+    "A 24-year-old man appeared in Providence District Court on Dec. 16, charged after two women were attacked near the Michael S. Van Leesten Memorial Bridge the evening before, NBC 10 reported. The man, Landing Bah, is charged with assault with a folding knife, simple assault, disorderly conduct and resisting arrest, according to a criminal complaint obtained by the station. Police said they found a knife on him.",
+    "Bail was set at $20,000 with surety, and Bah is to undergo a mental health evaluation. Police said they were still investigating whether he was responsible for both attacks, and identification procedures in the stabbing were under way. A 22-year-old woman was stabbed near Dyer Street and taken to a hospital with injuries that were not life-threatening. A second woman reported being kicked in the arm in the same area."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/police-arrest-man-in-connection-to-assault-on-south-water-street-in-providence-dec-16-2026"
+    ]
+   ],
+   "follows": [
+    "ri-1215-providence-bridge"
+   ]
+  },
+  {
+   "id": "ri-1216-coventry-officer-dui",
+   "date": "2026-12-16",
+   "kind": "Officer charged",
+   "area": "West Warwick",
+   "dept": "POLICE",
+   "headline": "Coventry police officer charged with driving under the influence after West Warwick crash",
+   "body": [
+    "A Coventry police officer has been charged with driving under the influence of liquor and refusing a chemical test after a two-vehicle crash in West Warwick, according to a police report obtained by NBC 10. The officer, Shane Kavanagh, was allegedly driving a Jeep that was involved in the crash on Cowesett Avenue at about 10:55 p.m. on Dec. 6. The other driver was taken to Kent Hospital for evaluation.",
+    "The report says officers noted a strong odor of alcohol, slurred speech and unsteadiness, and that Kavanagh declined field sobriety and breath tests, the station reported on Dec. 16. Officers reported finding an empty shot glass and sealed alcohol in his vehicle. He was released with summonses. Coventry police said he is suspended with pay while West Warwick police investigate."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/police-report-details-arrest-of-coventry-officer-facing-dui-charge"
+    ]
+   ],
+   "top": "official"
+  },
+  {
    "id": "ri-1215-providence-bridge",
    "date": "2026-12-15",
    "kind": "Stabbing",
@@ -173,18 +213,20 @@
    "area": "Providence",
    "opened": "2026-12-15",
    "storyIds": [
-    "ri-1215-providence-bridge"
+    "ri-1215-providence-bridge",
+    "ri-1216-providence-bridge-charges"
    ],
-   "status": "open: suspect in custody; charges not yet reported",
+   "status": "open: 24-year-old man charged; bail $20,000 with surety; mental health evaluation pending",
    "watch": [
     "charges",
     "arraignment",
     "Providence Police statements",
     "whether the two assaults are linked"
    ],
-   "next": "",
+   "next": "Result of evaluation and next District Court date",
    "sources": [
-    "https://turnto10.com/news/local/providence-police-investigating-two-separate-assaults-near-pedestrian-bridge-one-woman-stabbed-one-woman-kicked-dec-15-26"
+    "https://turnto10.com/news/local/providence-police-investigating-two-separate-assaults-near-pedestrian-bridge-one-woman-stabbed-one-woman-kicked-dec-15-26",
+    "https://turnto10.com/news/local/police-arrest-man-in-connection-to-assault-on-south-water-street-in-providence-dec-16-2026"
    ]
   },
   {
@@ -258,6 +300,25 @@
    "next": "",
    "sources": [
     "https://turnto10.com/news/local/superior-court-judge-finds-murder-defendant-not-guilty-by-reason-of-insanity-in-providence-deaths-december-11-2026"
+   ]
+  },
+  {
+   "id": "ri-coventry-officer-dui",
+   "title": "Coventry officer charged with driving under the influence (Dec. 6)",
+   "area": "West Warwick",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "ri-1216-coventry-officer-dui"
+   ],
+   "status": "open: charged; suspended with pay",
+   "watch": [
+    "court dates",
+    "plea",
+    "Coventry Police discipline"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/police-report-details-arrest-of-coventry-officer-facing-dui-charge"
    ]
   }
  ]
