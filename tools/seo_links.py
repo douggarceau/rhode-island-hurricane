@@ -63,7 +63,7 @@ def archive_page(name, src='', unavailable=False):
 {head}
 <link{marker} rel="stylesheet" href="/archive-reader.css?v=20261216">
 <link rel="stylesheet" href="/network-type.css?v=20261214a"><link rel="stylesheet" href="/network-reading.css?v=20261214a">
-<link rel="stylesheet" href="/theme27.css?v=archive20261216">
+<link rel="stylesheet" href="/theme27.css?v=8c98fb01e704">
 </head><body>
 <a class="skip27" href="#main27">Skip to content</a>
 <div class="clsbar top"><span class="nav27x"><a class="nx" href="/">← Home</a><a class="nx" href="https://islandnewsmedia.com/">Island News Media</a><a class="nx nxc" href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></span></div>
@@ -191,7 +191,7 @@ class Links:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>
 {head}<link rel="stylesheet" href="/network-type.css?v=20261214a"><link rel="stylesheet" href="/network-reading.css?v=20261214a">
 <style>body{{margin:0;padding:24px 16px;box-sizing:border-box}}main{{margin:0 auto;max-width:820px}}main li{{margin:0 0 10px}}</style>
-</head><body><main><p class="byline"><a href="{self.path}">{E(self.name)}</a></p><h1>All Stories</h1>
+<link rel="stylesheet" href="/inside27.css?v=ea65507f3d46"></head><body class="inside27"><header class="mast inside27-head"><a class="wm27" href="/" aria-label="Rhode Island Hurricane home"><span class="k">Rhode Island</span><span class="n">HURRICANE</span><span class="r" aria-hidden="true"></span></a></header><nav class="inside27-nav" aria-label="Sections"><a href="/">Front Page</a><a href="/s/" aria-current="page">Stories</a><a href="/?section=calendar">Calendar</a><a href="/?go=crime">Crime Watch</a><a href="/what-we-cover/">What I Cover</a></nav><main><h1>All Stories</h1>
 {chr(10).join(out)}
 </main></body></html>
 '''

@@ -129,6 +129,10 @@
   :root[data-edition]{container-type:inline-size}
   :root[data-edition] body>.nd-top{width:100cqw!important;max-width:100cqw!important;margin-inline:calc(50% - 50cqw)!important}
  }
+ /* An open left-hand directory already reserves space on the body. */
+ @media(min-width:900px){
+  :root[data-edition].dock27 body>.nd-top{width:100%!important;max-width:100%!important;margin-inline:0!important}
+ }
  .nd-top .back{position:static!important;inset:auto!important}
  .nd-cap .nd-nav>:is(.nd-help,.nd-ad,.adv27,.don27){margin:0!important;box-shadow:none!important;border:1px solid #fff7!important;background:none!important;display:inline-flex!important}
  .nd-cap .nd-nav :is(.nd-find,.nd-search input,#nbQ){height:34px!important;min-height:34px!important;border:1px solid #fff5!important;border-radius:9px!important}
@@ -417,7 +421,7 @@
 /* The publisher links, weather and directory must fit even with long update times.
    Reserve a row for links first. Let the strip grow with zoom instead of clipping it. */
 @layer newsdesk {
- :root:is([data-edition=scream],[data-edition=rambler],[data-edition=hurricane],[data-edition=jamestown],[data-edition=guitardoug],[data-edition=ghost]){
+ :root[data-edition]{
   & .clsbar.top{display:flex!important;position:relative!important;inset:auto!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;height:auto!important;min-height:28px!important;max-width:100%!important;box-sizing:border-box!important;gap:4px 14px!important;padding:4px max(8px,env(safe-area-inset-left))!important;letter-spacing:.035em!important;overflow:visible!important}
   & .clsbar.top .nav27x{display:flex!important;max-width:100%!important;flex-flow:row wrap!important;justify-content:center!important;gap:4px 6px!important;margin:0!important}
   & .clsbar.top .nav27x .nx,& .clsbar.top .biz27{font:700 11px/1.25 'Libre Franklin',Arial,sans-serif!important;letter-spacing:.01em!important;min-height:24px!important;box-sizing:border-box!important;padding:4px 7px!important;margin:0!important;white-space:normal!important;display:inline-flex!important;align-items:center!important;color:#f3e9d2!important;pointer-events:auto!important}
