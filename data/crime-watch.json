@@ -1,0 +1,169 @@
+{
+ "asof": "2026-12-17",
+ "dept": "POLICE",
+ "stories": [
+  {
+   "id": "ri-1215-providence-bridge",
+   "date": "2026-12-15",
+   "kind": "Stabbing",
+   "area": "Providence",
+   "dept": "PPD",
+   "headline": "Woman stabbed near Providence pedestrian bridge; police say a suspect is in custody",
+   "body": [
+    "Providence police are investigating two assaults on women between South Water Street and Dyer Street on the evening of Dec. 15, NBC 10 reported. A 34-year-old woman reported being kicked in the arm on South Water Street, and soon after a 22-year-old woman, identified in a Brown University community message as a student, was stabbed near Dyer Street.",
+    "The stabbing victim was taken to a hospital with injuries believed not to be life-threatening. Police told NBC 10 they had a suspect in custody and were working to determine whether the two incidents are related."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/providence-police-investigating-two-separate-assaults-near-pedestrian-bridge-one-woman-stabbed-one-woman-kicked-dec-15-26"
+    ]
+   ]
+  },
+  {
+   "id": "ri-1213-risp-pursuits",
+   "date": "2026-12-13",
+   "kind": "Arrests",
+   "area": "Statewide",
+   "dept": "RISP",
+   "headline": "State Police make three arrests, including two for eluding officers in high-speed chases",
+   "body": [
+    "Troopers from the Rhode Island State Police Scituate Barracks made three arrests in separate incidents, Newport Dispatch reported Dec. 13. A 42-year-old West Warwick man was taken into custody in Warwick on a warrant charging him with eluding police in a high-speed pursuit, second or subsequent offense, along with reckless driving and driving after suspension, and was turned over to the ACI as a probation violator.",
+    "A 19-year-old Halifax man turned himself in after an attempted traffic stop on Route 116 and was charged with eluding police in a high-speed pursuit; he was released with a date in Third Division District Court. A 48-year-old Woonsocket man was arrested on Route 99 in Lincoln on a Woonsocket police warrant charging domestic violence simple assault and disorderly conduct."
+   ],
+   "sources": [
+    [
+     "Newport Dispatch",
+     "https://www.newportdispatch.com/2026/12/13/3-arrested-after-incidents-in-lincoln-warwick-on-route-116/"
+    ]
+   ]
+  },
+  {
+   "id": "ri-1211-harris-ave-insanity",
+   "date": "2026-12-11",
+   "kind": "Court",
+   "area": "Providence",
+   "dept": "COURT",
+   "headline": "Judge finds defendant not guilty by reason of insanity in 2020 Harris Avenue double killing",
+   "body": [
+    "A Providence Superior Court judge on Dec. 11 found Jose Diaz of Central Falls not guilty by reason of insanity on two first-degree murder charges and two weapons charges after a bench trial, NBC 10 reported.",
+    "Diaz was arrested in 2020 after two people were found dead in a car near the train tracks on Harris Avenue in Providence. An Amtrak worker found the bodies. He was ordered held pending further court action."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/superior-court-judge-finds-murder-defendant-not-guilty-by-reason-of-insanity-in-providence-deaths-december-11-2026"
+    ]
+   ]
+  },
+  {
+   "id": "ri-1209-north-providence",
+   "date": "2026-12-09",
+   "kind": "Police shooting",
+   "area": "North Providence",
+   "dept": "NPPD",
+   "headline": "North Providence officers shoot and kill man at Mineral Spring Avenue gas station; police say he held a replica",
+   "body": [
+    "North Providence police responding to a domestic violence call on the night of Dec. 7 found the alleged assailant at a gas station on Mineral Spring Avenue after he fled, and officers fatally shot him when he did not comply with orders to drop an object that appeared to be a weapon, according to a police statement reported by 94 HJY.",
+    "Police said the object was a replica. The Rhode Island State Police and the Attorney General's Office are investigating."
+   ],
+   "sources": [
+    [
+     "94 HJY",
+     "https://94hjy.iheart.com/content/2026-12-09-north-providence-probe-into-officer-involved-shooting-continues/"
+    ],
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/man-dead-after-police-involved-shooting-in-north-providence"
+    ]
+   ]
+  },
+  {
+   "id": "ri-1208-colfax-st",
+   "date": "2026-12-08",
+   "kind": "Shooting arrests",
+   "area": "Providence",
+   "dept": "PPD",
+   "headline": "Providence police arrest four in November shooting that sent 41 rounds into a family home",
+   "body": [
+    "Providence police arrested Jaiden Sousa, 19, Andrew Hills, 19, Jahmel Bruen, 19, and Isaiah Guichardo, 22, on Dec. 6 in connection with the Nov. 6 shooting at 112 Colfax Street, where investigators say 41 rounds were fired into a home with several residents, including young children. No one was hurt.",
+    "The four face felony charges including felony assault, conspiracy and firearms offenses and were to be arraigned in District Court on Dec. 8. Two other men arrested in the same operation face unrelated firearms and conspiracy charges. The investigation is continuing."
+   ],
+   "statement": {
+    "quote": "This was an extremely dangerous and reckless act of violence.",
+    "who": "Providence Police Chief Oscar Perez",
+    "source": "Providence Police Department",
+    "url": "https://ppd.providenceri.gov/2026/12/08/providence-police-arrest-four-individuals-in-connection-with-november-shooting-on-colfax-street/"
+   },
+   "sources": [
+    [
+     "Providence Police Department",
+     "https://ppd.providenceri.gov/2026/12/08/providence-police-arrest-four-individuals-in-connection-with-november-shooting-on-colfax-street/"
+    ]
+   ]
+  },
+  {
+   "id": "ri-1202-pawtucket-stabbing",
+   "date": "2026-12-02",
+   "kind": "Stabbing",
+   "area": "Pawtucket",
+   "dept": "POLICE",
+   "headline": "Pawtucket stabbing suspect ordered held without bail",
+   "body": [
+    "Shonell Warner, 47, was ordered held without bail on Dec. 2 in the stabbing of a 65-year-old man in an apartment at 175 Broad Street in Pawtucket, NBC 10 reported. The man was stabbed in the abdomen and taken to Rhode Island Hospital in critical condition.",
+    "Investigators believe the attack followed an argument. Prosecutors said Warner was arrested in Central Falls with fresh cuts on his hand. He is also accused of violating probation in an October domestic violence case in Providence."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/newsletter-daily/suspect-in-pawtucket-stabbing-ordered-held-without-bail"
+    ]
+   ]
+  }
+ ],
+ "headlines": [],
+ "statements": [
+  {
+   "date": "2026-12-13",
+   "area": "Statewide",
+   "headline": "State Police announce three arrests by Scituate Barracks troopers",
+   "url": "https://www.newportdispatch.com/2026/12/13/3-arrested-after-incidents-in-lincoln-warwick-on-route-116/",
+   "who": "Rhode Island State Police",
+   "source": "Newport Dispatch"
+  },
+  {
+   "date": "2026-12-09",
+   "area": "North Providence",
+   "headline": "North Providence police: object held by man shot at gas station was a replica",
+   "url": "https://94hjy.iheart.com/content/2026-12-09-north-providence-probe-into-officer-involved-shooting-continues/",
+   "who": "North Providence Police",
+   "source": "94 HJY"
+  },
+  {
+   "date": "2026-12-08",
+   "area": "Providence",
+   "headline": "Providence Police arrest four in Colfax Street shooting",
+   "url": "https://ppd.providenceri.gov/2026/12/08/providence-police-arrest-four-individuals-in-connection-with-november-shooting-on-colfax-street/",
+   "who": "Providence Police Chief Oscar Perez",
+   "source": "Providence Police Department",
+   "quote": "This was an extremely dangerous and reckless act of violence."
+  }
+ ],
+ "radio": [
+  [
+   "Rhode Island public safety feeds",
+   "https://www.broadcastify.com/listen/stid/44/publicsafety",
+   "Broadcastify: statewide list"
+  ],
+  [
+   "Providence Metro feeds",
+   "https://broadcastify.com/listen/mid/190",
+   "Broadcastify"
+  ],
+  [
+   "Southern Rhode Island public safety",
+   "https://broadcastify.com/listen/feed/6502",
+   "Broadcastify"
+  ]
+ ]
+}

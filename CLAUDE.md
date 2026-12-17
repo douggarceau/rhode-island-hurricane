@@ -29,3 +29,12 @@ The source roster is a reporting discovery network, not a promotional directory.
 
 ## No event counters (owner, Dec 16, 2026)
 No page shows how many events there are: no front-page count button, no total above the calendar, no number beside each day, no counts in the activities lists, no "Showing 150 of 312". Never add one back unless the owner asks.
+
+## Crime Watch — owner directive, Dec 17, 2026
+- A "Crime Watch" tab sits at the far left of the top row with a small, subtle flashing red and blue police light (cw27.js; respects reduced motion). Red is allowed on Crime Watch only, where the site otherwise limits it.
+- The Crime Watch view: heading "Crime Watch" only, no description, intro, legal note or tip line. Order: crime stories (newest first), other crime headlines, By City or town breakdown, official police statements, then links to public police radio feed pages (verified Broadcastify pages; links only, never a stream proxy).
+- Data: data/crime-watch.json (stories, headlines, statements, radio) plus the existing data/crime.json.
+- Every day, write the two most serious Rhode Island (statewide, no sports) crimes as two-paragraph stories in the house voice from official police statements, court records and reliable local outlets: linked, attributed, no private victims named, no speculation, allegations attributed, juveniles not named. Keep at least six real Crime Watch stories listed: start with today and go back day by day until there are six, each with its true date. Never invent or pad.
+- Include official police statements (Providence Police, Rhode Island State Police, local departments and the Attorney General), quoted exactly and linked.
+- Photos: a legal, credited photo (released by police for public use, or licensed/Creative Commons with credit). Otherwise use the made graphic in img/graphics/crime-watch-lights-<dept>.svg: red and blue lights with the department's abbreviation in plain type. No badges, shields or insignia; never AI-generated art.
+- News: the News tab and the homepage News block show Crime Watch stories, newest first. Every other story stays in its own tab and in All Stories; nothing is deleted. The Tech tab keeps its own list.
