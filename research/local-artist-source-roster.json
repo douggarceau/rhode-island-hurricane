@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "hub": "rhode-island",
-  "as_of": "2026-12-16",
-  "matrix_version": "2026-12-16.4",
+  "as_of": "2026-12-17",
+  "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 61,
+  "verified_source_individuals": 66,
   "verified_source_collectives": 1,
-  "candidates": 3,
+  "candidates": 1,
   "records": [
     {
       "canonical_id": "gwen-kavanaugh",
@@ -1019,11 +1019,12 @@
       "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
       "station": "WHJY 94.1 FM",
       "public_source_urls": [
-        "https://94hjy.iheart.com/"
+        "https://94hjy.iheart.com/featured/kayla/about/"
       ],
-      "evidence": "Listed by station; independently verify local connection, not remote network syndication.",
-      "verified_at": "2026-12-16",
-      "status": "candidate"
+      "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
+      "verified_at": "2026-12-17",
+      "status": "verified_source",
+      "last_checked_at": "2026-12-17"
     },
     {
       "canonical_id": "whjy-94-1-fm-steph",
@@ -1035,11 +1036,60 @@
       "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
       "station": "WHJY 94.1 FM",
       "public_source_urls": [
-        "https://94hjy.iheart.com/"
+        "https://94hjy.iheart.com/featured/steph/about/"
       ],
-      "evidence": "Listed by station; independently verify local connection, not remote network syndication.",
-      "verified_at": "2026-12-16",
-      "status": "candidate"
+      "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
+      "verified_at": "2026-12-17",
+      "status": "verified_source",
+      "last_checked_at": "2026-12-17"
+    },
+    {
+      "canonical_id": "wpro-tony-dejesus",
+      "public_professional_name": "Tony DeJesus",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented WPRO program affiliation; no residential claim",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/big-blue-bug-with-tony-dejesus/"
+      ],
+      "evidence": "Official WPRO show page and current schedule identify Tony DeJesus as host of Big Blue Bug.",
+      "verified_at": "2026-12-17",
+      "last_checked_at": "2026-12-17",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-paul-zangari",
+      "public_professional_name": "Paul Zangari",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented WPRO program affiliation; no residential claim",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/drive-thru-radio/"
+      ],
+      "evidence": "Official WPRO show page identifies Paul Zangari as a longtime Rhode Island broadcaster and Drive-thru Radio co-host.",
+      "verified_at": "2026-12-17",
+      "last_checked_at": "2026-12-17",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "wpro-john-zangari",
+      "public_professional_name": "John Zangari",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented WPRO program affiliation; no residential claim",
+      "public_source_urls": [
+        "https://www.997wpro.com/shows/drive-thru-radio/"
+      ],
+      "evidence": "Official WPRO show page identifies John Zangari as a Drive-thru Radio co-host.",
+      "verified_at": "2026-12-17",
+      "last_checked_at": "2026-12-17",
+      "status": "verified_source"
     }
   ],
   "priority_media_sources": [
