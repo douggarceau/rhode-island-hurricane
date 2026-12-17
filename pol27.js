@@ -28,7 +28,7 @@ function story(s){
   return '<article class="pol27-story" id="pol27-'+E(s.id)+'"><div class="pol27-meta">'+E(s.kind||'Politics')+' · <time datetime="'+E(s.date)+'">'+E(fd(s.date))+'</time></div><h3>'+E(s.headline)+'</h3>'+photo(s)+
     (s.body||[]).map(function(p){return '<p>'+E(p)+'</p>'}).join('')+
     '<p class="pol27-src">Sources: '+(s.sources||[]).map(function(x){return '<a href="'+E(x[1])+'" target="_blank" rel="noopener">'+E(x[0])+'</a>'}).join(' · ')+'</p>'+
-    ((s.follows&&s.follows.length)?'<p class="pol27-src">Earlier coverage: '+s.follows.map(function(id){var e=byId(id);return e?'<a href="#pol27" data-pol27-to="pol27-'+E(id)+'">'+E(e.headline)+' ('+E(fd(e.date))+')</a>':''}).filter(Boolean).join(' · ')+'</p>':'')+'</article>'}
+    ((s.follows&&s.follows.length)?'<p class="pol27-src">Earlier coverage: '+s.follows.map(function(id){var e=byId(id);return e?'<a href="#pol27" data-pol27-to="pol27-'+E(id)+'">'+E(e.headline)+' ('+E(fd(e.date))+')</a>':''}).filter(Boolean).join(' · ')+'</p>':'')+(window.CMT27?CMT27.block('pol-'+s.id):'')+'</article>'}
 function paint(){var el=document.getElementById('pol27S');if(!el||!D)return;el.innerHTML=D.stories.map(story).join('')||'<p class="pol27-empty">No politics stories listed yet.</p>'}
 var vP=function(){setTimeout(function(){load().then(paint)},0);
   return '<div class="pol27" id="pol27"><h2 class="room">Politics</h2><div id="pol27S">'+(D?D.stories.map(story).join(''):'<p class="pol27-empty">Loading…</p>')+'</div></div>'};

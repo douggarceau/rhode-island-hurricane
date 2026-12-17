@@ -1991,25 +1991,25 @@ function cmtsHTML(slug){
   const kids=id=>L.filter(c=>c.parent===id).sort((a,b)=>a.t-b.t);
   const one=(c,isReply)=>{const mine=CM.me&&c.uid===CM.me,my=(c.votes||{})[CM.me]||0;
     return `<div class="cm${isReply?' reply':''}${mine?' mine':''}" data-cid="${c.id}">
-      <div class="cmh"><b>${esc(c.handle||'Anonymous reader')}</b>${c.editor?'<span class="ed">EDITOR</span>':''}<span>${ago(c.t)}</span>${heat(c)>=5?'<span class="heat">● Heated</span>':''}</div>
+      <div class="cmh"><b>${esc(c.handle||'Anonymous reader')}</b>${c.editor?'<span class="ed">EDITOR</span>':''}<span>${ago(c.t)}</span></div>
       <p class="cmt">${esc(c.text)}</p>
-      <div class="cma"><button class="yes" data-vote="1" aria-pressed="${my===1}">🤘 Hell yes ${Object.values(c.votes||{}).filter(v=>v>0).length||''}</button>
-        <button class="no" data-vote="-1" aria-pressed="${my===-1}">👎 Bullshit ${Object.values(c.votes||{}).filter(v=>v<0).length||''}</button>
+      <div class="cma"><button class="yes" data-vote="1" aria-pressed="${my===1}">Agree</button>
+        <button class="no" data-vote="-1" aria-pressed="${my===-1}">Disagree</button>
         ${isReply?'':`<button data-reply="${c.id}">↳ Reply</button>`}
         ${(mine||OWNER)?`<button class="del" data-del="${c.id}">Delete</button>`:''}</div>
     </div>${!isReply&&CM.reply===c.id?replyBox(c.id):''}`};
   const canPost=!!(DB&&CM.me);
-  return `<div class="ch2"><b>The argument<i>${L.length}</i></b>
+  return `<div class="ch2"><b>Comments</b>
       <div class="sortc" role="group" aria-label="Sort comments">${[['top','Top'],['hot','Hottest'],['new','Newest'],['old','Oldest']].map(([k,l])=>`<button data-csort="${k}" aria-pressed="${CM.sort===k}">${l}</button>`).join('')}</div></div>
     ${canPost?`<form class="compose" id="cmF" novalidate>
         <div class="row"><label class="sr" for="cmH">Your handle</label><input type="text" id="cmH" maxlength="40" placeholder="Your handle" value="${esc(hk())}" autocomplete="off"></div>
-        <label class="sr" for="cmT">Your comment</label><textarea id="cmT" maxlength="3000" placeholder="Say it. Back it up."></textarea>
+        <label class="sr" for="cmT">Your comment</label><textarea id="cmT" maxlength="3000" placeholder="Write a comment"></textarea>
         <div class="row"><button class="go" type="submit">Post comment</button><span id="cmMsg" class="note" aria-live="polite"></span></div>
-      </form>`:`<div class="cmjoin"><button type="button" class="go" data-join="comment">Post a comment</button>${CM.ready?'':'<span class="note">Loading comments…</span>'}</div>`}
+      </form>`:`<div class="cmjoin"><button type="button" class="go" data-join="comment">Sign in to comment</button>${CM.ready?'':'<span class="note">Loading comments…</span>'}</div>`}
     <p class="cmban">All hate speech, racism, antisemitism, degeneracy, harassment or cruelty of any kind results in an instant permanent ban.</p>
-    <div class="cl">${sorted.map(c=>one(c,false)+kids(c.id).map(k=>one(k,true)).join('')).join('')||'<div class="empty" style="padding:6px 0">No one has said anything yet. Start the fight.</div>'}</div>`;
+    <div class="cl">${sorted.map(c=>one(c,false)+kids(c.id).map(k=>one(k,true)).join('')).join('')||'<div class="empty" style="padding:6px 0">No comments yet.</div>'}</div>`;
 }
-function replyBox(id){return `<form class="rbox" data-rform="${id}" novalidate><label class="sr" for="rT">Your reply</label><textarea id="rT" maxlength="2000" placeholder="Fire back…" style="min-height:70px"></textarea><div class="row" style="display:flex;gap:8px"><button class="go" type="submit" style="padding:9px 14px">Reply</button><button type="button" class="nb" data-reply="">Cancel</button></div></form><p class="cmban">All hate speech, racism, antisemitism, degeneracy, harassment or cruelty of any kind results in an instant permanent ban.</p>`}
+function replyBox(id){return `<form class="rbox" data-rform="${id}" novalidate><label class="sr" for="rT">Your reply</label><textarea id="rT" maxlength="2000" placeholder="Write a reply" style="min-height:70px"></textarea><div class="row" style="display:flex;gap:8px"><button class="go" type="submit" style="padding:9px 14px">Reply</button><button type="button" class="nb" data-reply="">Cancel</button></div></form><p class="cmban">All hate speech, racism, antisemitism, degeneracy, harassment or cruelty of any kind results in an instant permanent ban.</p>`}
 function paintCmts(){const el=document.getElementById('cmts');if(!el)return;const keep=document.activeElement&&document.activeElement.id;const val=keep?document.activeElement.value:null;el.innerHTML=cmtsHTML(el.dataset.slug);if(keep&&val!=null){const n=document.getElementById(keep);if(n){n.value=val;n.focus()}}}
 function watchCmts(slug){
   if(CM.slug===slug&&CM.unsub)return;
@@ -3181,6 +3181,7 @@ go();addEventListener('DOMContentLoaded',go);setTimeout(go,1500)})();</script>
 <script>document.addEventListener("DOMContentLoaded",function(){requestAnimationFrame(function(){var c=document.getElementById("t27cloak");c&&c.remove()})})</script>
 
 <script src="xmas.js?v=20261216-parity1" defer></script><script src="/accounts/account.js?v=10" defer></script>
+<script src="/cmt27.js?v=1217" defer></script>
 <script src="/imx.js?v=6036095c" defer></script><style id="tiles-uniform">/* Side link boxes are one size on every site: short rectangles that fit the logos (owner's rule, Dec 14, 2026) */
 @layer tilefit{
 a.news-promo,a.np-revenue,a.np-book{box-sizing:border-box!important;aspect-ratio:auto!important;height:120px!important;min-height:0!important;max-height:120px!important;overflow:hidden!important}
@@ -3196,9 +3197,9 @@ a.np-book img{height:100%!important;width:auto!important;max-width:72px!importan
 <style id="noAdvTab">#nav .nb[data-go=advertise],#nav #nbAdv,#nav .nb[data-go=support]{display:none!important}</style>
 <script src="/radio-watch.js?v=1" defer></script><script defer src="/sleigh-bell.js?v=20261216a"></script>
 <script id="cw27cfg">window.CW27C={"tz": "America/New_York", "area": "City or town", "allAreas": "All cities and towns", "wide": "rhode island|statewide", "wideLabel": "Statewide", "stmt": "Police Statements", "news": true, "newsTitle": "Rhode Island News: Crime Watch", "cover": true, "dept": "POLICE", "home": "Rhode Island Hurricane"};</script>
-<script src="cw27.js?v=1217c"></script>
+<script src="cw27.js?v=1217d"></script>
 <script id="pol27cfg">window.POL27C={"home": "Rhode Island Hurricane", "tz": "America/New_York", "after": "news"};</script>
-<script src="pol27.js?v=1217b"></script>
+<script src="pol27.js?v=1217c"></script>
 <script id="ent27cfg">window.ENT27C={"tz": "America/New_York", "kw": true};</script>
 <script src="ent27.js?v=1217a"></script>
 </body>

@@ -27,7 +27,7 @@ function story(s){var st=s.statement;
     (s.body||[]).map(function(p){return '<p>'+E(p)+'</p>'}).join('')+
     (st&&st.quote?'<blockquote class="cw27-q">“'+E(st.quote)+'”<cite>'+E(st.who)+(st.url?' · <a href="'+E(st.url)+'" target="_blank" rel="noopener">'+E(st.source||'source')+'</a>':'')+'</cite></blockquote>':'')+
     '<p class="cw27-src">Sources: '+(s.sources||[]).map(function(x){return '<a href="'+E(x[1])+'" target="_blank" rel="noopener">'+E(x[0])+'</a>'}).join(' · ')+'</p>'+
-    ((s.follows&&s.follows.length&&D)?'<p class="cw27-src">Earlier coverage: '+s.follows.map(function(id){var e=D.stories.filter(function(x){return x.id===id})[0];return e?'<a href="#cw27" data-cw27-to="cw27-'+E(id)+'">'+E(e.headline)+' ('+E(fd(e.date))+')</a>':''}).filter(Boolean).join(' · ')+'</p>':'')+'</article>'}
+    ((s.follows&&s.follows.length&&D)?'<p class="cw27-src">Earlier coverage: '+s.follows.map(function(id){var e=D.stories.filter(function(x){return x.id===id})[0];return e?'<a href="#cw27" data-cw27-to="cw27-'+E(id)+'">'+E(e.headline)+' ('+E(fd(e.date))+')</a>':''}).filter(Boolean).join(' · ')+'</p>':'')+(window.CMT27?CMT27.block('cw-'+s.id):'')+'</article>'}
 function row(r){var inner=String(r.url||'').charAt(0)==='#';
   return '<a class="cw27-row" href="'+(inner?'#cw27':E(r.url))+'"'+(inner?' data-cw27-to="'+E(r.url.slice(1))+'"':' target="_blank" rel="noopener"')+'><span class="cw27-tag">'+E(r.tag||'Crime')+'</span><span><b>'+E(r.h)+'</b><small>'+E(fd(r.date))+(r.src?' · '+E(r.src):'')+(r.area?' · '+E(r.area):'')+'</small></span></a>'}
 function headRows(skipUrls){var seen={},out=[];
