@@ -1,0 +1,290 @@
+{
+ "asof": "2026-12-17",
+ "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
+ "stories": [
+  {
+   "id": "ri-pol-1209-cranston-gop-fine",
+   "date": "2026-12-09",
+   "kind": "Campaign finance",
+   "top": true,
+   "headline": "Board of Elections fines the Cranston GOP chairman $1,000 over undisclosed donors",
+   "body": [
+    "The Rhode Island Board of Elections voted 4-1 to approve a settlement requiring John Paul Colasante, chairman of the Cranston GOP and treasurer of its campaign finance account, to pay a $1,000 fine from his own money by Dec. 31, Rhode Island Current reported Dec. 9. A board audit found that no donor names, addresses or amounts were disclosed for $25,685 in contributions from Jan. 1, 2025, to March 31, 2026. Contributions over $200, which state law requires to be disclosed, totaled $14,730.21. Colasante has revised five quarterly reports to add the donor details.",
+    "Colasante called it a “serious mistake” and blamed Frank Ritz Jr., a Cranston city councilor elected committee treasurer in January 2025, for not submitting the information. Ritz denied responsibility. “I don't know what he's talking about,” he said. John Marion of Common Cause Rhode Island said, “Voters didn't have the information when they needed it.” Board member Louis DeSimone Jr. cast the no vote."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/node/441724"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-cranston-gop-fine.svg",
+    "alt": "Graphic: Board of Elections fines Cranston GOP chair, Settlement approved 4-1",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1110-nk-officer-charged",
+   "date": "2026-11-10",
+   "kind": "Officer charged",
+   "top": true,
+   "headline": "North Kingstown police officer charged with second-degree sexual assault",
+   "body": [
+    "Cyress Harrison, 27, a North Kingstown police officer, was charged with three counts of second-degree sexual assault after an investigation by the Rhode Island State Police, the Attorney General's Office announced Nov. 10, NBC 10 reported. The charges involve alleged offenses on or about Aug. 22 in North Kingstown.",
+    "Harrison was arraigned Nov. 10 in Washington County Superior Court, released on personal recognizance and was due back in court Dec. 1. He resigned from the department the same day after about 18 months on the force. North Kingstown Police Chief John Urban said, “The Department takes this matter extremely seriously.” Harrison is presumed innocent unless proven guilty in a court of law."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/north-kingstown-police-officer-charged-with-sexual-assault-second-degree-washington-county-court-state-police-attorney-general-november-10-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-nk-officer-charged.svg",
+    "alt": "Graphic: Officer charged in North Kingstown, Washington County Superior Court",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1216-council-chief-of-staff",
+   "date": "2026-12-16",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Providence City Council names Aaron Easter Gardner chief of staff",
+   "body": [
+    "The Providence City Council named Aaron Easter Gardner its chief of staff, the council announced Dec. 16. Easter Gardner has served as the council's deputy chief of staff and chief of policy since October 2023 and as acting chief of staff since October 2026. He previously worked under Mayor Jorge Elorza and Secretary of State Nellie Gorbea, at the Southern Poverty Law Center and on Barack Obama's presidential campaigns.",
+    "“It has been an honor and a pleasure working with Aaron over the course of this term,” Council President Rachel Miller said. Ward 6 Councilor Miguel Sanchez said, “Aaron is one of the smartest, most intuitive, and thoughtful people I've ever had the pleasure to work with.”"
+   ],
+   "sources": [
+    [
+     "Providence City Council",
+     "https://council.providenceri.gov/2026/12/16/providence-city-council-names-aaron-easter-gardner-chief-of-staff/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-council-chief-of-staff.svg",
+    "alt": "Graphic: New council chief of staff, Providence City Council",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1214-alpr-override-vote",
+   "date": "2026-12-14",
+   "kind": "City Council",
+   "council": true,
+   "follows": [
+    "ri-pol-1203-council-alpr-ban"
+   ],
+   "headline": "Providence council schedules an override vote on Smiley's veto of the license plate reader ban",
+   "body": [
+    "The Providence City Council scheduled a vote for Thursday, Dec. 17, at 6 p.m. on overriding Mayor Brett Smiley's veto of an ordinance banning automated license plate readers, including the city's Flock cameras, Rhode Island Current reported Dec. 14. An override needs 10 votes. The ordinance passed 10-4 on Nov. 19 and 9-3 on Dec. 3.",
+    "In his veto message, Smiley wrote, “A blanket ban would take that important tool away from our public safety staff,” and asked the council to “sustain this veto,” NBC 10 reported. “The override vote is not a certainty until it happens,” Smiley said, according to Rhode Island Current. Council President Rachel Miller said, “It's time for Providence to dump Flock.”",
+    "Mayor-elect David Morales has supported the ban. Smiley's term ends Jan. 4, and the city's Flock contract expires May 16, 2027."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/node/442406"
+    ],
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/providence-mayor-smiley-vetoes-city-councils-ordinance-to-ban-flock-cameras-valuable-tool-vote-veto-override-scheduled-december-11-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-alpr-override.svg",
+    "alt": "Graphic: Override vote on plate reader ban, Providence City Council",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1203-council-alpr-ban",
+   "date": "2026-12-03",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Providence City Council passes a license plate reader ban and advances right-on-red limits",
+   "body": [
+    "The Providence City Council voted Dec. 3 to ban automated license plate readers in the city, the council announced. Rhode Island Current reported the Dec. 3 vote was 9-3, after a 10-4 vote on Nov. 19.",
+    "The council also advanced a ban on right turns at red lights downtown starting March 1, 2027, and citywide starting Jan. 1, 2028, and a bid preference for local vendors. Both measures still need a second passage, according to the council."
+   ],
+   "sources": [
+    [
+     "Providence City Council",
+     "https://council.providenceri.gov/2026/12/03/providence-city-council-bans-alprs-looks-ahead-to-2027/"
+    ],
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/node/442406"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-council-alpr-ban.svg",
+    "alt": "Graphic: Plate reader ban passes council, Providence City Council",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1214-romano-chief-of-staff",
+   "date": "2026-12-14",
+   "kind": "Governor-elect",
+   "headline": "Governor-elect Helena Foulkes names Jon Romano chief of staff",
+   "body": [
+    "Governor-elect Helena Foulkes named Jon Romano her chief of staff, NBC 10 reported Dec. 14. Romano worked on her 2022 and 2026 campaigns and was a senior adviser to Gov. Gina Raimondo in 2017 and 2018. He is the son-in-law of Joe Paolino.",
+    "Foulkes will be inaugurated Jan. 5 at the State House."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-romano-chief-of-staff.svg",
+    "alt": "Graphic: Foulkes names chief of staff, Governor-elect transition",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1214-quasi-public-resignations",
+   "date": "2026-12-14",
+   "kind": "Governor-elect",
+   "headline": "Eleven of 12 quasi-public board chairs submit resignation letters to Foulkes",
+   "body": [
+    "Eleven of the 12 chairs of state quasi-public agencies that Governor-elect Helena Foulkes asked for resignation letters submitted them by her Dec. 7 deadline, Rhode Island Current reported Dec. 14. William Tsonos, chair of the Life Science Hub, was the only one who did not.",
+    "Foulkes made the request Nov. 23. Patrick Crowley of the Rhode Island Public Transit Authority was the first to submit his letter, on Dec. 1. Foulkes has called the Airport Corporation's executive pay package “indefensible,” according to Rhode Island Current."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/node/442265"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-quasi-public-letters.svg",
+    "alt": "Graphic: 11 of 12 chairs submit letters, Quasi-public agencies",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1211-inauguration-plans",
+   "date": "2026-12-11",
+   "kind": "Governor-elect",
+   "headline": "Foulkes plans public inauguration events; no word on a private gala",
+   "body": [
+    "Governor-elect Helena Foulkes will be sworn in at noon on Jan. 5 at the State House, followed by a Children's Inaugural Ball on Jan. 9 and an Arts Explorer Day in Westerly on Jan. 10, all open to the public at no cost, Rhode Island Current reported Dec. 11. Foulkes has not said whether a private gala is planned.",
+    "Rhode Island is one of 18 states with no donation limits or disclosure rules for inaugural committees, according to Rhode Island Current. Gov. Dan McKee's 2022 inaugural committee raised $240,000. Providence Mayor-elect David Morales will be sworn in Jan. 4."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/node/442123"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-inauguration.svg",
+    "alt": "Graphic: Inauguration plans, State House · Jan. 5, 2027",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  }
+ ],
+ "openStories": [
+  {
+   "id": "ri-providence-alpr-override",
+   "title": "Providence license plate reader ban and veto override",
+   "opened": "2026-12-03",
+   "storyIds": [
+    "ri-pol-1203-council-alpr-ban",
+    "ri-pol-1214-alpr-override-vote"
+   ],
+   "status": "open",
+   "watch": "Dec. 17 override vote count; Mayor-elect Morales's actions after Jan. 4; Flock contract (expires May 16, 2027); any lawsuit",
+   "next": "Override vote Dec. 17, 2026, 6 p.m.",
+   "sources": [
+    "https://www.newsfromthestates.com/node/442406",
+    "https://council.providenceri.gov/"
+   ]
+  },
+  {
+   "id": "ri-providence-right-on-red",
+   "title": "Providence right-on-red ban and local vendor preference",
+   "opened": "2026-12-03",
+   "storyIds": [
+    "ri-pol-1203-council-alpr-ban"
+   ],
+   "status": "open",
+   "watch": "Second passage votes; mayor's action",
+   "next": "Second passage",
+   "sources": [
+    "https://council.providenceri.gov/2026/12/03/providence-city-council-bans-alprs-looks-ahead-to-2027/"
+   ]
+  },
+  {
+   "id": "ri-nk-officer-case",
+   "title": "North Kingstown officer sexual assault case",
+   "opened": "2026-11-10",
+   "storyIds": [
+    "ri-pol-1110-nk-officer-charged"
+   ],
+   "status": "open",
+   "watch": "Court dates in Washington County Superior Court; Attorney General filings; plea or trial",
+   "next": "Hearing was set for Dec. 1, 2026; check the outcome and next date",
+   "sources": [
+    "https://turnto10.com/news/local/north-kingstown-police-officer-charged-with-sexual-assault-second-degree-washington-county-court-state-police-attorney-general-november-10-2026"
+   ]
+  },
+  {
+   "id": "ri-cranston-gop-fine",
+   "title": "Cranston GOP campaign finance settlement",
+   "opened": "2026-12-09",
+   "storyIds": [
+    "ri-pol-1209-cranston-gop-fine"
+   ],
+   "status": "open",
+   "watch": "Fine paid by Dec. 31; any further Board of Elections action involving the committee",
+   "next": "Payment deadline Dec. 31, 2026",
+   "sources": [
+    "https://www.newsfromthestates.com/node/441724",
+    "https://elections.ri.gov/"
+   ]
+  },
+  {
+   "id": "ri-quasi-public-resignations",
+   "title": "Quasi-public chairs' resignation letters",
+   "opened": "2026-12-14",
+   "storyIds": [
+    "ri-pol-1214-quasi-public-resignations"
+   ],
+   "status": "open",
+   "watch": "Which letters Foulkes accepts; Life Science Hub chair; Airport Corporation executive pay",
+   "next": "After the Jan. 5 inauguration",
+   "sources": [
+    "https://www.newsfromthestates.com/node/442265"
+   ]
+  },
+  {
+   "id": "ri-foulkes-transition",
+   "title": "Foulkes transition and inauguration",
+   "opened": "2026-12-11",
+   "storyIds": [
+    "ri-pol-1211-inauguration-plans",
+    "ri-pol-1214-romano-chief-of-staff"
+   ],
+   "status": "open",
+   "watch": "Cabinet and staff appointments; inaugural committee donors if disclosed; Jan. 5 swearing-in",
+   "next": "Inauguration Jan. 5, 2027",
+   "sources": [
+    "https://www.newsfromthestates.com/node/442123",
+    "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026"
+   ]
+  }
+ ]
+}
