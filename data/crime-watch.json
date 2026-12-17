@@ -21,7 +21,13 @@
    ],
    "follows": [
     "ri-1215-providence-bridge"
-   ]
+   ],
+   "video": {
+    "id": "iAH2-WLCgpI",
+    "outlet": "WPRI",
+    "title": "2 women assaulted in Providence",
+    "date": "2026-12-15"
+   }
   },
   {
    "id": "ri-1216-coventry-officer-dui",
@@ -40,7 +46,13 @@
      "https://turnto10.com/news/local/police-report-details-arrest-of-coventry-officer-facing-dui-charge"
     ]
    ],
-   "top": "official"
+   "top": "official",
+   "video": {
+    "id": "r_Sii9L9CYU",
+    "outlet": "WPRI",
+    "title": "Coventry police officer charged with DUI",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": "ri-1215-providence-bridge",
@@ -58,7 +70,13 @@
      "NBC 10 WJAR",
      "https://turnto10.com/news/local/providence-police-investigating-two-separate-assaults-near-pedestrian-bridge-one-woman-stabbed-one-woman-kicked-dec-15-26"
     ]
-   ]
+   ],
+   "video": {
+    "id": "iAH2-WLCgpI",
+    "outlet": "WPRI",
+    "title": "2 women assaulted in Providence",
+    "date": "2026-12-15"
+   }
   },
   {
    "id": "ri-1213-risp-pursuits",
@@ -116,7 +134,13 @@
      "NBC 10 WJAR",
      "https://turnto10.com/news/local/man-dead-after-police-involved-shooting-in-north-providence"
     ]
-   ]
+   ],
+   "video": {
+    "id": "zk0x6mLgMGo",
+    "outlet": "NBC 10 WJAR",
+    "title": "North Providence police shoot and kill man in confrontation at gas station",
+    "date": "2026-12-08"
+   }
   },
   {
    "id": "ri-1208-colfax-st",
@@ -140,7 +164,13 @@
      "Providence Police Department",
      "https://ppd.providenceri.gov/2026/12/08/providence-police-arrest-four-individuals-in-connection-with-november-shooting-on-colfax-street/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "DFeqZwCYa_4",
+    "outlet": "NBC 10 WJAR",
+    "title": "Providence police arrest 4 in connection with shots fired into residence",
+    "date": "2026-12-07"
+   }
   },
   {
    "id": "ri-1202-pawtucket-stabbing",
@@ -158,7 +188,13 @@
      "NBC 10 WJAR",
      "https://turnto10.com/newsletter-daily/suspect-in-pawtucket-stabbing-ordered-held-without-bail"
     ]
-   ]
+   ],
+   "video": {
+    "id": "MdBD04m5wic",
+    "outlet": "WPRI",
+    "title": "Man critically injured in Pawtucket stabbing",
+    "date": "2026-12-01"
+   }
   }
  ],
  "headlines": [],

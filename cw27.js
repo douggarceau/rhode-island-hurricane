@@ -19,7 +19,9 @@ function load(){if(D)return Promise.resolve(D);if(loading)return loading;
        stmts:(w.statements||[]).filter(function(s){return s.date<=td}).sort(function(x,y){return y.date.localeCompare(x.date)})};
     return D});
   return loading}
-function photo(s){var p=s.photo;
+/* no picture: a local news outlet's video of the same incident (story field "video", drawn by vid27.js), then the lights graphic */
+function photo(s){var p=s.photo;return s.video&&window.VID27&&VID27.ok(s.video)&&(!p||!p.src||!p.credit||p.graphic)?VID27.fig(s.video,'cw27-ph',pic(s)):pic(s)}
+function pic(s){var p=s.photo;
   if(!p||!p.src||!p.credit)p={src:'img/graphics/crime-watch-lights-'+String(s.dept||C.dept||'police').toLowerCase()+'.svg',alt:'Crime Watch graphic: a red and a blue police light above the letters '+(s.dept||C.dept||''),credit:C.home||'',graphic:true};
   return '<figure class="cw27-ph"><img src="'+E(p.src)+'" alt="'+E(p.alt||'')+'" loading="lazy"><figcaption>'+(p.graphic?'Graphic: ':'Photo: ')+E(p.credit)+(p.license?' · '+(p.license_url?'<a href="'+E(p.license_url)+'" target="_blank" rel="noopener">'+E(p.license)+'</a>':E(p.license)):'')+(p.page?' · <a href="'+E(p.page)+'" target="_blank" rel="noopener">source</a>':'')+'</figcaption></figure>'}
 function story(s){var st=s.statement;
