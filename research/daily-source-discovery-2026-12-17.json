@@ -1,0 +1,61 @@
+{
+  "run_date": "2026-12-17",
+  "edition": "Rhode Island Hurricane",
+  "rules_version": "2026-12-16.7",
+  "matrix": {
+    "categories_loaded": 68,
+    "starting_phrases_loaded": 572,
+    "geography": "Rhode Island statewide",
+    "no_sports": true
+  },
+  "roster": {
+    "starting_records": 65,
+    "new_distinct_individual_records": 3,
+    "existing_candidates_promoted": 2,
+    "total_records": 68,
+    "verified_individuals": 66,
+    "verified_collectives": 1,
+    "candidates": 1,
+    "target_individuals": 500
+  },
+  "priority_checks": [
+    {
+      "source": "94 HJY",
+      "status": "checked_first",
+      "result": "Current host lineup verified; one qualifying in-state future event was not found. Sports promotions excluded; January Metal Zone event is in New Bedford, Massachusetts and was not published to Rhode Island."
+    },
+    {
+      "source": "WHJJ",
+      "status": "checked",
+      "result": "No new locally attributable host record verified beyond existing roster."
+    },
+    {
+      "source": "WPRO",
+      "status": "checked",
+      "result": "Three additional local public professional hosts verified from official show pages."
+    },
+    {
+      "source": "WRIU and community radio",
+      "status": "checked_incrementally",
+      "result": "Existing program-guide roster retained; no duplicate additions."
+    },
+    {
+      "source": "Providence Journal",
+      "status": "secondary_discovery_only",
+      "result": "No original-source-backed item required publication in this pass."
+    }
+  ],
+  "editorial": {
+    "new_stories": 0,
+    "new_events": 0,
+    "speculative_leads_published": 0
+  },
+  "costs": {
+    "apify": false,
+    "incremental_expenditure_usd": 0
+  },
+  "limitations": [
+    "Only public professional pages and official schedules were used; no private social/account access.",
+    "The 500-individual target remains incomplete and ongoing."
+  ]
+}
