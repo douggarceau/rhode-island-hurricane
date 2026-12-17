@@ -53,8 +53,8 @@ if(C.jt){
     var off=[];D.stories.forEach(function(s){if(s.official)off.push({date:s.date,h:s.headline,html:row({to:'pol27-'+s.id,view:'politics',tag:s.office||'Town Hall',h:s.headline,date:s.date,src:s.kind})})});
     D.stmts.forEach(function(x){if(/jamestown (police|fire)/i.test((x.who||'')+' '+(x.headline||'')))off.push({date:x.date,h:x.headline,html:link({url:x.url,tag:/fire/i.test(x.who+' '+x.headline)?'Jamestown Fire':'Jamestown Police',h:x.headline,date:x.date,src:x.source})})});
     off.sort(function(a,b){return b.date.localeCompare(a.date)});
-    var pol=D.stories.filter(function(s){return !s.official}).slice(0,6);
-    var cw=D.cw.slice(0,4);
+    var pol=D.stories.filter(function(s){return !s.official}).slice(0,4);
+    var seen={};pol.forEach(function(s){seen[s.headline]=1});var cw=D.cw.filter(function(s){return !seen[s.headline]}).slice(0,3);
     return '<section class="pol27-jt" aria-label="Jamestown official announcements, politics and Crime Watch">'+
       '<div class="pol27-jtc"><h3 class="pol27-h">Official Announcements</h3>'+(off.length?off.slice(0,6).map(function(o){return o.html}).join(''):'<p class="pol27-empty">No official announcements listed.</p>')+'</div>'+
       '<div class="pol27-jtc"><h3 class="pol27-h">Politics</h3>'+pol.map(function(s){return row({to:'pol27-'+s.id,view:'politics',tag:s.kind||'Politics',h:s.headline,date:s.date})}).join('')+'</div>'+
@@ -62,8 +62,17 @@ if(C.jt){
       '</section>'};
   var wrap=function(name,view){var f=window[name];if(typeof f!=='function')return;var g=function(){var h=f.apply(this,arguments);if(!D){load().then(function(){try{if(STATE.view===view)render()}catch(e){}});return h}return block()+h};
     window[name]=g;try{if(name==='vCover')vCover=g;else if(name==='vStories')vStories=g}catch(e){}};
-  wrap('vCover','front');wrap('vStories','stories');
-  load().then(function(){try{if(STATE.view==='front'||STATE.view==='stories')render()}catch(e){}})}
+  wrap('vStories','stories');
+  /* The News view is redrawn by the theme after render, so place the block at its top when missing. */
+  /* Front page: the block goes above the theme's top-story hero. */
+  setInterval(function(){var v='';try{v=STATE.view}catch(e){}if(v!=='front'||!D)return;var m=document.getElementById('main27')||document.getElementById('coverSlot');if(!m)return;
+    var hero=document.getElementById('hero27');var have=m.querySelector('.pol27-jt');var want=hero&&hero.parentNode===m?hero:m.firstElementChild;
+    if(have&&have.nextElementSibling===want)return;if(have)have.remove();var d=document.createElement('div');d.innerHTML=block();var el=d.firstElementChild;if(!el)return;
+    if(want)m.insertBefore(el,want);else m.appendChild(el)},300);
+  setInterval(function(){var v='';try{v=STATE.view}catch(e){}if(v!=='stories'||!D)return;var w=document.getElementById('view');if(!w||w.querySelector('.pol27-jt'))return;
+    var n=w.querySelector('#news27')||w.firstElementChild;var d=document.createElement('div');d.innerHTML=block();var el=d.firstElementChild;if(!el)return;
+    if(n&&n.id==='news27'){var h=n.querySelector('h1,h2');if(h&&h.nextElementSibling&&h.nextElementSibling.classList.contains('cnt'))h=h.nextElementSibling;if(h)h.insertAdjacentElement('afterend',el);else n.insertBefore(el,n.firstChild)}else w.insertBefore(el,w.firstChild)},300);
+  load().then(function(){try{if(STATE.view==='stories')render()}catch(e){}})}
 var S=':root:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7)';
 var css=S+' #nav .pol27t{display:inline-flex!important;align-items:center}'+
  '.pol27-story{padding:0 0 18px;margin:0 0 18px;border-bottom:1px solid rgba(127,127,127,.25)}.pol27-story h3{font:700 22px/1.25 var(--display,Georgia,serif);margin:4px 0 10px}.pol27-story p{margin:0 0 10px;line-height:1.55}'+
@@ -72,6 +81,7 @@ var css=S+' #nav .pol27t{display:inline-flex!important;align-items:center}'+
  '.pol27-src{font-size:12px;opacity:.85}.pol27-src a{text-decoration:underline}.pol27-empty{opacity:.7;font-style:italic}'+
  '.pol27-jt{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 22px;margin:0 0 18px}.pol27-h{font:700 13px/1.2 var(--lb,system-ui,sans-serif);letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;padding-bottom:6px;border-bottom:1px solid rgba(127,127,127,.35)}'+
  '.pol27-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(127,127,127,.2);padding:8px 2px;color:inherit;font:inherit;cursor:pointer;text-decoration:none}.pol27-row b{display:block;font-weight:600}.pol27-row small{display:block;opacity:.7;font-size:12px;margin-top:2px}'+
+ '@media (max-width:600px){.pol27-row{grid-template-columns:minmax(0,1fr);gap:4px;padding:7px 2px}.pol27-row .pol27-tag{justify-self:start}.pol27-jt{gap:10px}}'+
  '.pol27-tag{font:700 10px/1 var(--lb,system-ui,sans-serif);letter-spacing:.1em;text-transform:uppercase;padding:4px 6px;border:1px solid rgba(127,127,127,.5);border-radius:3px;white-space:nowrap}';
 var st=document.createElement('style');st.id='pol27css';st.textContent=css;(document.head||document.documentElement).appendChild(st);
 window.POL27={load:load,tab:tab,order:order};
