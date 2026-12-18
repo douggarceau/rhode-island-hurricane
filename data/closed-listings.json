@@ -6864,6 +6864,124 @@
      "https://jobs.lever.co/jumpcloud/72907d16-2d4b-4daa-a8db-77439ec7fb92"
     ]
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "CarGurus Early Careers",
+    "Data Analytics Engineer Intern",
+    "1",
+    "AI software / engineering",
+    "Boston, Massachusetts, United States",
+    1,
+    "Hybrid",
+    "Internship",
+    "$30—$30 USD",
+    "Early-career designation in employer title",
+    "",
+    "2026-09-30T16:55:13-04:00",
+    "https://job-boards.greenhouse.io/ecjobb/jobs/8231510",
+    "Student enrollment / degree timing mentioned",
+    "Internship"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Mistral AI",
+    "Senior Engineering Manager, IaaS ",
+    "5",
+    "AI software / engineering",
+    "Paris; Amsterdam; Munich; London; Berlin",
+    2,
+    "Remote",
+    "Role posting",
+    "",
+    "Leadership title; editorial level mapping",
+    "",
+    "2026-11-06T17:30:03.468+00:00",
+    "https://jobs.ashbyhq.com/mistral.ai/f0bd537c-75e3-4c03-b617-d9a0db168b07/application",
+    "",
+    "FullTime"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Scale AI",
+    "Software Engineer, Public Sector - New Grad",
+    "1",
+    "AI software / engineering",
+    "San Francisco, CA",
+    3,
+    "Not published",
+    "Role posting",
+    "$124,000—$162,000 USD",
+    "Early-career designation in employer title",
+    "",
+    "2026-09-23T13:55:35-04:00",
+    "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Scale AI",
+    "Software Engineering Intern (Summer 2027) ",
+    "1",
+    "AI software / engineering",
+    "San Francisco, CA",
+    3,
+    "Not published",
+    "Internship",
+    "",
+    "Early-career designation in employer title",
+    "",
+    "2026-09-04T12:00:19-04:00",
+    "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+    "",
+    "Internship"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Coinbase",
+    "Software Engineer- Money Movement ",
+    4,
+    "2+ years of software engineering experience",
+    "Software, IT & quality assurance",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "",
+    "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946",
+    0,
+    "Not published / not normalized",
+    [
+     "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946"
+    ]
+   ]
   }
  ]
 }

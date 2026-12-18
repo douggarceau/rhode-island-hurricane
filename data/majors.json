@@ -774,9 +774,9 @@
   "excluded_listings": 5
  },
  "listing_check": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "removed": 0,
-  "unverified": 0,
+  "unverified": 2,
   "held": false
  }
 }
