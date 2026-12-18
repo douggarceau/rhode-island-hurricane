@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17T07:24:00-05:00",
+ "asof": "2026-12-18T07:30:00-05:00",
  "items": [
   {
    "h": "Passion Pit announces March date at Providence's Strand",
@@ -27,53 +27,6 @@
    "story": "nat-artificial-andrew-garfield-openai-film-christmas-day-2026-12-15",
    "town": "National",
    "date": "2026-12-15",
-   "rank": 3
-  },
-  {
-   "h": "Billy Gilman Brings Home for the Holidays to Cranston's Park Theatre on Dec. 18",
-   "sum": "The 7:30 PM show is at the Historic Park Theatre and Event Center, 848 Park Ave, with tickets listed at $92.86.",
-   "outlet": "Visit Rhode Island",
-   "url": "https://www.visitrhodeisland.com/event/billy-gilman%3a-home-for-the-holidays-cranston/112824/",
-   "town": "Cranston",
-   "date": "2026-12-10",
-   "rank": 4
-  },
-  {
-   "h": "John Cafferty and the Beaver Brown Band Play the Stadium Theatre on Jan. 29",
-   "sum": "The 8:00 PM show in Woonsocket is listed at $28 to $43.",
-   "outlet": "Visit Rhode Island",
-   "url": "https://www.visitrhodeisland.com/event/john-cafferty-and-the-beaver-brown-band/112839/",
-   "town": "Woonsocket",
-   "date": "2026-12-10",
-   "rank": 4
-  },
-  {
-   "h": "Collective Soul Plays Bally's Twin River Event Center on March 26",
-   "sum": "The 8:00 PM show in Lincoln is listed at $106.88.",
-   "outlet": "Visit Rhode Island",
-   "url": "https://www.visitrhodeisland.com/event/collective-soul-lincoln/112836/",
-   "town": "Lincoln",
-   "date": "2026-12-10",
-   "rank": 4
-  },
-  {
-   "h": "Brad Bird's Ray Gunn reaches Netflix on December 18",
-   "sum": "The animated detective film, voiced by Sam Rockwell and Scarlett Johansson, moves from a limited theatrical run to streaming next week.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
-   "story": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
-   "town": "National",
-   "date": "2026-12-12",
-   "rank": 3
-  },
-  {
-   "h": "Avengers: Doomsday opens December 18 with record tracking",
-   "sum": "Robert Downey Jr. returns as Doctor Doom in the Russo brothers' film, which trackers project could open above $270 million.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=nat-avengers-doomsday-opens-dec-18-2026-12-13",
-   "story": "nat-avengers-doomsday-opens-dec-18-2026-12-13",
-   "town": "National",
-   "date": "2026-12-13",
    "rank": 3
   },
   {
@@ -209,26 +162,6 @@
    "rank": 4
   },
   {
-   "h": "Eileen Ivers and Universal Roots Set for Newport's Jane Pickens Theater on March 14",
-   "sum": "The Grammy-winning fiddler and original Riverdance soloist plays the Jane Pickens Theater & Event Center the weekend of St.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=eileen-ivers-universal-roots-jane-pickens-newport-march-14-2027",
-   "story": "eileen-ivers-universal-roots-jane-pickens-newport-march-14-2027",
-   "town": "",
-   "date": "2026-12-10",
-   "rank": 10
-  },
-  {
-   "h": "Rhode Island Today and Tonight: Canadian Brass, Hell's Kitchen, Irish Christmas",
-   "sum": "Thursday listings in Newport, Providence, Cranston and Coventry, with times from each venue's listing.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=today-and-tonight-2026-12-17",
-   "story": "today-and-tonight-2026-12-17",
-   "town": "Statewide",
-   "date": "2026-12-17",
-   "rank": 1
-  },
-  {
    "h": "Death Becomes Her Comes to PPAC for Seven Performances in January",
    "sum": "The Tony-winning musical comedy plays Providence from Jan. 26 to 31, 2027, with matinees on the final weekend.",
    "outlet": "Providence Performing Arts Center",
@@ -238,24 +171,6 @@
    "rank": 6
   },
   {
-   "h": "Canadian Brass Plays the Jane Pickens Theater Tonight",
-   "sum": "The 7:30 PM holiday concert, Wonderful Time of the Year, is listed for Thursday, Dec. 17 in Newport.",
-   "outlet": "Jane Pickens Theater",
-   "url": "https://spectaclelive.com/venue/jane-pickens-film-event-center/",
-   "town": "Newport",
-   "date": "2026-12-17",
-   "rank": 4
-  },
-  {
-   "h": "Irish Christmas in America Plays the Historic Park Theatre Tonight",
-   "sum": "The 7:00 PM show in Cranston is listed for Thursday, Dec. 17 at the Park Theatre.",
-   "outlet": "The Historic Park Theatre",
-   "url": "https://theparkri.com/venue/the-historic-park-theatre-event-center/",
-   "town": "Cranston",
-   "date": "2026-12-17",
-   "rank": 5
-  },
-  {
    "h": "Shelby Head's Between Fracture and Wonder Closes at AS220 This Weekend",
    "sum": "The 27-foot wall installation of mixed-media works at the Aborn Gallery is on view through Saturday, Dec. 19 in Providence.",
    "outlet": "Visit Rhode Island",
@@ -263,6 +178,16 @@
    "town": "Providence",
    "date": "2026-12-17",
    "rank": 8
+  },
+  {
+   "h": "Rhode Island Today and Tonight: The Nutcracker, Hell's Kitchen and Billy Gilman",
+   "sum": "Holiday light shows, a ballet, a Broadway tour and a Cranston holiday concert are on the calendar tonight.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-18",
+   "story": "today-and-tonight-2026-12-18",
+   "town": "Statewide",
+   "date": "2026-12-18",
+   "rank": 1
   }
  ]
 }
