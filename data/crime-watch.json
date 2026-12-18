@@ -1,7 +1,55 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1218-central-falls-bar",
+   "date": "2026-12-18",
+   "kind": "Homicide",
+   "area": "Central Falls",
+   "dept": "POLICE",
+   "headline": "Man held after fatal stabbing inside Central Falls bar",
+   "body": [
+    "Central Falls police opened a homicide investigation after a man was stabbed to death inside Hacker's Pub on Pine Street shortly before closing time on Thursday night, NBC 10 News reported on Dec. 18. The man was taken to Rhode Island Hospital, where he died. Police said patrons stepped in and held the man accused of the stabbing until officers arrived.",
+    "Police said in a statement that “two adult males who were known to one another became involved in a verbal altercation.” “During the incident, one male stabbed the other multiple times,” the statement said. The man taken into custody was being held pending arraignment in Providence District Court on charges related to the homicide, police said. Police did not release the names of either man."
+   ],
+   "sources": [
+    [
+     "NBC 10 News",
+     "https://turnto10.com/news/local/man-held-fatal-stabbing-central-falls-bar-homicide-investigation-rhode-island-december-18-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-1217-gilmore-st",
+   "date": "2026-12-17",
+   "kind": "Stabbing",
+   "area": "Providence",
+   "dept": "PPD",
+   "headline": "Man stabbed several times during argument at Providence home",
+   "body": [
+    "A 32-year-old man was stabbed several times at a home on Gilmore Street in Providence just before 5 a.m. on Dec. 17, NBC 10 News reported. Police said the man was at home with his girlfriend when her former boyfriend arrived and an argument followed. He was taken to a hospital, where he was in stable condition.",
+    "No arrest had been reported by Thursday afternoon, and police said the stabbing remained under investigation. Police did not release the names of anyone involved."
+   ],
+   "sources": [
+    [
+     "NBC 10 News",
+     "https://turnto10.com/news/local/man-stabbed-multiple-times-during-argument-gilmore-street-providence-rhode-island-december-17-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-ppd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters PPD",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1216-providence-bridge-charges",
    "date": "2026-12-16",
@@ -200,6 +248,15 @@
  "headlines": [],
  "statements": [
   {
+   "date": "2026-12-18",
+   "area": "Central Falls",
+   "headline": "Central Falls police open homicide investigation after stabbing at Hacker's Pub",
+   "url": "https://turnto10.com/news/local/man-held-fatal-stabbing-central-falls-bar-homicide-investigation-rhode-island-december-18-2026",
+   "who": "Central Falls Police Department",
+   "source": "NBC 10 News",
+   "quote": "During the incident, one male stabbed the other multiple times."
+  },
+  {
    "date": "2026-12-13",
    "area": "Statewide",
    "headline": "State Police announce three arrests by Scituate Barracks troopers",
@@ -355,6 +412,44 @@
    "next": "",
    "sources": [
     "https://turnto10.com/news/local/police-report-details-arrest-of-coventry-officer-facing-dui-charge"
+   ]
+  },
+  {
+   "id": "ri-central-falls-bar-homicide",
+   "title": "Fatal stabbing at Hacker's Pub in Central Falls (Dec. 17)",
+   "area": "Central Falls",
+   "opened": "2026-12-18",
+   "storyIds": [
+    "ri-1218-central-falls-bar"
+   ],
+   "status": "open: man held pending arraignment in Providence District Court",
+   "watch": [
+    "arrest and charges",
+    "arraignment",
+    "police statements"
+   ],
+   "next": "Arraignment",
+   "sources": [
+    "https://turnto10.com/news/local/man-held-fatal-stabbing-central-falls-bar-homicide-investigation-rhode-island-december-18-2026"
+   ]
+  },
+  {
+   "id": "ri-gilmore-st-stabbing",
+   "title": "Gilmore Street stabbing in Providence (Dec. 17)",
+   "area": "Providence",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "ri-1217-gilmore-st"
+   ],
+   "status": "open: no arrest reported",
+   "watch": [
+    "arrest and charges",
+    "arraignment",
+    "police statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/man-stabbed-multiple-times-during-argument-gilmore-street-providence-rhode-island-december-17-2026"
    ]
   }
  ]
