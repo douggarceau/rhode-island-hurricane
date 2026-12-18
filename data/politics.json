@@ -1,7 +1,59 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1217-alpr-ban-law",
+   "date": "2026-12-17",
+   "kind": "City Council",
+   "council": true,
+   "follows": [
+    "ri-pol-1214-alpr-override-vote",
+    "ri-pol-1203-council-alpr-ban"
+   ],
+   "headline": "Providence City Council overrides Smiley's veto, making its license plate reader ban law",
+   "body": [
+    "Ten Providence city councilors voted at a special meeting Dec. 17 to override Mayor Brett Smiley's veto of an ordinance banning automated license plate readers, including Flock cameras, the council announced. The council said Providence becomes the largest city in New England to ban the technology. The council first passed the ban Dec. 3, and Smiley vetoed it Dec. 11. The council's release did not list how each member voted.",
+    "“I'm grateful that ten councilors voted to say, ‘enough is enough,’ to tech companies,” Council President Rachel Miller said. “It's time for Providence officials to keep our promise to our residents to protect their information from dangerous misuse.” The council also gave second passage that night to a ban on right turns on red, downtown starting March 1, 2027, and citywide starting Jan. 1, 2028, with a warning first and a $50 fine after that, and to a local vendor preference in city purchasing. The council reconvenes Jan. 7, after the new council is inaugurated Jan. 4."
+   ],
+   "sources": [
+    [
+     "Providence City Council",
+     "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-alpr-ban-law.svg",
+    "alt": "Graphic: Council overrides plate reader veto, Providence City Council, special meeting Dec. 17, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1216-rivera-foulkes",
+   "date": "2026-12-16",
+   "kind": "Governor-elect",
+   "follows": [
+    "ri-pol-1214-romano-chief-of-staff"
+   ],
+   "headline": "Central Falls Mayor Maria Rivera to join the Foulkes administration, setting up a special election",
+   "body": [
+    "Central Falls Mayor Maria Rivera will leave office Jan. 4 to become deputy chief of public engagement in Gov.-elect Helena Foulkes' administration, Rhode Island Current reported Dec. 16. The Foulkes transition team put the job's salary at $172,676; Rivera's salary as mayor is $82,000. Rivera announced the move in a video on Facebook. “I never imagined I'd be having this conversation with you today,” she said.",
+    "A special election must be held within 50 days of Rivera's departure to fill the rest of her four-year term, which ends in 2028, Rhode Island Current reported. The incoming City Council president, who has not yet been chosen, will serve as acting mayor until then. Foulkes said in a statement, “Mayor Rivera is a leader I deeply respect and admire.” Foulkes takes office Jan. 5."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-rivera-foulkes.svg",
+    "alt": "Graphic: Rivera joins Foulkes administration, Central Falls special election",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1209-cranston-gop-fine",
    "date": "2026-12-09",
@@ -251,14 +303,16 @@
    "opened": "2026-12-03",
    "storyIds": [
     "ri-pol-1203-council-alpr-ban",
-    "ri-pol-1214-alpr-override-vote"
+    "ri-pol-1214-alpr-override-vote",
+    "ri-pol-1217-alpr-ban-law"
    ],
    "status": "open",
-   "watch": "Dec. 17 override vote count; Mayor-elect Morales's actions after Jan. 4; Flock contract (expires May 16, 2027); any lawsuit",
-   "next": "Override vote Dec. 17, 2026, 6 p.m.",
+   "watch": "Implementation of the ban; Mayor-elect Morales's actions after Jan. 4; Flock contract (expires May 16, 2027); any lawsuit",
+   "next": "Veto overridden Dec. 17, 2026; ban becomes law. Watch implementation and the Flock contract.",
    "sources": [
     "https://www.newsfromthestates.com/node/442406",
-    "https://council.providenceri.gov/"
+    "https://council.providenceri.gov/",
+    "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/"
    ]
   },
   {
@@ -266,13 +320,15 @@
    "title": "Providence right-on-red ban and local vendor preference",
    "opened": "2026-12-03",
    "storyIds": [
-    "ri-pol-1203-council-alpr-ban"
+    "ri-pol-1203-council-alpr-ban",
+    "ri-pol-1217-alpr-ban-law"
    ],
    "status": "open",
    "watch": "Second passage votes; mayor's action",
-   "next": "Second passage",
+   "next": "Second passage Dec. 17, 2026. Downtown ban starts March 1, 2027; citywide Jan. 1, 2028. Watch the mayor's action.",
    "sources": [
-    "https://council.providenceri.gov/2026/12/03/providence-city-council-bans-alprs-looks-ahead-to-2027/"
+    "https://council.providenceri.gov/2026/12/03/providence-city-council-bans-alprs-looks-ahead-to-2027/",
+    "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/"
    ]
   },
   {
@@ -325,7 +381,8 @@
    "storyIds": [
     "ri-pol-1211-inauguration-plans",
     "ri-pol-1214-romano-chief-of-staff",
-    "ri-pol-1215-ocean-deputy"
+    "ri-pol-1215-ocean-deputy",
+    "ri-pol-1216-rivera-foulkes"
    ],
    "status": "open",
    "watch": "Cabinet and staff appointments, including education commissioner, budget director, chief digital officer and labor director; inaugural committee donors if disclosed; Jan. 5 swearing-in",
@@ -333,7 +390,8 @@
    "sources": [
     "https://www.newsfromthestates.com/node/442123",
     "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026",
-    "https://rhodeislandcurrent.com/2026/12/15/gov-elect-foulkes-names-chief-of-staff-deputy-as-first-hires-of-her-administration/"
+    "https://rhodeislandcurrent.com/2026/12/15/gov-elect-foulkes-names-chief-of-staff-deputy-as-first-hires-of-her-administration/",
+    "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election"
    ]
   },
   {
@@ -349,6 +407,20 @@
    "sources": [
     "https://www.newsfromthestates.com/node/442597",
     "https://ethics.ri.gov/about-commission/meetings"
+   ]
+  },
+  {
+   "id": "ri-central-falls-special-election",
+   "title": "Central Falls mayoral vacancy and special election",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "ri-pol-1216-rivera-foulkes"
+   ],
+   "status": "open",
+   "watch": "Council president selection (acting mayor); special election date; candidates",
+   "next": "Rivera leaves office Jan. 4, 2027; special election within 50 days",
+   "sources": [
+    "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election"
    ]
   }
  ]
