@@ -1,7 +1,34 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-19",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1219-central-falls-charge",
+   "date": "2026-12-19",
+   "kind": "Homicide",
+   "area": "Central Falls",
+   "dept": "POLICE",
+   "headline": "Central Falls man charged with first-degree murder in fatal stabbing at Hacker's Pub",
+   "body": [
+    "Central Falls police have charged a 33-year-old Central Falls man with first-degree murder in the fatal stabbing of a 31-year-old Pawtucket man inside Hacker's Pub, NBC 10 News reported Dec. 19. Edmilson Maniche is also charged with possession of a knife during the commission of a crime.",
+    "Maniche was arraigned before a bail commissioner on the evening of Dec. 18 and ordered held at the Adult Correctional Institutions pending arraignment in Sixth District Court on Monday, police said. Police have said the two men knew each other and that the stabbing followed an argument shortly before the bar closed. The man was taken to Rhode Island Hospital, where he died, and bystanders held the suspect until officers arrived, according to the report."
+   ],
+   "sources": [
+    [
+     "NBC 10 News, Dec. 19, 2026",
+     "https://turnto10.com/news/local/central-falls-man-held-after-fatal-stabbing-at-bar"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   },
+   "follows": [
+    "ri-1218-central-falls-bar"
+   ]
+  },
   {
    "id": "ri-1218-central-falls-bar",
    "date": "2026-12-18",
@@ -420,17 +447,19 @@
    "area": "Central Falls",
    "opened": "2026-12-18",
    "storyIds": [
-    "ri-1218-central-falls-bar"
+    "ri-1218-central-falls-bar",
+    "ri-1219-central-falls-charge"
    ],
-   "status": "open: man held pending arraignment in Providence District Court",
+   "status": "open: charged with first-degree murder; held at the ACI",
    "watch": [
     "arrest and charges",
     "arraignment",
     "police statements"
    ],
-   "next": "Arraignment",
+   "next": "2026-12-21 arraignment, Sixth District Court",
    "sources": [
-    "https://turnto10.com/news/local/man-held-fatal-stabbing-central-falls-bar-homicide-investigation-rhode-island-december-18-2026"
+    "https://turnto10.com/news/local/man-held-fatal-stabbing-central-falls-bar-homicide-investigation-rhode-island-december-18-2026",
+    "https://turnto10.com/news/local/central-falls-man-held-after-fatal-stabbing-at-bar"
    ]
   },
   {
