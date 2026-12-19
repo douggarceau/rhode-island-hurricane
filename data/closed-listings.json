@@ -6982,6 +6982,84 @@
      "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946"
     ]
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Labelbox",
+    "Forward Deployed Engineering Manager",
+    "5",
+    "Applied AI / customer solutions",
+    "San Francisco Bay Area",
+    3,
+    "Not published",
+    "Role posting",
+    "$190,000—$250,000 USD",
+    "Leadership title; editorial level mapping",
+    "",
+    "2026-06-08T15:50:19-04:00",
+    "https://job-boards.greenhouse.io/labelbox/jobs/5158989007",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Ashby: no longer on the board",
+   "item": [
+    "Runpod",
+    "Technical Support Engineer (L1)",
+    4,
+    "2 years experience stated",
+    "Customer service & technical support",
+    "Remote - USA",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "Full time",
+    "$55,000 - $73,300 (period: see posting)",
+    "Degree mentioned; required/preferred distinction is in source",
+    "https://jobs.ashbyhq.com/runpod/f9f9e6f1-4203-4ea9-a9b4-4a108e684372",
+    0,
+    "Not published / not normalized",
+    [
+     "https://jobs.ashbyhq.com/runpod/f9f9e6f1-4203-4ea9-a9b4-4a108e684372"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "INFUSE",
+    "Proofreader (Remote, Contract)",
+    4,
+    "1+ year experience stated",
+    "Writing, marketing & design",
+    "North Macedonia; Ukraine; Armenia; Azerbaijan; Estonia; Georgia; Latvia; Lithuania; Moldova; Kazakhstan; Kyrgyzstan; Tajikistan; Turkmenistan; Uzbekistan; Alban",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Assessment / qualification screening mentioned",
+    "https://job-boards.greenhouse.io/infuse/jobs/4746061005",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/infuse/jobs/4746061005",
+     "https://job-boards.greenhouse.io/infuse/jobs/4746020005",
+     "https://job-boards.greenhouse.io/infuse/jobs/4746036005",
+     "https://job-boards.greenhouse.io/infuse/jobs/4746037005"
+    ]
+   ]
   }
  ]
 }
