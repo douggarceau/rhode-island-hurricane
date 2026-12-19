@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "hub": "rhode-island",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-19",
   "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 66,
+  "verified_source_individuals": 69,
   "verified_source_collectives": 1,
   "candidates": 1,
   "records": [
@@ -799,7 +799,9 @@
       ],
       "evidence": "Official station co-host profile; local recurring show.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "whjy-94-1-fm-jenn-94-hjy",
@@ -815,7 +817,9 @@
       ],
       "evidence": "Official station co-host profile; local recurring show.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "whjy-94-1-fm-scarpetti",
@@ -831,7 +835,9 @@
       ],
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "whjy-94-1-fm-kevin-mulhern",
@@ -847,7 +853,9 @@
       ],
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wwkx-106-3-the-wolf-will-gilbert",
@@ -911,7 +919,9 @@
       ],
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-tara-granahan",
@@ -927,7 +937,9 @@
       ],
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-matt-allen",
@@ -943,7 +955,9 @@
       ],
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-dan-yorke",
@@ -959,7 +973,9 @@
       ],
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-bill-haberman",
@@ -975,7 +991,9 @@
       ],
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wnri-1380-am-99-9-fm-jeff-gamache",
@@ -1024,7 +1042,8 @@
       "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
       "verified_at": "2026-12-17",
       "status": "verified_source",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "whjy-94-1-fm-steph",
@@ -1041,7 +1060,8 @@
       "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
       "verified_at": "2026-12-17",
       "status": "verified_source",
-      "last_checked_at": "2026-12-17"
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-tony-dejesus",
@@ -1056,8 +1076,9 @@
       ],
       "evidence": "Official WPRO show page and current schedule identify Tony DeJesus as host of Big Blue Bug.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-17",
-      "status": "verified_source"
+      "last_checked_at": "2026-12-19",
+      "status": "verified_source",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-paul-zangari",
@@ -1072,8 +1093,9 @@
       ],
       "evidence": "Official WPRO show page identifies Paul Zangari as a longtime Rhode Island broadcaster and Drive-thru Radio co-host.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-17",
-      "status": "verified_source"
+      "last_checked_at": "2026-12-19",
+      "status": "verified_source",
+      "last_check_state": "official_schedule_or_profile_rechecked"
     },
     {
       "canonical_id": "wpro-john-zangari",
@@ -1088,7 +1110,66 @@
       ],
       "evidence": "Official WPRO show page identifies John Zangari as a Drive-thru Radio co-host.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-17",
+      "last_checked_at": "2026-12-19",
+      "status": "verified_source",
+      "last_check_state": "official_schedule_or_profile_rechecked"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-kat-vance",
+      "public_professional_name": "Kat Vance",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented 94 HJY program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/featured/kat-whjy/",
+        "https://94hjy.iheart.com/schedule/saturday/",
+        "https://94hjy.iheart.com/schedule/sunday/"
+      ],
+      "evidence": "Official 94 HJY profile and current weekend schedules identify Kat Vance as an on-air personality serving the Providence station.",
+      "verified_at": "2026-12-19",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "verified_primary_current_schedule",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-rob-anthony",
+      "public_professional_name": "Rob Anthony",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented 94 HJY program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/featured/rob-anthony/",
+        "https://94hjy.iheart.com/schedule/sunday/"
+      ],
+      "evidence": "Official 94 HJY profile and current Sunday schedule identify Rob Anthony as an on-air personality serving the Providence station.",
+      "verified_at": "2026-12-19",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "verified_primary_current_schedule",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "whjy-94-1-fm-ryan-ocallahan",
+      "public_professional_name": "Ryan O'Callahan",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Rhode Island — documented 94 HJY program affiliation; no residential claim",
+      "station": "WHJY 94.1 FM",
+      "public_source_urls": [
+        "https://94hjy.iheart.com/schedule/saturday/",
+        "https://94hjy.iheart.com/schedule/sunday/"
+      ],
+      "evidence": "Current official 94 HJY weekend schedules identify Ryan O'Callahan in multiple on-air shifts; no residential claim or national-syndication claim is made.",
+      "verified_at": "2026-12-19",
+      "last_checked_at": "2026-12-19",
+      "last_check_state": "verified_primary_current_schedule",
       "status": "verified_source"
     }
   ],
