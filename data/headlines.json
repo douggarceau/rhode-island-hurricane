@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18T07:30:00-05:00",
+ "asof": "2026-12-19T07:30:00-05:00",
  "items": [
   {
    "h": "Passion Pit announces March date at Providence's Strand",
@@ -37,8 +37,7 @@
    "story": "ballet-ri-nutcracker-vets-2026",
    "town": "",
    "date": "2026-12-16",
-   "rank": 2,
-   "box": true
+   "rank": 2
   },
   {
    "h": "Alicia Keys' Hell's Kitchen Runs at PPAC Through Dec. 20",
@@ -49,7 +48,8 @@
    "town": "",
    "date": "2026-12-17",
    "rank": 2,
-   "lead": true
+   "lead": true,
+   "box": true
   },
   {
    "h": "Bon Jovi, Poison and Beatles Tributes Open 2027 at Woonsocket's Stadium Theatre",
@@ -122,46 +122,6 @@
    "rank": 6
   },
   {
-   "h": "The Met in Pawtucket Sets Holiday Run, Black Sabbath Tribute for New Year's Eve",
-   "sum": "The Pawtucket club lists the Blaster Holiday Show, two Blackbeard's events, The Wicked on Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=the-met-pawtucket-holiday-new-years-eve-wicked-sabbath-tribute-2026",
-   "story": "the-met-pawtucket-holiday-new-years-eve-wicked-sabbath-tribute-2026",
-   "town": "",
-   "date": "2026-12-11",
-   "rank": 8
-  },
-  {
-   "h": "newportFILM Brings Back Wild Solstice Shorts and Live Music in Newport, Dec. 20",
-   "sum": "Four documentary shorts and a Son Jarocho set by Xocoyotzin Moraza fill the second edition of the solstice program at the Jane Pickens Theater.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=newportfilm-wild-solstice-jane-pickens-newport-dec-20-2026",
-   "story": "newportfilm-wild-solstice-jane-pickens-newport-dec-20-2026",
-   "town": "",
-   "date": "2026-12-11",
-   "rank": 10
-  },
-  {
-   "h": "Providence Art Club's Little Pictures Show Enters Final Two Weeks",
-   "sum": "More than 800 small works by over 140 New England artists, each priced at $350 or less, are on sale on Thomas Street through Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=providence-art-club-little-pictures-show-122nd-year-dec-23-2026",
-   "story": "providence-art-club-little-pictures-show-122nd-year-dec-23-2026",
-   "town": "",
-   "date": "2026-12-11",
-   "rank": 10
-  },
-  {
-   "h": "Rhode Island Weekend Guide, Dec. 18–20: The Nutcracker, The Met and Newport Films",
-   "sum": "Holiday theater in four towns, two nights of local bands at The Met in Pawtucket and a full holiday film and concert schedule at Newport's Jane Pickens Theater.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=ri-weekend-guide-nutcracker-met-pawtucket-wild-solstice-dec-18-20-2026",
-   "story": "ri-weekend-guide-nutcracker-met-pawtucket-wild-solstice-dec-18-20-2026",
-   "town": "",
-   "date": "2026-12-11",
-   "rank": 4
-  },
-  {
    "h": "Death Becomes Her Comes to PPAC for Seven Performances in January",
    "sum": "The Tony-winning musical comedy plays Providence from Jan. 26 to 31, 2027, with matinees on the final weekend.",
    "outlet": "Providence Performing Arts Center",
@@ -180,13 +140,13 @@
    "rank": 8
   },
   {
-   "h": "Rhode Island Today and Tonight: The Nutcracker, Hell's Kitchen and Billy Gilman",
-   "sum": "Holiday light shows, a ballet, a Broadway tour and a Cranston holiday concert are on the calendar tonight.",
+   "h": "Rhode Island Today and Tonight: Hell's Kitchen, The Nutcracker and Christmas Pops",
+   "sum": "Saturday's afternoon and evening arts picks across the state, with times from each venue's listing.",
    "outlet": "Rhode Island Hurricane",
-   "url": "?story=today-and-tonight-2026-12-18",
-   "story": "today-and-tonight-2026-12-18",
+   "url": "?story=today-and-tonight-2026-12-19",
+   "story": "today-and-tonight-2026-12-19",
    "town": "Statewide",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "rank": 1
   }
  ]
