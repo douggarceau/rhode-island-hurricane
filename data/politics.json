@@ -1,7 +1,29 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-19",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1218-senate-ig-pardons",
+   "date": "2026-12-18",
+   "kind": "General Assembly",
+   "headline": "Senate to return before the 2027 session to consider the first inspector general and two pardons",
+   "body": [
+    "Senate President Valarie Lawson announced Dec. 18 that the Senate Committee on Judiciary will hold a hearing at 3 p.m. on Dec. 29 on the nomination of David T. Harper as Rhode Island's first inspector general and on clemency requests for two men, Rhode Island Current reported. If the nomination and the pardons advance, the full Senate will meet in a special session at 3 p.m. on Jan. 4, the day before Gov.-elect Helena Buonanno Foulkes is inaugurated. Gov. Dan McKee announced the pardons Dec. 11.",
+    "The two men are Cambodian refugees who face deportation and who pleaded no contest to charges in the 1990s, the outlet reported. Advocates had asked for a hearing date no later than mid-January. “Both men are still at imminent risk for deportation,” Jenni Nguyen, a deportation defense organizer with the Providence Youth Student Movement, told reporters at a Dec. 16 rally in Providence. Sen. Sam Bell, a Providence Democrat, called the scheduling “historic.”"
+   ],
+   "sources": [
+    [
+     "Rhode Island Current",
+     "https://rhodeislandcurrent.com/2026/12/18/ri-senate-will-be-back-before-2027-session-begins-to-consider-pardons-ig-confirmation/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-senate-ig-pardons.svg",
+    "alt": "Graphic: Senate returns for IG and pardons, Judiciary hearing Dec. 29, announced Dec. 18, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1217-alpr-ban-law",
    "date": "2026-12-17",
@@ -421,6 +443,20 @@
    "next": "Rivera leaves office Jan. 4, 2027; special election within 50 days",
    "sources": [
     "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election"
+   ]
+  },
+  {
+   "id": "ri-senate-ig-pardons",
+   "title": "Inspector general nomination and McKee pardons in the Senate",
+   "opened": "2026-12-18",
+   "storyIds": [
+    "ri-pol-1218-senate-ig-pardons"
+   ],
+   "status": "open",
+   "watch": "Judiciary Committee hearing and votes; Senate special session; confirmation of the inspector general; action on the two pardons",
+   "next": "Judiciary hearing Dec. 29, 2026, 3 p.m.; possible special session Jan. 4, 2027, 3 p.m.",
+   "sources": [
+    "https://rhodeislandcurrent.com/2026/12/18/ri-senate-will-be-back-before-2027-session-begins-to-consider-pardons-ig-confirmation/"
    ]
   }
  ]
