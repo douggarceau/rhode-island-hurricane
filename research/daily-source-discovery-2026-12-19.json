@@ -1,0 +1,100 @@
+{
+  "run_date": "2026-12-19",
+  "hub": "rhode-island",
+  "timezone": "America/New_York",
+  "canonical_rules": {
+    "repository": "douggarceau/islandnewsmedia",
+    "path": "research/local-source-discovery.json",
+    "blob_sha": "144b88f978e3ddf746fc9c7099e7ea6336e1fa7d",
+    "version": "2026-12-16.7",
+    "local_copy_match": true,
+    "categories_loaded": 68,
+    "starting_phrases_loaded": 572
+  },
+  "execution": {
+    "paid_scraping": false,
+    "apify": false,
+    "private_accounts": false,
+    "geography": "Rhode Island statewide",
+    "sports_excluded": true,
+    "rotation_note": "Applied the full matrix as the governing taxonomy; this incremental pass concentrated searches on radio personalities, station calendars, local rock/concert leads and undercovered public-source combinations rather than issuing all 572 phrases individually."
+  },
+  "priority_sources_checked": [
+    {
+      "priority": 1,
+      "name": "94 HJY official schedule",
+      "url": "https://94hjy.iheart.com/schedule/",
+      "state": "verified_current"
+    },
+    {
+      "priority": 1,
+      "name": "94 HJY official event calendar",
+      "url": "https://94hjy.iheart.com/calendar/",
+      "state": "checked_no_qualifying_new_in_state_event"
+    },
+    {
+      "priority": 2,
+      "name": "WHJJ",
+      "url": "https://www.iheart.com/live/newsradio-920-whjj-3223/",
+      "state": "official schedule/details not retrievable in this pass"
+    },
+    {
+      "priority": 3,
+      "name": "WPRO official shows",
+      "url": "https://www.997wpro.com/shows/",
+      "state": "checked_no_new_distinct_local_host"
+    },
+    {
+      "priority": 4,
+      "name": "WRIU program guide",
+      "url": "https://wriu.org/program-guide/",
+      "state": "checked_incremental_no_safe_new_identity"
+    },
+    {
+      "priority": 5,
+      "name": "The Providence Journal",
+      "url": "https://www.providencejournal.com/",
+      "state": "robots/paywall access blocked; no bypass attempted"
+    }
+  ],
+  "new_verified": {
+    "individuals": [
+      "Kat Vance",
+      "Rob Anthony",
+      "Ryan O'Callahan"
+    ],
+    "collectives": [],
+    "candidates": []
+  },
+  "roster_after": {
+    "verified_individuals": 69,
+    "verified_collectives": 1,
+    "candidates": 1,
+    "total_records": 71,
+    "target_individuals": 500,
+    "individual_shortfall": 431
+  },
+  "exclusions": [
+    {
+      "item": "Metal Zone Presents: Purchase Street Records Holiday Party",
+      "reason": "Official 94 HJY listing places the Jan. 10, 2027 event in New Bedford, Massachusetts; outside Rhode Island statewide publishing scope."
+    },
+    {
+      "item": "John Clay Wolfe and Dee Snider programs",
+      "reason": "National/syndicated programs; excluded from local-person counts."
+    }
+  ],
+  "publishing": {
+    "calendar_events_added": 0,
+    "stories_added": 0,
+    "category_links_added": 3,
+    "events_updated": 0,
+    "events_cancelled": 0,
+    "deduplicated_existing": 0
+  },
+  "unresolved": [
+    "Jim Polito remains a candidate because a current Rhode Island-local WHJJ role could not be confirmed from a reachable official schedule in this pass.",
+    "The Providence Journal could not be checked beyond public search visibility because robots/paywall controls blocked access.",
+    "No genuine new in-state event or source-backed news item qualified for publication."
+  ]
+}
