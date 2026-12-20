@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19T07:30:00-05:00",
+ "asof": "2026-12-20T07:30:00-05:00",
  "items": [
   {
    "h": "Passion Pit announces March date at Providence's Strand",
@@ -24,7 +24,6 @@
    "sum": "Luca Guadagnino directs the drama about the five days in 2023 when Sam Altman was fired and rehired. Neon is releasing it in select theaters.",
    "outlet": "Rhode Island Hurricane",
    "url": "?story=nat-artificial-andrew-garfield-openai-film-christmas-day-2026-12-15",
-   "story": "nat-artificial-andrew-garfield-openai-film-christmas-day-2026-12-15",
    "town": "National",
    "date": "2026-12-15",
    "rank": 3
@@ -112,16 +111,6 @@
    "rank": 9
   },
   {
-   "h": "Jane Pickens Theater Pairs Holiday Films With Live Music in Newport, Dec. 12–23",
-   "sum": "The Touro Street theater's Holidays at the JPT series runs 13 screenings and concerts over 12 days, from Canadian Brass to a rock set before Christmas Vacation.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=jane-pickens-holidays-at-the-jpt-films-live-music-newport-dec-12-23-2026",
-   "story": "jane-pickens-holidays-at-the-jpt-films-live-music-newport-dec-12-23-2026",
-   "town": "",
-   "date": "2026-12-12",
-   "rank": 6
-  },
-  {
    "h": "Death Becomes Her Comes to PPAC for Seven Performances in January",
    "sum": "The Tony-winning musical comedy plays Providence from Jan. 26 to 31, 2027, with matinees on the final weekend.",
    "outlet": "Providence Performing Arts Center",
@@ -140,13 +129,13 @@
    "rank": 8
   },
   {
-   "h": "Rhode Island Today and Tonight: Hell's Kitchen, The Nutcracker and Christmas Pops",
-   "sum": "Saturday's afternoon and evening arts picks across the state, with times from each venue's listing.",
+   "h": "Rhode Island Today and Tonight: Hell's Kitchen, A Christmas Carol and Christmas Pops",
+   "sum": "Sunday's Hell's Kitchen final day, Christmas Carol in three towns and Christmas Pops in Westerly.",
    "outlet": "Rhode Island Hurricane",
    "url": "?story=today-and-tonight-2026-12-19",
-   "story": "today-and-tonight-2026-12-19",
+   "story": "today-and-tonight-2026-12-20",
    "town": "Statewide",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "rank": 1
   },
   {
