@@ -1,7 +1,37 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1218-foulkes-cabinet",
+   "date": "2026-12-18",
+   "kind": "Governor-elect",
+   "follows": [
+    "ri-pol-1215-ocean-deputy",
+    "ri-pol-1214-romano-chief-of-staff"
+   ],
+   "headline": "Foulkes names Michael Kadish energy commissioner and keeps Terry Gray at DEM",
+   "body": [
+    "Gov.-elect Helena Buonanno Foulkes named Michael Kadish to lead the state Office of Energy Resources and asked Department of Environmental Management Director Terry Gray to stay on, Rhode Island Current reported Dec. 18. Kadish is co-founder and executive director of the Ocean State Climate Alliance and previously worked at the Federal Energy Regulatory Commission. He replaces acting commissioner Christopher Kearns, who has held the post since July 2022 and will remain deputy director. The energy office has 21 employees and a $76 million annual budget. Gray has led DEM, with 439 employees and a $164 million budget, since 2021.",
+    "The outlet reported that Kadish and Gray are the second and third of 22 cabinet hires, after Nora Crowley was named director of the Department of Labor and Training on Dec. 17, and that Senate confirmation of agency directors has not been scheduled. Foulkes takes office Jan. 5. “Michael and Terry bring deep experience in energy and the environment,” Foulkes said. On Dec. 21, The Boston Globe reported that Foulkes named former rival Ken Block chief digital officer, Courtney Hawkins director of administration and Rebecca Webber director of the Office of Management and Budget."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current via News From The States",
+     "https://www.newsfromthestates.com/article/foulkes-names-new-state-energy-commissioner-while-keeping-dem-director-place"
+    ],
+    [
+     "The Boston Globe",
+     "https://www.bostonglobe.com/2026/12/21/metro/foulkes-names-former-rival-ken-block-chief-digital-officer-ri/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-foulkes-cabinet.svg",
+    "alt": "Graphic: Foulkes fills first cabinet posts, energy, DEM, and Labor and Training, reported Dec. 18, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1218-senate-ig-pardons",
    "date": "2026-12-18",
@@ -330,11 +360,12 @@
    ],
    "status": "open",
    "watch": "Implementation of the ban; Mayor-elect Morales's actions after Jan. 4; Flock contract (expires May 16, 2027); any lawsuit",
-   "next": "Veto overridden Dec. 17, 2026; ban becomes law. Watch implementation and the Flock contract.",
+   "next": "Veto overridden Dec. 17, 2026. The Boston Globe reported Dec. 18 that Providence shut down Flock camera use after the override. Watch implementation, Mayor-elect Morales after Jan. 4, the Flock contract and any lawsuit.",
    "sources": [
     "https://www.newsfromthestates.com/node/442406",
     "https://council.providenceri.gov/",
-    "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/"
+    "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/",
+    "https://www.bostonglobe.com/2026/12/18/metro/flock-cameras-providence-city-council-veto-override-ri/"
    ]
   },
   {
@@ -404,16 +435,19 @@
     "ri-pol-1211-inauguration-plans",
     "ri-pol-1214-romano-chief-of-staff",
     "ri-pol-1215-ocean-deputy",
-    "ri-pol-1216-rivera-foulkes"
+    "ri-pol-1216-rivera-foulkes",
+    "ri-pol-1218-foulkes-cabinet"
    ],
    "status": "open",
    "watch": "Cabinet and staff appointments, including education commissioner, budget director, chief digital officer and labor director; inaugural committee donors if disclosed; Jan. 5 swearing-in",
-   "next": "Inauguration Jan. 5, 2027",
+   "next": "Cabinet hires so far: Crowley (Labor and Training), Kadish (Energy Resources), Gray kept at DEM; Globe reports Block (chief digital officer), Hawkins (Administration), Webber (OMB). Senate confirmation not scheduled. Inauguration Jan. 5, 2027.",
    "sources": [
     "https://www.newsfromthestates.com/node/442123",
     "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026",
     "https://rhodeislandcurrent.com/2026/12/15/gov-elect-foulkes-names-chief-of-staff-deputy-as-first-hires-of-her-administration/",
-    "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election"
+    "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election",
+    "https://www.newsfromthestates.com/article/foulkes-names-new-state-energy-commissioner-while-keeping-dem-director-place",
+    "https://www.bostonglobe.com/2026/12/21/metro/foulkes-names-former-rival-ken-block-chief-digital-officer-ri/"
    ]
   },
   {
