@@ -1,7 +1,39 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1221-central-falls-arraignment",
+   "date": "2026-12-21",
+   "kind": "Homicide",
+   "area": "Central Falls",
+   "dept": "POLICE",
+   "headline": "Man charged with murder in Central Falls bar stabbing held without bail; judge orders competency evaluation",
+   "body": [
+    "A judge on Monday ordered Edmilson Maniche, 33, held without bail on a first-degree murder charge in the fatal stabbing of a 31-year-old man at Hacker's Pub in Central Falls, WPRI and NBC 10 News reported. Maniche, who is also charged with possession of a knife during the commission of a crime, did not enter a plea at the Dec. 21 arraignment. The judge ordered a competency evaluation, according to WPRI.",
+    "A prosecutor told the court that the two men had been friends. “At some point in time, an argument started between the two who were friends beforehand,” the prosecutor said, according to NBC 10. The state alleges that Maniche then took out a small knife and stabbed the man twice. Neither report gave a date for the next hearing. Maniche is presumed innocent."
+   ],
+   "sources": [
+    [
+     "WPRI via Yahoo News, Dec. 21, 2026",
+     "https://www.yahoo.com/news/us/articles/central-falls-murder-suspect-due-135529159.html"
+    ],
+    [
+     "NBC 10 News, Dec. 21, 2026",
+     "https://coastalabc.com/news/local/man-accused-of-fatal-stabbing-at-central-falls-bar-to-face-a-judge"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   },
+   "follows": [
+    "ri-1219-central-falls-charge",
+    "ri-1218-central-falls-bar"
+   ]
+  },
   {
    "id": "ri-1219-central-falls-charge",
    "date": "2026-12-19",
@@ -275,6 +307,15 @@
  "headlines": [],
  "statements": [
   {
+   "date": "2026-12-21",
+   "area": "Central Falls",
+   "headline": "Prosecutor describes argument before Central Falls bar stabbing",
+   "url": "https://coastalabc.com/news/local/man-accused-of-fatal-stabbing-at-central-falls-bar-to-face-a-judge",
+   "who": "State prosecutor, in court",
+   "source": "NBC 10 News",
+   "quote": "At some point in time, an argument started between the two who were friends beforehand."
+  },
+  {
    "date": "2026-12-18",
    "area": "Central Falls",
    "headline": "Central Falls police open homicide investigation after stabbing at Hacker's Pub",
@@ -448,18 +489,22 @@
    "opened": "2026-12-18",
    "storyIds": [
     "ri-1218-central-falls-bar",
-    "ri-1219-central-falls-charge"
+    "ri-1219-central-falls-charge",
+    "ri-1221-central-falls-arraignment"
    ],
-   "status": "open: charged with first-degree murder; held at the ACI",
+   "status": "open: charged with first-degree murder; held without bail; no plea entered; competency evaluation ordered Dec. 21",
    "watch": [
-    "arrest and charges",
-    "arraignment",
-    "police statements"
+    "competency evaluation result",
+    "plea",
+    "indictment",
+    "court dates"
    ],
-   "next": "2026-12-21 arraignment, Sixth District Court",
+   "next": "Result of competency evaluation; next court date not reported",
    "sources": [
     "https://turnto10.com/news/local/man-held-fatal-stabbing-central-falls-bar-homicide-investigation-rhode-island-december-18-2026",
-    "https://turnto10.com/news/local/central-falls-man-held-after-fatal-stabbing-at-bar"
+    "https://turnto10.com/news/local/central-falls-man-held-after-fatal-stabbing-at-bar",
+    "https://www.yahoo.com/news/us/articles/central-falls-murder-suspect-due-135529159.html",
+    "https://coastalabc.com/news/local/man-accused-of-fatal-stabbing-at-central-falls-bar-to-face-a-judge"
    ]
   },
   {
