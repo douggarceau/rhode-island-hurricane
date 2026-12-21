@@ -1,6 +1,18 @@
 {
- "asof": "2026-12-20T07:30:00-05:00",
+ "asof": "2026-12-21T07:30:00-05:00",
  "items": [
+  {
+   "h": "Rhode Island Today and Tonight: Newport Lights and a Holiday Concert",
+   "sum": "Listings for Monday, December 21, 2026, from venue and organizer calendars.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-21",
+   "story": "today-and-tonight-2026-12-21",
+   "lead": true,
+   "box": true,
+   "town": "Statewide",
+   "date": "2026-12-21",
+   "rank": 1
+  },
   {
    "h": "Passion Pit announces March date at Providence's Strand",
    "sum": "The Strand has added a March 27, 2027 show to its calendar, with doors at 7 p.m. and the concert at 8 p.m. All ages are admitted.",
@@ -37,18 +49,6 @@
    "town": "",
    "date": "2026-12-16",
    "rank": 2
-  },
-  {
-   "h": "Alicia Keys' Hell's Kitchen Runs at PPAC Through Dec. 20",
-   "sum": "The Broadway musical built on Alicia Keys' hits and new songs plays eight shows at PPAC, Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=hells-kitchen-alicia-keys-ppac-dec-15-20-2026",
-   "story": "hells-kitchen-alicia-keys-ppac-dec-15-20-2026",
-   "town": "",
-   "date": "2026-12-17",
-   "rank": 2,
-   "lead": true,
-   "box": true
   },
   {
    "h": "Bon Jovi, Poison and Beatles Tributes Open 2027 at Woonsocket's Stadium Theatre",
@@ -101,16 +101,6 @@
    "rank": 8
   },
   {
-   "h": "Imago Gallery's \"Radiant Winter\" Exhibition Enters Final Week in Warren",
-   "sum": "The Imago Foundation for the Arts group show of paintings, sculpture, jewelry, prints and photography closes Sunday, Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=imago-gallery-radiant-winter-warren-final-week-dec-20-2026",
-   "story": "imago-gallery-radiant-winter-warren-final-week-dec-20-2026",
-   "town": "",
-   "date": "2026-12-13",
-   "rank": 9
-  },
-  {
    "h": "Death Becomes Her Comes to PPAC for Seven Performances in January",
    "sum": "The Tony-winning musical comedy plays Providence from Jan. 26 to 31, 2027, with matinees on the final weekend.",
    "outlet": "Providence Performing Arts Center",
@@ -127,16 +117,6 @@
    "town": "Providence",
    "date": "2026-12-17",
    "rank": 8
-  },
-  {
-   "h": "Rhode Island Today and Tonight: Hell's Kitchen, A Christmas Carol and Christmas Pops",
-   "sum": "Sunday's Hell's Kitchen final day, Christmas Carol in three towns and Christmas Pops in Westerly.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=today-and-tonight-2026-12-19",
-   "story": "today-and-tonight-2026-12-20",
-   "town": "Statewide",
-   "date": "2026-12-20",
-   "rank": 1
   },
   {
    "h": "Avengers: Doomsday and Dune: Part Three Open on the Same Weekend",
