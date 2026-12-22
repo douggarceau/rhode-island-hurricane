@@ -1,7 +1,38 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1221-council-perez",
+   "date": "2026-12-21",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Providence City Council thanks retiring Police Chief Oscar Perez for 32 years of service",
+   "body": [
+    "The Providence City Council issued a statement Dec. 21 on the retirement of Police Chief Col. Oscar L. Perez Jr., thanking him “for his 32 years as a model public servant with the Providence Police Department.” The council credited Perez with reducing crime, removing several hundred illegal firearms from city streets and opening the department's Real Time Crime Center. The statement said “the City Council can affirm he not only succeeded in his goal but also earned the city's enduring gratitude.”",
+    "Perez announced in November that he would retire in January, NBC 10 reported. Mayor-elect David Morales, who takes office in January, has said his administration will “conduct a thorough search for the next chief and keep community members informed along the way,” GoLocalProv reported. No successor has been named."
+   ],
+   "sources": [
+    [
+     "Providence City Council",
+     "https://council.providenceri.gov/2026/12/21/providence-city-council-statement-on-the-retirement-of-police-chief-colonel-oscar-l-perez-jr/"
+    ],
+    [
+     "NBC 10",
+     "https://turnto10.com/news/local/providence-police-chief-oscar-perez-will-retire-in-january-nov-17-2026"
+    ],
+    [
+     "GoLocalProv",
+     "https://www.golocalprov.com/news/perez-out-as-providence-police-chief-cf-chief-roberson-leading-candidate"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-perez-retirement.svg",
+    "alt": "Graphic: Council thanks Chief Perez, Providence City Council, statement Dec. 21, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1218-foulkes-cabinet",
    "date": "2026-12-18",
