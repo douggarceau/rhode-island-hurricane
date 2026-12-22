@@ -50,6 +50,10 @@ window.CITY={
   [
    "47842",
    "Listen: Warwick Public Safety"
+  ],
+  [
+   "43728",
+   "Listen: Marine and Coast Guard"
   ]
  ],
  "radioAll": "https://www.broadcastify.com/listen/stid/44/publicsafety",
