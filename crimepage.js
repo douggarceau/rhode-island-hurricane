@@ -47,10 +47,11 @@ function cwxPaint(){const q=id=>document.getElementById(id);if(!CWX||!q('cwxStor
   q('cwxHoods').innerHTML=CWTOWNS.filter(h=>!want||h===want).map(h=>{const L=rows.filter(r=>inT(r,h)).sort((a,b)=>b.date.localeCompare(a.date));return `<details class="cwx-hood"${want?' open':''}><summary>${esc(h)}</summary>${L.length?L.map(cwxRow).join(''):'<p class="empty">No crime reports are listed.</p>'}</details>`}).join('')}
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='cwxHood')cwxPaint()});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-cwx-to]');if(!a)return;e.preventDefault();e.stopPropagation();const t=document.getElementById(a.dataset.cwxTo);if(t&&t.querySelector('details'))t.querySelector('details').open=true;if(t)t.scrollIntoView({behavior:'smooth',block:'start'})},true);
-function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();if(window.CRMAP_RI&&CRMAP_RI.mount)CRMAP_RI.mount()},0);try{cwSiren()}catch(_){}
+function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();pvlLoad();if(window.CRMAP_RI&&CRMAP_RI.mount)CRMAP_RI.mount()},0);try{cwSiren()}catch(_){}
   return `<div class="crw" id="cw27">
   <div class="cwx-top"><h2 class="room">Crime Watch</h2><a class="cwx-home" href="/">Front Page</a></div>
   <p class="cw27-presume cwx-presume">All arrested people are innocent until proven guilty in a court of law.</p>
+  <section class="cwx-sec" aria-labelledby="pvlH"><h3 id="pvlH">Providence Police Log</h3><p id="pvlNote" style="margin:0 0 8px">The city's police log, newest first. It is not a live 911 feed.</p><div id="pvlList"><p class="empty">Loading the police log.</p></div><button type="button" id="pvlMore" hidden>Show More</button></section>
   <div id="crmapHost"></div>
   <section class="cwx-sec cwx-first" aria-labelledby="cwxS"><h3 id="cwxS">Crime Stories</h3><div id="cwxStories"><p class="empty">Loading…</p></div></section>
   <details class="cwx-sec cwx-fold"><summary>More Crime Headlines</summary><div id="cwxNews"></div></details>
@@ -67,6 +68,18 @@ function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();if(win
   <section class="box" style="--c:#fff"><div class="bh"><b>Statewide headlines</b></div><div id="cwNews"></div></section></details>
   <details class="cwx-sec cwx-fold"><summary>Photo Credits</summary><div class="cwx-cred">${window.CRPH?CRPH.credits():''}</div></details>
   </div>`}
+/* the Providence police log, written out at the top (owner, Dec 22, 2026: "i am still not seeing the providence 911 or police log feed") */
+let PVL=null,PVN=15,PVB=0;
+const pvCap=t=>String(t||'').toLowerCase().replace(/(^|[\s\/(\-])([a-z])/g,(m,a,b)=>a+b.toUpperCase());
+function pvlPaint(){const L=document.getElementById('pvlList');if(!L||!PVL)return;const more=document.getElementById('pvlMore');
+  if(!PVL.length){L.innerHTML='<p class="empty">The city file is not answering. <a href="https://data.providenceri.gov/d/rz3y-pz8v" target="_blank" rel="noopener">Open the city\'s police log</a></p>';more.hidden=true;return}
+  L.innerHTML=PVL.slice(0,PVN).map(r=>{const d=new Date(r.t.slice(0,19)+'Z'),when=d.toLocaleString('en-US',{timeZone:'UTC',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+    return '<p style="margin:0;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.16)"><b style="display:block">'+esc(r.k.join(', '))+'</b><span>'+esc(pvCap(r.loc)||'Location not listed')+' \u00b7 '+esc(when)+'</span></p>'}).join('');more.hidden=PVN>=PVL.length}
+async function pvlLoad(){if(PVL&&PVL.length&&Date.now()-PVB<6e5)return pvlPaint();
+  try{const rows=await fetch('https://data.providenceri.gov/resource/rz3y-pz8v.json?$select=case_number,location,arrest_date,offense_desc&$order=arrest_date%20DESC&$limit=600').then(r=>{if(!r.ok)throw 0;return r.json()});
+    const M=new Map();rows.forEach(a=>{if(!a.arrest_date)return;const id=a.case_number||a.arrest_date+a.location;let r=M.get(id);if(!r){r={t:a.arrest_date,loc:a.location,k:[]};M.set(id,r)}const k=pvCap(a.offense_desc)||'Police record';if(!r.k.includes(k))r.k.push(k)});
+    PVL=[...M.values()];PVB=Date.now()}catch(_){PVL=PVL||[]}pvlPaint()}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='pvlMore'){PVN+=25;pvlPaint()}});
 window.vCrime=view;try{vCrime=view}catch(_){}
 /* the top strip and masthead are off this page, as in Seattle. press.css sets them in a cascade layer, so only an inline rule wins */
 const chrome=()=>{const on=!!document.getElementById('cw27');document.querySelectorAll('.nd-cap,.nd-top,header.mast,#nav,.clsbar').forEach(e=>{if(on){if(e.dataset.cwoff!=='1'){e.dataset.cwoff='1';e.style.setProperty('display','none','important')}}else if(e.dataset.cwoff==='1'){delete e.dataset.cwoff;e.style.removeProperty('display')}})};
