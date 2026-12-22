@@ -93,7 +93,7 @@ function paint(){if(!root)return;townOptions();if(playing)return;const pvd=!S.to
  const q=S.q?S.q.split(/\s+/):[],reps=REPORTS.filter(r=>(!S.town||r.towns.includes(S.town))&&q.every(w=>(r.h+' '+r.towns.join(' ')).toLowerCase().includes(w)));
  const log=shown.slice(0,300).map(rowHTML).join(''),top_=reps.map(reportHTML).join('');
  const none=S.town&&!pvd?`<p class="empty">No crime reports are listed for ${E(S.town)}.</p>`:`<p class="empty">${lastOk?'No records match here.':failed?'The city file is not answering. Trying again.':'Loading the police log.'}</p>`;
- const L=$('.lc-list'),top=L.scrollTop;L.innerHTML=(top_+log)||none;L.scrollTop=top;draw(shown)}
+ const L=$('.lc-list'),top=L.scrollTop;L.innerHTML=(S.town==='Providence'?log+top_:top_+log)||none;L.scrollTop=top;draw(shown)}
 const FC=f=>({type:'FeatureCollection',features:f}),pt=(c,p)=>({type:'Feature',geometry:{type:'Point',coordinates:c},properties:p||{}});
 const age=t=>Math.min(24,Math.max(0,(Date.now()-t)/HOUR/7));
 function draw(L,at){if(!ready)return;map.getSource('c').setData(FC(L.filter(r=>r.x!=null).slice(0,1500).reverse().map(r=>pt([r.x,r.y],{id:r.id,v:r.g==='v'?1:0,h:at?Math.min(24,Math.max(0,(at-r.t)/HOUR/3)):age(r.t)}))))}
@@ -186,6 +186,7 @@ function shell(){const d=document.createElement('section');d.id='livecalls';d.se
  <div class="lc-scan" role="group" aria-labelledby="lcScan"><b id="lcScan">Police Scanner</b>${SCAN.map(x=>`<a href="https://www.broadcastify.com/listen/feed/${x[0]}" target="lc-scan-${x[0]}" data-scan>${x[1]}</a>`).join('')}<a href="https://www.broadcastify.com/listen/stid/44/publicsafety" target="_blank" rel="noopener">More Rhode Island channels</a><span>Opens the Broadcastify player in a small window; press play there. Encrypted police channels cannot be heard.</span></div>
  <div class="lc-tabs" role="group" aria-label="Crime Watch tools">${TABS.slice(0,2).map(t=>`<button type="button" aria-pressed="${t[0]==='live'}" data-tab="${t[0]}">${t[1]}</button>`).join('')}<select data-more aria-label="More tools"><option value="">More Tools</option>${TABS.slice(2).map(t=>`<option value="${t[0]}">${t[1]}</option>`).join('')}</select></div>
  <div class="lc-pane" id="lcp-live"><div class="lc-bar"><input type="search" data-f="q" placeholder="Search street or crime" aria-label="Search the police log by street or crime" autocomplete="off"><select data-f="town" aria-label="City or town"><option value="">All cities and towns</option></select><select data-f="type" aria-label="Type of record">${opt(TYPES,S.type)}</select></div>
+ <p class="lc-links lc-pvd"><button type="button" data-a="pvd">Providence Police Log</button></p>
  <p class="lc-msg" role="status" hidden></p>
  <div class="lc-main"><output class="lc-clock" hidden></output><div class="lc-map" aria-label="Map of Rhode Island cities and towns, with Providence police cases"><p class="empty">Loading the map.</p></div><div class="lc-list" tabindex="0" aria-label="Crime reports and police cases, newest first"></div></div>
  <p class="lc-key"><span><i class="kv"></i>Violent crime</span><span><i class="kt"></i>Other records</span><span>Glowing: newest.</span></p>
@@ -209,7 +210,7 @@ function shell(){const d=document.createElement('section');d.id='livecalls';d.se
   const b=e.target.closest('[data-id],[data-a],[data-tab],[data-share],[data-check],[data-m],[data-s-go],[data-s-more],[data-s-csv]');if(!b)return;const k=b.dataset;
   if(k.tab)tab(k.tab);else if(k.id){if(playing)replayEnd();toggle(k.id)}else if(k.share)copy(SITE+'?go=crime&case='+encodeURIComponent(k.share),b,'Copy Link');else if(k.check){const r=recs.find(x=>x.id===k.check);if(r&&r.x!=null){if(isFull)full(false);P.a=r.where;tab('check',{x:r.x,y:r.y,name:r.where});root.scrollIntoView({block:'start'})}}
   else if(k.m!==undefined){F.month=k.m;F.limit=50;d.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));search()}else if('sGo' in k){F.limit=50;search()}else if('sMore' in k){F.limit+=100;search()}else if('sCsv' in k)csv(F.hits,'providence-crime-search')
-  else if(k.a==='me')near();else if(k.a==='alert')alertMe();else if(k.a==='mic')mic();else if(k.a==='read')readOn();else if(k.a==='d3')three();else if(k.a==='replay')replay();else if(k.a==='full')full(!isFull);else if(k.a==='csv')csv(shown,'providence-police-log');else if(k.a==='view')copy(SITE+'?go=crime'+(S.town?'&area='+encodeURIComponent(S.town):'')+(S.type!=='all'?'&type='+S.type:''),b,'Copy Link to This View')});
+  else if(k.a==='me')near();else if(k.a==='pvd'){S.town='Providence';S.open='';$('[data-f=town]').value=S.town;$('.lc-list').scrollTop=0;paint();zoomTown()}else if(k.a==='alert')alertMe();else if(k.a==='mic')mic();else if(k.a==='read')readOn();else if(k.a==='d3')three();else if(k.a==='replay')replay();else if(k.a==='full')full(!isFull);else if(k.a==='csv')csv(shown,'providence-police-log');else if(k.a==='view')copy(SITE+'?go=crime'+(S.town?'&area='+encodeURIComponent(S.town):'')+(S.type!=='all'?'&type='+S.type:''),b,'Copy Link to This View')});
  return d}
 const came=location.search;let hoodsReady=null;
 function start(){if(started)return;started=true;
