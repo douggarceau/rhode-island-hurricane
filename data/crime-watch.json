@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1221-laroche-indictment",
+   "date": "2026-12-21",
+   "kind": "Homicide",
+   "area": "Providence",
+   "dept": "POLICE",
+   "headline": "Grand jury indicts 19-year-old on second-degree murder in July killing on Providence pedestrian bridge",
+   "body": [
+    "A state grand jury has indicted Joseph LaRoche, 19, on one count of second-degree murder in the July 14 fatal stabbing of a 40-year-old man on the pedestrian bridge in Providence, WPRI reported Monday. LaRoche was first arrested on a first-degree murder charge; the indictment, returned Dec. 18, replaces it with the lesser count, according to the felony indictment obtained by the station. He is scheduled to be arraigned on the new charge Jan. 6, public records show.",
+    "According to the allegations described by WPRI, LaRoche was among a group bothering a homeless man on the bridge that night when the 40-year-old man stepped in. Prosecutors allege that surveillance video shows LaRoche walking behind the man with a knife, and that he struck the man again after he fell. Police said LaRoche was still holding the knife as officers chased him. The man was pronounced dead at the hospital. LaRoche is presumed innocent."
+   ],
+   "sources": [
+    [
+     "WPRI via Yahoo News, Dec. 21, 2026",
+     "https://www.yahoo.com/news/us/articles/murder-charge-reduced-suspect-deadly-234419592.html"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1221-central-falls-arraignment",
    "date": "2026-12-21",
@@ -533,6 +557,27 @@
     "https://turnto10.com/news/local/man-stabbed-multiple-times-during-argument-gilmore-street-providence-rhode-island-december-17-2026"
    ],
    "match": "gilmore"
+  },
+  {
+   "id": "ri-laroche-bridge-homicide",
+   "title": "Fatal stabbing on the Providence pedestrian bridge (July 14)",
+   "area": "Providence",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "ri-1221-laroche-indictment"
+   ],
+   "status": "open: indicted Dec. 18 on second-degree murder",
+   "watch": [
+    "arraignment",
+    "bail",
+    "plea",
+    "trial date"
+   ],
+   "next": "2027-01-06 arraignment on the indictment",
+   "sources": [
+    "https://www.yahoo.com/news/us/articles/murder-charge-reduced-suspect-deadly-234419592.html"
+   ],
+   "match": "laroche"
   }
  ]
 }
