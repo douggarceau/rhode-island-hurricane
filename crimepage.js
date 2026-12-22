@@ -4,6 +4,7 @@ const C=window.CW27C||{};
 const cwPri=s=>{const r={school:4,scandal:3,official:2,brutality:1}[s&&s.top]||0;if(!r)return 0;let u=s.topUntil;if(!u){const d=new Date(String(s.date)+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+30);u=d.toISOString().slice(0,10)}return u>=new Date().toISOString().slice(0,10)?r:0};
 /* Crime Watch (owner, Dec 17, 2026): stories, police statements and every report grouped by neighborhood. Data: data/crime-watch.json, data/crime.json, data/night-scene.json. */
 let CWX=null;
+const CWTOWNS='Barrington,Bristol,Burrillville,Central Falls,Charlestown,Coventry,Cranston,Cumberland,East Greenwich,East Providence,Exeter,Foster,Glocester,Hopkinton,Jamestown,Johnston,Lincoln,Little Compton,Middletown,Narragansett,New Shoreham,Newport,North Kingstown,North Providence,North Smithfield,Pawtucket,Portsmouth,Providence,Richmond,Scituate,Smithfield,South Kingstown,Tiverton,Warren,Warwick,West Greenwich,West Warwick,Westerly,Woonsocket'.split(',');
 const cwxD=d=>{try{return new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'})}catch(_){return d}};
 const cwxHood=h=>{h=(h||'').trim();if(!h||/^(rhode island|statewide|region|citywide)$/i.test(h))return'Statewide';return h};
 async function cwxLoad(){
@@ -40,10 +41,10 @@ function cwxPaint(){const q=id=>document.getElementById(id);if(!CWX||!q('cwxStor
   (CWX.w.headlines||[]).map(x=>Object.assign({hood:x.area,outlet:x.source},x)).concat(CWX.c).forEach(x=>add({photo:x.photo,place:x.hood,hood:cwxHood(x.hood),date:x.date,h:x.headline,url:x.url,tag:(CRK[x.kind]||CRK.other)[1],src:x.outlet}));
   CWX.n.forEach(x=>add({photo:x.photo,place:x.place,hood:cwxHood(x.place),date:x.date,h:x.headline,url:x.url,tag:x.category||'Night scene',src:x.source}));
   const by={};rows.forEach(r=>(by[r.hood]=by[r.hood]||[]).push(r));
-  const hs=Object.keys(by).sort((a,b)=>a==='Statewide'?1:b==='Statewide'?-1:a.localeCompare(b));
+  const inT=(r,n)=>{let t=' '+String(r.hood).toLowerCase()+' ';CWTOWNS.filter(o=>o!==n&&o.includes(n)).forEach(o=>{t=t.split(o.toLowerCase()).join(' ')});return t.includes(n.toLowerCase())};
   const sel=q('cwxHood');const want=sel?sel.value:'';
-  if(sel)sel.innerHTML='<option value="">All neighborhoods</option>'+hs.map(h=>`<option value="${esc(h)}"${h===want?' selected':''}>${esc(h)}</option>`).join('');
-  q('cwxHoods').innerHTML=hs.filter(h=>!want||h===want).map(h=>`<details class="cwx-hood"${want?' open':''}><summary>${esc(h)}</summary>${by[h].sort((a,b)=>b.date.localeCompare(a.date)).map(cwxRow).join('')}</details>`).join('')||'<p class="empty">No reports listed.</p>'}
+  if(sel)sel.innerHTML='<option value="">All cities and towns</option>'+CWTOWNS.map(h=>`<option${h===want?' selected':''}>${esc(h)}</option>`).join('');
+  q('cwxHoods').innerHTML=CWTOWNS.filter(h=>!want||h===want).map(h=>{const L=rows.filter(r=>inT(r,h)).sort((a,b)=>b.date.localeCompare(a.date));return `<details class="cwx-hood"${want?' open':''}><summary>${esc(h)}</summary>${L.length?L.map(cwxRow).join(''):'<p class="empty">No crime reports are listed.</p>'}</details>`}).join('')}
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='cwxHood')cwxPaint()});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-cwx-to]');if(!a)return;e.preventDefault();e.stopPropagation();const t=document.getElementById(a.dataset.cwxTo);if(t&&t.querySelector('details'))t.querySelector('details').open=true;if(t)t.scrollIntoView({behavior:'smooth',block:'start'})},true);
 function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();if(window.CRMAP_RI&&CRMAP_RI.mount)CRMAP_RI.mount()},0);try{cwSiren()}catch(_){}
@@ -53,7 +54,7 @@ function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();if(win
   <div id="crmapHost"></div>
   <section class="cwx-sec cwx-first" aria-labelledby="cwxS"><h3 id="cwxS">Crime Stories</h3><div id="cwxStories"><p class="empty">Loading…</p></div></section>
   <details class="cwx-sec cwx-fold"><summary>More Crime Headlines</summary><div id="cwxNews"></div></details>
-  <details class="cwx-sec cwx-fold"><summary>By City or Town</summary>
+  <details class="cwx-sec cwx-fold" open><summary>By City or Town</summary>
    <div class="cwx-pick"><label for="cwxHood">City or town</label><select id="cwxHood"><option value="">All cities and towns</option></select></div>
    <div id="cwxHoods"><p class="empty">Loading…</p></div></details>
   <details class="cwx-sec cwx-fold cwx-radio"><summary>Rhode Island Police Radio</summary><div id="cwxRadio"></div></details>

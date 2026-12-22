@@ -325,3 +325,5 @@ html body #view #cw27 h2.room{color:#fff!important;-webkit-text-fill-color:#fff!
 html body #view #cw27 h2.room::after{background:#8FB8EA!important}
 :root:root[data-t27][data-sec27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7) #view #cw27 h2.room{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important}
 html:has(#cw27) .nd-cap{display:none!important}
+
+#cw27 .lc-list a.lc-row{text-decoration:none;color:inherit}
