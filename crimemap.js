@@ -49,7 +49,7 @@ async function roads(){let S=null;try{S=JSON.parse(localStorage.getItem('ri-seg1
 /* ---- state ---- */
 const S={town:'',hood:'',type:'all',open:'',q:'',me:null,alert:false,read:false,d3:false,days:7};
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem('ri-lc-'+k)||'';v?localStorage.setItem('ri-lc-'+k,v):localStorage.removeItem('ri-lc-'+k)}catch(_){return''}};
-S.hood=keep('hood');{const t=keep('type');if(['crime','v','t'].includes(t))S.type=t}
+keep('hood','');{const t=keep('type');if(['crime','v','t'].includes(t))S.type=t}
 let root=null,recs=[],hoods=null,map=null,ready=false,pop=null,checked=0,lastOk=0,failed=0,isFull=false,started=false,backY=0,shown=[],tabNow='live',playing=0;
 let still=false;try{still=matchMedia('(prefers-reduced-motion:reduce)').matches}catch(_){}
 const $=s=>root.querySelector(s);
