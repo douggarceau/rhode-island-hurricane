@@ -179,7 +179,7 @@ function compareOpen(){const h=$('#lcp-compare'),N=hoodNames().map(x=>[x,x]);if(
 const TABS=[['live','Police Log'],['db','Search Old Crimes'],['check','Check an Address'],['records','Police Radio and Records']];
 function tab(k,arg){tabNow=k;if(playing)replayEnd();root.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===k)));$('[data-more]').value=/live|db/.test(k)?'':k;TABS.forEach(t=>{$('#lcp-'+t[0]).hidden=t[0]!==k});
  if(k==='db')searchOpen();else if(k==='check')checkOpen(arg);else if(k==='compare')compareOpen();else if(k==='live'&&map)map.resize()}
-const SCAN=[['40425','Listen: Police and Fire'],['33869','Listen: Providence Fire'],['47842','Listen: Warwick Public Safety']];
+const SCAN=[['40425','Listen: Police and Fire'],['46767','Listen: Bristol Police'],['33869','Listen: Providence Fire'],['47842','Listen: Warwick Public Safety']];
 function shell(){const d=document.createElement('section');d.id='livecalls';d.setAttribute('aria-labelledby','lcH');
  d.innerHTML=`<div class="lc-head"><h3 id="lcH">Rhode Island Crime Map</h3><p class="lc-stat" role="status">Loading</p></div>
  <p class="lc-rt"><b><i class="lc-dot" aria-hidden="true"></i>UPDATING</b><span>Crime reports for every city and town, with the Providence police case log for the past 7 days, checked every 5 minutes. Providence is the only one with a public police log. It is not a stream of 911 calls.</span><span class="lc-ck" aria-hidden="true"></span></p>
