@@ -109,3 +109,8 @@ No page shows how many events there are: no front-page count button, no total ab
 - Add a band only with evidence that it is from Rhode Island, or for a cover band that it plays here. Link only the band's own page; no page found, no link. A tribute band also says whose music it plays. No rankings, no style labels.
 - "clips" gives a band its songs. Add an Apple artist number only when an album on the band's own page matches one by that artist.
 - These files are part of the one template: the place name, time zone and publisher address come from city.js ("name", "tz", "mail"); the bands, studios and stations are in bandlist27.js. Never write a place name back into page1.js, bands27.js, player27.js, dir27.js or search27.js.
+
+## Today's ten songs: owner, Dec 22, 2026 ("grab a different set of 10 each days totally randomly. do it for all sites that have the player", "automatic")
+- Every day the Ten Song Player opens with ten songs by ten different bands, drawn at random from the date in the site's own time zone, so every visitor sees the same ten. Nobody picks them and there is no scheduled task (player27.js, today()). It never starts by itself: the reader presses Play.
+- A reader's own changes stay in that reader's browser until the next day. "Today's Ten" brings the day's songs back.
+- Clicking a band with a play mark starts its first song at once (bands27.js), and so does the name in Today's Featured Band.

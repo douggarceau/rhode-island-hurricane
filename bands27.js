@@ -13,7 +13,7 @@ const dkey=s=>s.toLowerCase().replace(/&/g,'and').replace(/^the /,'').replace(/[
 const SAY={'4ust':'fourust','44go':'forty four go','38':'thirty eight','200':'two hundred'},ONE=['zero','one','two','three','four','five','six','seven','eight','nine'];
 const spell=t=>t.replace(/^\d\S*/,w=>SAY[w]||ONE[+w[0]]+' '+w);
 const NONE='Style not listed';
-const S={kind:'original',q:'',style:'',area:'',soon:false};let clips={},P=null,pk='';let all=[],bands=null,rest=[],root=null,extra=false;
+const S={kind:'original',q:'',style:'',area:'',soon:false};let clips={},bc={},P=null,pk='';let all=[],bands=null,rest=[],root=null,extra=false;
 const pacific=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:CITY.tz}).format(new Date());
 const day=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
 const REST=[['Venues',/^venues$/],['Studios',/^studios$/],['Radio, DJs and Podcasts',/dj|radio|podcast/i],['Photographers',/photograph/i],['Music Writers and Press',/writer|press/i],['Videos and Records',/video|record|live sets/i],['More Seattle Music Links',/./]];
@@ -22,7 +22,7 @@ function read(){
  const D=window.RIBANDS||{},seen=new Set();all=[];
  (D.cover||[]).forEach(b=>{const x=mk(b,'cover');if(!seen.has(x.k)){seen.add(x.k);all.push(x)}});
  (D.original||[]).forEach(b=>{const x=mk(b,'original');if(!seen.has(x.k)){seen.add(x.k);all.push(x)}});
- all.sort((a,b)=>a.sort.localeCompare(b.sort,'en',{numeric:true}));bands=all;clips=D.clips||{};rest=[];
+ all.sort((a,b)=>a.sort.localeCompare(b.sort,'en',{numeric:true}));bands=all;clips=D.clips||{};bc=D.bc||{};rest=[];
 }
 function details(){
  if(extra)return extra;
@@ -42,9 +42,12 @@ function near(t,names,n=4){const k=key(t);if(k.length<4)return[];const max=k.len
 /* everything the site knows about one band */
 function stories(b){let L=[];try{L=(window.ALL_STORIES||STORIES).filter(s=>s.photo&&s.photo.pro)}catch(_){return[]}const n=b.name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/^The /,'[Tt]he '),r=RegExp('(^|[^\\w])'+n+'(?![\\w])');if(b.k.length<4&&!/^[A-Z0-9]+$/.test(b.name))return[];
  const s=L.filter(x=>x&&x.slug&&r.test([x.title,x.dek].concat(x.body||[]).join(' '))),seen=new Set();return s.filter(x=>!seen.has(x.slug)&&seen.add(x.slug)).sort((a,c)=>String(c.date).localeCompare(String(a.date))).slice(0,4)}
-const name=b=>!b.url&&!clips[b.k]?'<b class="bn-n">'+E(b.name)+'</b>':'<a class="bn-n" href="'+E(b.url||'#')+'" target="_blank" rel="noopener"'+(clips[b.k]?' data-play="'+E(b.k)+'" aria-expanded="false"':'')+'>'+E(b.name)+(clips[b.k]?' <span class="bn-p" aria-hidden="true">▶</span>':'')+'</a>';
+const name=b=>!b.url&&!(clips[b.k]||bc[b.k])?'<b class="bn-n">'+E(b.name)+'</b>':'<a class="bn-n" href="'+E(b.url||'#')+'" target="_blank" rel="noopener"'+((clips[b.k]||bc[b.k])?' data-play="'+E(b.k)+'" aria-expanded="false"':'')+'>'+E(b.name)+((clips[b.k]||bc[b.k])?' <span class="bn-p" aria-hidden="true">▶</span>':'')+'</a>';
 /* Songs: 30-second clips from Apple's public music search, played on this page. data/listen.json holds only the checked artist matches. */
-function shut(){if(P){const a=P.querySelector('audio');if(a)a.pause();P.remove()}P=null;pk='';document.querySelectorAll('a[data-play][aria-expanded=true]').forEach(x=>x.setAttribute('aria-expanded','false'))}
+/* one audio element, started inside the click itself: strict browsers refuse sound that starts after the song list has loaded */
+const AU=document.createElement('audio'),HUSH='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=',GOT={};AU.controls=true;AU.preload='auto';
+const songs=k=>GOT[k]||(GOT[k]=fetch('https://itunes.apple.com/lookup?country=US&entity=song&limit=40&id='+clips[k]).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete GOT[k];throw e}));
+function shut(){if(P){AU.onended=null;AU.pause();P.remove()}P=null;pk='';document.querySelectorAll('a[data-play][aria-expanded=true]').forEach(x=>x.setAttribute('aria-expanded','false'))}
 /* the owner's line, at the top of the list and inside every opened band (Dec 21, 2026) */
 const ADD='<p class="bn-send">If you would like your band added, <a href="mailto:'+CITY.mail+'?subject=Add%20my%20band%20to%20the%20list">contact the Publisher</a> with your links.</p>';
 const spot=(a)=>a.closest('li,article');
@@ -54,13 +57,16 @@ function play(a){
  const b=(bands&&bands.find(x=>x.k===k))||{name:a.dataset.name,url:a.dataset.url||''},box=P=document.createElement('div');box.className='bn-play';box.setAttribute('role','region');box.setAttribute('aria-label','Songs by '+b.name);
  const own=b.url?'<a href="'+E(b.url)+'" target="_blank" rel="noopener">'+E(b.name)+'’s own page</a>':'';
  box.innerHTML='<p>Loading songs…</p>';spot(a).appendChild(box);
- fetch('https://itunes.apple.com/lookup?country=US&entity=song&limit=40&id='+clips[k]).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+ /* no Apple clips: the band's own Bandcamp player, whole songs, opened here ("bc" in bandlist27.js: a = album, t = track, then its number) */
+ if(!clips[k]){const m=/^([at])(\d+)$/.exec(bc[k]||'');if(!m)return;box.innerHTML='<iframe title="Songs by '+E(b.name)+' on Bandcamp" src="https://bandcamp.com/EmbeddedPlayer/'+(m[1]==='a'?'album':'track')+'='+m[2]+'/size=large/bgcol=0f1f36/linkcol=f3e9d2/tracklist=false/artwork=small/transparent=true/" style="border:0;display:block;width:100%;max-width:420px;height:120px" allow="autoplay"></iframe><p>Press play in the Bandcamp player for full songs.'+(own?' '+own+'.':'')+'</p>'+ADD+'<button type="button" class="bn-x">Close</button>';box.querySelector('.bn-x').addEventListener('click',e=>{e.stopPropagation();shut()});return}
+ AU.onended=null;AU.src=HUSH;const w=AU.play();if(w)w.catch(()=>{});
+ songs(k).then(j=>{
   if(P!==box)return;const seen=new Set(),L=(j.results||[]).filter(x=>x.wrapperType==='track'&&x.artistId===clips[k]&&/^https:/.test(x.previewUrl||'')&&!seen.has(flat(x.trackName))&&seen.add(flat(x.trackName))).slice(0,8),who=(j.results||[]).find(x=>x.wrapperType==='artist');
   if(!L.length)throw 0;
-  box.innerHTML='<audio controls preload="none"></audio><ol>'+L.map((x,i)=>'<li><button type="button" data-i="'+i+'">'+E(x.trackName)+'</button>'+(window.PLAYER27?'<button type="button" class="bn-add" data-src="'+E(x.previewUrl)+'" data-n="'+i+'" aria-label="Add '+E(x.trackName)+' to the 10-song player">Add</button>':'')+'</li>').join('')+'</ol><p>30-second clips from <a href="'+E((who&&who.artistLinkUrl)||L[0].trackViewUrl)+'" target="_blank" rel="noopener">Apple Music</a>.'+(own?' Full songs: '+own+'.':'')+'</p>'+ADD+'<button type="button" class="bn-x">Close</button>';
-  const au=box.querySelector('audio'),B=[...box.querySelectorAll('[data-i]')];let at=0;
+  box.innerHTML='<ol>'+L.map((x,i)=>'<li><button type="button" data-i="'+i+'">'+E(x.trackName)+'</button>'+(window.PLAYER27?'<button type="button" class="bn-add" data-src="'+E(x.previewUrl)+'" data-n="'+i+'" aria-label="Add '+E(x.trackName)+' to the 10-song player">Add</button>':'')+'</li>').join('')+'</ol><p>30-second clips from <a href="'+E((who&&who.artistLinkUrl)||L[0].trackViewUrl)+'" target="_blank" rel="noopener">Apple Music</a>.'+(own?' Full songs: '+own+'.':'')+'</p>'+ADD+'<button type="button" class="bn-x">Close</button>';
+  box.prepend(AU);const au=AU,B=[...box.querySelectorAll('[data-i]')];let at=0;
   const go1=i=>{at=i;au.src=L[i].previewUrl;B.forEach((x,n)=>x.setAttribute('aria-current',String(n===i)));const q=au.play();if(q)q.catch(()=>{})};
-  au.addEventListener('ended',()=>{if(at+1<L.length)go1(at+1)});
+  au.onended=()=>{if(at+1<L.length)go1(at+1)};
   box.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;e.stopPropagation();if(t.classList.contains('bn-x'))shut();else if(t.classList.contains('bn-add')){const x=L[+t.dataset.n];PLAYER27.add({k,band:b.name,title:x.trackName,src:x.previewUrl})}else go1(+t.dataset.i)});
   if(window.PLAYER27)PLAYER27.sync();
   go1(0);
@@ -68,6 +74,8 @@ function play(a){
 }
 /* put the open player back after the list is redrawn */
 function keep(){if(!P)return;const a=document.querySelector('a[data-play="'+pk+'"]');if(!a){shut();return}a.setAttribute('aria-expanded','true');spot(a).appendChild(P)}
+/* the song list starts loading when the pointer reaches the name, so the click plays at once */
+['pointerover','touchstart'].forEach(v=>document.addEventListener(v,e=>{const a=e.target.closest&&e.target.closest('a[data-play]');if(a&&clips[a.dataset.play]&&!GOT[a.dataset.play])songs(a.dataset.play).catch(()=>{})},{passive:true,capture:true}));
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-play]');if(!a||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();e.stopPropagation();play(a)},true);
 const card=b=>{const S5=b.shows.slice(0,5),T=stories(b);
  const line=(t,h)=>h?'<p><b>'+t+':</b> '+h+'</p>':'';
