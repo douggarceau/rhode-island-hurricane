@@ -47,29 +47,31 @@ function cwxPaint(){const q=id=>document.getElementById(id);if(!CWX||!q('cwxStor
   q('cwxHoods').innerHTML=CWTOWNS.filter(h=>!want||h===want).map(h=>{const L=rows.filter(r=>inT(r,h)).sort((a,b)=>b.date.localeCompare(a.date));return `<details class="cwx-hood"${want?' open':''}><summary>${esc(h)}</summary>${L.length?L.map(cwxRow).join(''):'<p class="empty">No crime reports are listed.</p>'}</details>`}).join('')}
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='cwxHood')cwxPaint()});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-cwx-to]');if(!a)return;e.preventDefault();e.stopPropagation();const t=document.getElementById(a.dataset.cwxTo);if(t&&t.querySelector('details'))t.querySelector('details').open=true;if(t)t.scrollIntoView({behavior:'smooth',block:'start'})},true);
-function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();pvlLoad();if(window.CRMAP_RI&&CRMAP_RI.mount)CRMAP_RI.mount()},0);try{cwSiren()}catch(_){}
+function view(){setTimeout(()=>{try{cwFill();cwLoad()}catch(_){}cwxLoad();pvlLoad();if(/[?&](find|check|call|area|type)=/.test(location.search+' '+((performance.getEntriesByType('navigation')[0]||{}).name||''))){const d=document.getElementById('cwxMap');if(d){d.open=true;mapOpen()}}if(window.CRMAP_RI&&CRMAP_RI.mount)CRMAP_RI.mount()},0);try{cwSiren()}catch(_){}
   return `<div class="crw" id="cw27">
   <div class="cwx-top"><h2 class="room">Crime Watch</h2><a class="cwx-home" href="/">Front Page</a></div>
   <p class="cw27-presume cwx-presume">All arrested people are innocent until proven guilty in a court of law.</p>
-  <section class="cwx-sec" aria-labelledby="pvlH"><h3 id="pvlH">Providence Police Log</h3><p id="pvlNote" style="margin:0 0 8px">The city's police log, newest first. It is not a live 911 feed.</p><div id="pvlList"><p class="empty">Loading the police log.</p></div><button type="button" id="pvlMore" hidden>Show More</button></section>
-  <div id="crmapHost"></div>
-  <section class="cwx-sec cwx-first" aria-labelledby="cwxS"><h3 id="cwxS">Crime Stories</h3><div id="cwxStories"><p class="empty">Loading…</p></div></section>
-  <details class="cwx-sec cwx-fold"><summary>More Crime Headlines</summary><div id="cwxNews"></div></details>
-  <details class="cwx-sec cwx-fold" open><summary>By City or Town</summary>
+  <div class="cwx-focus">
+  <section class="cwx-sec" aria-labelledby="pvlH"><h3 id="pvlH">Providence Police Log</h3><p id="pvlNote">The city's police log, newest first. It is not a live 911 feed.</p><div id="pvlList"><p class="empty">Loading the police log.</p></div><button type="button" id="pvlMore" hidden>Show More</button></section>
+  <section class="cwx-sec" aria-labelledby="cwxS"><h3 id="cwxS">Crime Stories</h3><div id="cwxStories"><p class="empty">Loading…</p></div></section>
+  </div>
+  <div class="cwx-more">
+  <details class="cwx-sec cwx-fold" id="cwxMap"><summary>Crime Map, Search and Police Scanner</summary><div id="cwxMapSlot"></div></details>
+  <details class="cwx-sec cwx-fold"><summary>Crimes by City or Town</summary>
    <div class="cwx-pick"><label for="cwxHood">City or town</label><select id="cwxHood"><option value="">All cities and towns</option></select></div>
    <div id="cwxHoods"><p class="empty">Loading…</p></div></details>
-  <details class="cwx-sec cwx-fold" open><summary>Police Logs in Writing</summary><div class="cwx-nl"><a class="crrow cwx-plain" href="https://www.ri.gov/press/" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Rhode Island State Police</b><span class="m">Statewide. Arrest releases by barracks, mixed with other state news.</span></span></a><a class="crrow cwx-plain" href="https://cranstonpoliceri.gov/arrestlogs/" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Cranston</b><span class="m">Police arrest log.</span></span></a><a class="crrow cwx-plain" href="https://www.warwickpd.org/index.php/surveys-reports/wpd-arrest-log" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Warwick</b><span class="m">Police arrest log, by month.</span></span></a><a class="crrow cwx-plain" href="https://www.tiverton.ri.gov/348/Arrest-Blotter" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Tiverton</b><span class="m">Police arrest log, every two weeks.</span></span></a><a class="crrow cwx-plain" href="https://data.providenceri.gov/d/rz3y-pz8v" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Providence</b><span class="m">Police case log.</span></span></a><a class="crrow cwx-plain" href="https://web.uri.edu/police/daily-activity-logs/" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>University of Rhode Island</b><span class="m">Campus police daily log.</span></span></a></div></details>
-  <details class="cwx-sec cwx-fold cwx-radio"><summary>Rhode Island Police Radio</summary><div id="cwxRadio"></div></details>
+  <details class="cwx-sec cwx-fold"><summary>More Crime Headlines</summary><div id="cwxNews"></div></details>
+  <details class="cwx-sec cwx-fold cwx-radio"><summary>Rhode Island Police Radio</summary><p class="jtemg"><b>Emergency services</b> 911 · Providence Police (non-emergency) <a href="tel:+14012723121">401-272-3121</a></p><div id="cwxRadio"></div></details>
   <details class="cwx-sec cwx-fold"><summary>Police Statements</summary><div id="cwxStmts"><p class="empty">Loading…</p></div></details>
+  <details class="cwx-sec cwx-fold"><summary>Police Logs in Writing</summary><div class="cwx-nl"><a class="crrow cwx-plain" href="https://www.ri.gov/press/" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Rhode Island State Police</b><span class="m">Statewide. Arrest releases by barracks, mixed with other state news.</span></span></a><a class="crrow cwx-plain" href="https://cranstonpoliceri.gov/arrestlogs/" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Cranston</b><span class="m">Police arrest log.</span></span></a><a class="crrow cwx-plain" href="https://www.warwickpd.org/index.php/surveys-reports/wpd-arrest-log" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Warwick</b><span class="m">Police arrest log, by month.</span></span></a><a class="crrow cwx-plain" href="https://www.tiverton.ri.gov/348/Arrest-Blotter" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Tiverton</b><span class="m">Police arrest log, every two weeks.</span></span></a><a class="crrow cwx-plain" href="https://data.providenceri.gov/d/rz3y-pz8v" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>Providence</b><span class="m">Police case log.</span></span></a><a class="crrow cwx-plain" href="https://web.uri.edu/police/daily-activity-logs/" target="_blank" rel="noopener"><span class="crtag">Log</span><span><b>University of Rhode Island</b><span class="m">Campus police daily log.</span></span></a></div></details>
   <details class="cwx-sec cwx-fold"><summary>Bars, Clubs and Shows</summary><div id="cwxBars"></div></details>
-  <details class="night-more cwx-sec cwx-fold"><summary>Statewide Headlines</summary>
-  <p class="jtemg"><b>Emergency services</b> 911 · Providence Police (non-emergency) <a href="tel:+14012723121">401-272-3121</a></p>
-  <div class="crstat" id="cwStat" hidden></div><div id="cwSpd" hidden></div><div id="cwFire" hidden></div><span id="cwUp" hidden></span>
-  <section class="box" style="--c:#fff"><div class="bh"><b>Statewide headlines</b></div><div id="cwNews"></div></section></details>
   <details class="cwx-sec cwx-fold"><summary>Photo Credits</summary><div class="cwx-cred">${window.CRPH?CRPH.credits():''}</div></details>
+  <div hidden><div class="crstat" id="cwStat" hidden></div><div id="cwSpd" hidden></div><div id="cwFire" hidden></div><span id="cwUp" hidden></span>
+  <section class="box" style="--c:#fff"><div class="bh"><b>Statewide headlines</b></div><div id="cwNews"></div></section></div>
+  </div>
   </div>`}
 /* the Providence police log, written out at the top (owner, Dec 22, 2026: "i am still not seeing the providence 911 or police log feed") */
-let PVL=null,PVN=15,PVB=0;
+let PVL=null,PVN=10,PVB=0;
 const pvCap=t=>String(t||'').toLowerCase().replace(/(^|[\s\/(\-])([a-z])/g,(m,a,b)=>a+b.toUpperCase());
 function pvlPaint(){const L=document.getElementById('pvlList');if(!L||!PVL)return;const more=document.getElementById('pvlMore');
   if(!PVL.length){L.innerHTML='<p class="empty">The city file is not answering. <a href="https://data.providenceri.gov/d/rz3y-pz8v" target="_blank" rel="noopener">Open the city\'s police log</a></p>';more.hidden=true;return}
@@ -80,6 +82,9 @@ async function pvlLoad(){if(PVL&&PVL.length&&Date.now()-PVB<6e5)return pvlPaint(
     const M=new Map();rows.forEach(a=>{if(!a.arrest_date)return;const id=a.case_number||a.arrest_date+a.location;let r=M.get(id);if(!r){r={t:a.arrest_date,loc:a.location,k:[]};M.set(id,r)}const k=pvCap(a.offense_desc)||'Police record';if(!r.k.includes(k))r.k.push(k)});
     PVL=[...M.values()];PVB=Date.now()}catch(_){PVL=PVL||[]}pvlPaint()}
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='pvlMore'){PVN+=25;pvlPaint()}});
+/* the map is built the first time its dropdown is opened, so it gets its real size */
+function mapOpen(){const s=document.getElementById('cwxMapSlot');if(s&&!s.firstChild)s.innerHTML='<div id="crmapHost"></div>'}
+document.addEventListener('toggle',e=>{if(e.target&&e.target.id==='cwxMap'&&e.target.open)mapOpen()},true);
 window.vCrime=view;try{vCrime=view}catch(_){}
 /* the top strip and masthead are off this page, as in Seattle. press.css sets them in a cascade layer, so only an inline rule wins */
 const chrome=()=>{const on=!!document.getElementById('cw27');document.querySelectorAll('.nd-cap,.nd-top,header.mast,#nav,.clsbar').forEach(e=>{if(on){if(e.dataset.cwoff!=='1'){e.dataset.cwoff='1';e.style.setProperty('display','none','important')}}else if(e.dataset.cwoff==='1'){delete e.dataset.cwoff;e.style.removeProperty('display')}})};

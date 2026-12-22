@@ -42,3 +42,19 @@
 .crw .cwx-presume{font-size:13px;line-height:1.4;color:#FFFFFF;opacity:.8;margin:6px 0 18px;font-weight:400;text-transform:none;letter-spacing:0}
 #cw27 .crrow.cwx-plain{grid-template-columns:auto minmax(0,1fr)}
 #cw27 h2.room::after{display:none!important}
+
+/* police log and crime stories are the focus; the rest is folded below (owner, Dec 22, 2026) */
+#cw27{max-width:1200px}
+#cw27 .cwx-presume{margin-bottom:12px}
+#cw27 .cwx-focus{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 28px;align-items:start}
+#cw27 #pvlNote{margin:0 0 6px;font-size:13px;opacity:.8}
+#cw27 #pvlList p{padding:7px 0!important;font-size:14px;line-height:1.35}
+#cw27 #pvlList b{font-size:15px}
+#cw27 #pvlMore{margin-top:10px}
+#cw27 .cwx-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;align-items:start}
+#cw27 .cwx-more>details.cwx-fold{margin:0;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:0 14px}
+#cw27 .cwx-more>details.cwx-fold>summary{padding-block:11px;font-size:16px}
+#cw27 .cwx-more>details.cwx-fold[open]{grid-column:1/-1;padding-bottom:12px}
+@media(max-width:860px){#cw27 .cwx-focus,#cw27 .cwx-more{grid-template-columns:minmax(0,1fr)}}
+#cw27 #pvlMore{background:none;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:8px 14px;font:600 14px/1.2 "Libre Franklin",system-ui,sans-serif;cursor:pointer}
+#cw27 .cwx-focus .cwx-d>summary{padding-block:8px}

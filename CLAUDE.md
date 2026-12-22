@@ -87,3 +87,9 @@ No page shows how many events there are: no front-page count button, no total ab
 - Copy the Seattle Guitar Doug Report setup (douggarceau/seattlesinner): tabs, page one, Music Directory, Crime Watch. This replaces the NYC-as-template rule and the Politics, Tech and Entertainment News tabs.
 - Tabs now: Front Page, Music Calendar, Music News, Other Events, Crime Watch. Still to build from Seattle: the Bands list, Music Directory and ten song player, which need a verified Rhode Island band list with official links.
 - Music News shows only stories with "topic": "music" (Rhode Island bands, musicians and concerts). File every music story that way.
+
+## Crime Watch layout: owner, Dec 22, 2026 ("the police thing and the crime stories should be the focus")
+- Top of Crime Watch: the Providence Police Log and Crime Stories, side by side on a computer. Everything else (map and search, town-by-town lists, headlines, radio, statements, other logs, bars and clubs, credits) sits below in closed dropdowns. This replaces the map-first order for Rhode Island.
+
+## One template for all cities: owner, Dec 22, 2026 ("we are trying to build a template as close as we can to all cities for the github")
+- Build every page so another city can be set up by changing settings and data, not code. Keep city names, sources, links and boundaries in one settings file. Audit each change for this as you go.
