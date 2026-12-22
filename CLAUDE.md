@@ -85,8 +85,8 @@ No page shows how many events there are: no front-page count button, no total ab
 
 ## Seattle is the template: owner, Dec 22, 2026 ("lets use seattle as the template for the news sites. we will use the exact set up for all except jamestown")
 - Copy the Seattle Guitar Doug Report setup (douggarceau/seattlesinner): tabs, page one, Music Directory, Crime Watch. This replaces the NYC-as-template rule and the Politics, Tech and Entertainment News tabs.
-- Tabs now: Front Page, Music Calendar, Music News, Other Events, Crime Watch. Still to build from Seattle: the Bands list, Music Directory and ten song player, which need a verified Rhode Island band list with official links.
-- Music News shows only stories with "topic": "music" (Rhode Island bands, musicians and concerts). File every music story that way.
+- Built Dec 22, 2026: the tabs, page one, Bands and Cover Bands lists, Music Directory and ten song player. See "Simple layout, the same as Seattle" below.
+- Page one news lists arts, music, theater and film stories (the owner: "we need the front all entertainment"). File every music story as "topic": "music".
 
 ## Crime Watch layout: owner, Dec 22, 2026 ("the police thing and the crime stories should be the focus")
 - Top of Crime Watch: the Providence Police Log and Crime Stories, side by side on a computer. Everything else (map and search, town-by-town lists, headlines, radio, statements, other logs, bars and clubs, credits) sits below in closed dropdowns. This replaces the map-first order for Rhode Island.
@@ -95,3 +95,17 @@ No page shows how many events there are: no front-page count button, no total ab
 - Build every page so another city can be set up by changing settings and data, not code. Keep city names, sources, links and boundaries in one settings file. Audit each change for this as you go.
 - City settings are in city.js (window.CITY), used by crimepage.js and crimemap.js. Never write a city name, data address, map bounds, scanner feed or police phone back into those two files. Still city-specific: data/, crimephotos.js (file photos), comments at the top of the scripts, and index.html, theme27.js (not yet audited).
 - Law Enforcement Links (owner, Dec 22, 2026): a Crime Watch dropdown of official agency pages as name tiles. No agency seals or logos.
+## Simple layout, the same as Seattle: owner, Dec 21, 2026 ("make the ri hurricane the exact same layout as seattle. it has way too much")
+- Page one, top to bottom: Rhode Island Ten Song Player, Today's Featured Band, Rhode Island Bands, Rhode Island Arts and Music News, Rhode Island Music Calendar. No side columns, event cards, promo tiles, headline boxes or lead-story box. Files: page1.js, page1.css, bands27.js, player27.js, dir27.js, search27.js, bandlist27.js, and "nav27ri" at the end of index.html.
+- Menu: Music, Rhode Island Music Calendar, Rhode Island Arts and Music News, Bands, Cover Bands, Music Directory, Other Events, Crime Watch, then search, Register and Share. Never add tabs back unless the owner asks.
+- Out of the menu, not deleted: Politics (/?go=politics), Tech, Explore, Entertainment News, Government, Jobs, Grants, Help and the other old sections.
+- Page one news lists arts and music stories (ART27 in edition27.js), newest first. MUSIC27 there decides which events are music; the rest are under Other Events.
+- The Music Directory shows music places only. Never put churches, restaurants or support groups in it.
+- When Seattle's page-one files change, bring the change here and keep the Rhode Island names and data.
+- It all runs in the reader's browser: no scheduled task.
+
+## Bands and cover bands: owner, Dec 22, 2026 ("do a full search for cover bands. they are popular in rhode island")
+- Every band is in bandlist27.js, once. Original bands and cover and tribute bands are two lists behind two buttons; Cover Bands has its own tab (/?go=covers).
+- Add a band only with evidence that it is from Rhode Island, or for a cover band that it plays here. Link only the band's own page; no page found, no link. A tribute band also says whose music it plays. No rankings, no style labels.
+- "clips" gives a band its songs. Add an Apple artist number only when an album on the band's own page matches one by that artist.
+- These files are part of the one template: the place name, time zone and publisher address come from city.js ("name", "tz", "mail"); the bands, studios and stations are in bandlist27.js. Never write a place name back into page1.js, bands27.js, player27.js, dir27.js or search27.js.

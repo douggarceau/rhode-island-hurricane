@@ -3,7 +3,7 @@ window.WO_CATS=[['Live Music',/^(live|rock|rockabilly|indie|jazz|pop|electronic|
 window.WO_OTHER='More Events';window.WO_SKIP=/^(sports|support|worship|drag)$/i;
 (function(){
 const ED=window.EDITION27||{};
-const C=window.T27||{};const SEC0=(location.search.match(/[?&]section=(news|tech|music|calendar|explore)/)||[])[1]||'';const STORY0=/[?&]story=/.test(location.search);const R=document.documentElement;
+const C=window.T27||{};const SEC0=(s=>window.MUSIC27?({tech:'news',music:'',explore:''}[s]??s):s)((location.search.match(/[?&]section=(news|tech|music|calendar|explore)/)||[])[1]||'');const STORY0=/[?&]story=/.test(location.search);const R=document.documentElement;
 const CL=!!C.classic;if(CL&&C.pal)Object.entries(C.pal).forEach(([k,v])=>document.documentElement.style.setProperty('--c-'+k,v));/* classic: keep the site's own design; add only the six tabs, the new pages and the behavior fixes */
 R.setAttribute(CL?'data-t27c':'data-t27','');if(C.skin)R.setAttribute('data-skin27',C.skin);if(C.kTop)R.setAttribute('data-ktop27','');if(C.keepArt)R.setAttribute('data-keepart','');R.style.setProperty('--a',C.a||'#E10600');
 const f=document.createElement('link');f.rel='stylesheet';f.href='https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap';document.head.appendChild(f);
@@ -18,13 +18,13 @@ function weekend(){const n=new Date(),td=ymd(n),dow=new Date(td+'T12:00:00').get
 const TECHF=s=>/^tech-/.test(s.slug)||/\b(AI|robot|tech)\b/i.test(s.title||'');
 /* tabs that share a page type (Music/Calendar, News/Tech) get their own history step, labeled with the tab */
 const TABV={Now:'front',News:'stories',Tech:'stories',Music:'cal',Calendar:'cal',Explore:'visit'};
-/* the Seattle tab set (owner, Dec 22, 2026): Front Page, Music Calendar, Music News, Other Events, Crime Watch */
-const LABEL={Now:'Front Page',Music:'Music Calendar',News:'Music News',Calendar:'Other Events'};
 const ITEMS=[
  ['Now',()=>nav('front')],
+ ['News',()=>nav('stories')],
  ['Music',()=>nav('cal','music',30)],
- ['News',()=>{SF=s=>s.topic==='music';nav('stories')}],
- ['Calendar',()=>nav('cal',null,14)]];
+ ['Tech',()=>{SF=TECHF;nav('stories')}],
+ ['Calendar',()=>nav('cal',null,14)],
+ ['Explore',()=>nav('visit')]];
 function nav(v,mode,days){MODE=mode||null;try{STATE.genre='all';STATE.cq='';if(days)STATE.cdays=days;else STATE.cdays=14}catch(_){}
  try{go(v)}catch(e){const b=document.querySelector('#nav [data-go="'+v+'"]');if(b)b.click()}}
 /* site tabs (optional window.T27.items = [[label, view, mode, days], ...]) */
@@ -32,16 +32,16 @@ if(C.items){ITEMS.splice(0,ITEMS.length,...C.items.map(([t,v,m,d])=>[t,()=>nav(v
 let cur='Now';
 function mark(explicit=false){const mb=document.querySelector('#nav .more27');if(mb)mb.classList.toggle('on27',/^(Music|Tech|Explore)$/.test(cur));document.querySelectorAll('#nav .nb27').forEach(b=>{if((b.dataset.t||b.textContent)===cur)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  const sec=cur==='News'?'news':cur==='Tech'?'tech':cur==='Music'?'music':cur==='Calendar'?'calendar':cur==='Explore'?'explore':'';
- const routes={'Crime Watch':'crime',Politics:'politics','Town Hall':'gov'};
+ const routes={'Crime Watch':'crime',Politics:'politics',Bands:'bands','Music Directory':'directory','Town Hall':'gov'};
  const params=new URLSearchParams(location.search);
  const pending=!explicit&&cur==='Now'&&!mark.done&&
-   (SEC0||/^(crime|politics|gov)$/.test(params.get('go')||'')||params.has('cw')||params.has('pol'));
+   (SEC0||/^(crime|politics|gov|bands|directory)$/.test(params.get('go')||'')||params.has('cw')||params.has('pol'));
  const detail=(cur==='Crime Watch'&&params.has('cw'))||(cur==='Politics'&&params.has('pol'));
  try{if(!pending&&!detail&&!params.has('story')){
    const qs=routes[cur]?'?go='+routes[cur]:sec?'?section='+sec:'';
    if(location.search!==qs)history.replaceState(history.state,'',location.pathname+qs);
  }}catch(_){}
- if(cur!=='Now')mark.done=1;document.title=(cur&&cur!=='Now'?cur+' | ':'')+(C.title||document.title.split(' | ').pop())}
+ if(cur!=='Now')mark.done=1;document.title=(cur&&cur!=='Now'?(cur==='News'&&C.newsTab||cur)+' | ':'')+(C.title||document.title.split(' | ').pop())}
 function build(){const ae=document.activeElement,ss=ae&&ae.selectionStart,se=ae&&ae.selectionEnd;try{build0()}finally{if(ae&&ae!==document.body&&document.contains(ae)&&document.activeElement!==ae){try{ae.focus({preventScroll:true});if(ss!=null)ae.setSelectionRange(ss,se)}catch(_){}}}}
 function build0(){
  const m=document.querySelector('header.mast');
@@ -49,13 +49,13 @@ function build0(){
   w.innerHTML='<span class="k"><i></i>'+(C.k||'')+'</span><span class="n"'+(C.sz?' style="font-size:'+C.sz+'"':'')+'>'+(C.n||'')+'</span><span class="r"></span>';
   w.onclick=e=>{e.preventDefault();cur='Now';mark(true);nav('front')};(m.querySelector('div')||m).appendChild(w)}
  const n=document.getElementById('nav');
- if(n&&!n.querySelector('.nb27')){ITEMS.forEach(([t,fn],i)=>{const b=document.createElement('button');b.type='button';b.className=CL?'nb27 nb':'nb27';b.textContent=LABEL[t]||t;b.dataset.t=t;b.style.order=i;
+ if(n&&!n.querySelector('.nb27')){ITEMS.forEach(([t,fn],i)=>{const b=document.createElement('button');b.type='button';b.className=CL?'nb27 nb':'nb27';b.textContent=t==='News'&&C.newsTab||t;b.dataset.t=t;b.style.order=i;
   b.dataset.k=t.toLowerCase();b.onclick=()=>{let v0='';try{v0=STATE.view}catch(_){}if(t!==cur&&TABV[t]===v0&&history.state&&history.state.ep){try{history.replaceState(Object.assign({},history.state,{t27tab:cur,y:scrollY}),'');history.pushState(Object.assign({},history.state,{t27tab:t,y:0}),'',location.href)}catch(_){}}cur=t;mark(true);if(t!=='Tech')SF=null;n.classList.remove('open27');fn();if(t==='News'||t==='Tech')setTimeout(()=>{const h=document.querySelector('#news27 h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}},60)};n.appendChild(b)});
   const mb=document.createElement('button');mb.type='button';mb.className=CL?'nb27 more27 nb':'nb27 more27';mb.textContent='More';mb.style.order=50;mb.setAttribute('aria-expanded','false');mb.onclick=()=>{const o=n.classList.toggle('open27');mb.setAttribute('aria-expanded',String(o))};n.appendChild(mb);mark()}
  if(!document.querySelector('.skip27')){const s=document.createElement('a');s.className='skip27';s.href='#main27';s.textContent='Skip to content';document.body.insertBefore(s,document.body.firstChild)}
  const ft=document.querySelector('footer.site-footer');
  if(ft&&!ft.querySelector('.ft27')){const d=document.createElement('div');d.className='ft27';
-  d.innerHTML=(C.foot||[]).map(f=>'<button type="button" '+(f[1][0]==='#'?'data-c="'+f[1].slice(1)+'"':'data-g="'+f[1]+'"')+'>'+f[0]+'</button>').join('')+'<button type="button" data-dir="1">Business Directory</button><button type="button" data-g="privacy">Privacy &amp; Contact</button><a class="all27" href="/s/">All Stories</a><span class="cp">© '+new Date().getFullYear()+' '+(ED.publisher||C.title||C.n||'')+'</span>';
+  d.innerHTML=(C.foot||[]).map(f=>'<button type="button" '+(f[1][0]==='#'?'data-c="'+f[1].slice(1)+'"':'data-g="'+f[1]+'"')+'>'+f[0]+'</button>').join('')+'<button type="button" data-dir="1">'+(window.MUSIC27?'Music Directory':'Business Directory')+'</button><button type="button" data-g="privacy">Privacy &amp; Contact</button><a class="all27" href="/s/">All Stories</a><span class="cp">© '+new Date().getFullYear()+' '+(ED.publisher||C.title||C.n||'')+'</span>';
   d.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.dir){R.classList.toggle('dir27');return}if(b.dataset.c){const x=document.getElementById(b.dataset.c);if(x)x.click();return}cur='';mark();try{go(b.dataset.g)}catch(_){}});ft.insertBefore(d,ft.firstChild)}
  if(CL){ban27();hero();dedupe();cal1();labels();rails27();sec27();const nt=document.getElementById('navToggle');if(nt){nt.style.setProperty('display','none','important');const n2=document.getElementById('nav');if(n2){n2.style.setProperty('display','flex','important');n2.style.setProperty('flex-wrap','wrap','important');n2.removeAttribute('hidden');n2.classList.remove('closed','collapsed')}}return}
  ban27();hero();dedupe();cal1();labels();rails27();dress();fonts();sec27()}
@@ -70,7 +70,7 @@ addEventListener('resize',()=>{clearTimeout(ban27.t);ban27.t=setTimeout(ban27,12
 addEventListener('popstate',ev=>{const t=ev.state&&ev.state.t27tab;if(!t||t===cur||!TABV[t])return;cur=t;SF=t==='Tech'?TECHF:null;MODE=t==='Music'?'music':null;mark()});
 let lastSec='';R.style.setProperty('--brand',C.a||'#E10600');if(C.sec)R.style.setProperty('--a-ink',C.secInk||'#0B0D12');
 function sec27(){let v='';try{v=STATE.view}catch(_){return}
- const want=v==='front'?'Now':v==='stories'?(cur==='Tech'?'Tech':'News'):v==='cal'?(/^(Music|Calendar)$/.test(cur)?cur:'Calendar'):v==='visit'?'Explore':v==='crime'?'Crime Watch':v==='politics'?'Politics':v==='gov'?'Town Hall':null;
+ const want=v==='front'?'Now':v==='stories'?(cur==='Tech'?'Tech':'News'):v==='cal'?(/^(Music|Calendar)$/.test(cur)?cur:'Calendar'):v==='visit'?'Explore':v==='crime'?'Crime Watch':v==='politics'?'Politics':v==='bands'?'Bands':v==='dir'?'Music Directory':v==='search'?'Search':v==='gov'?'Town Hall':null;
  if(want&&want!==cur){cur=want;mark()}
  if(v!=='read'&&want){try{const h=history.state;if(h&&h.ep&&h.view===v&&h.t27tab!==cur)history.replaceState(Object.assign({},h,{t27tab:cur}),'')}catch(_){}}
  if(!C.sec)return;const k=v==='read'?lastSec:(want?want.toLowerCase():'');if(v!=='read')lastSec=k;
@@ -139,7 +139,7 @@ function news27(){let v='';try{v=STATE.view}catch(_){}R.classList.toggle('sec27'
  const day=d=>{if(!d)return '';const x=new Date(d+'T12:00:00');return x.toLocaleDateString('en-US',{month:'short',day:'numeric'})};
  const yd=ymd(new Date(Date.now()-864e5)),wk=ymd(new Date(Date.now()-6*864e5));
  const grp=d=>d>=td?'Today':d>=yd?'Yesterday':d>=wk?'Earlier this week':'Older';
- const isTech=cur==='Tech';const title=isTech?'Tech':'Music News';
+ const isTech=cur==='Tech';const title=isTech?'Tech':'Rhode Island Arts and Music News';
  const nd2=L.reduce((m,s)=>String(s.date||'')>m?String(s.date||''):m,'');const lead=(window.cwPri&&L.find(s=>cwPri(s)>0))||L.find(s=>s.lead&&String(s.date||'')>=nd2)||L.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))[0];const rest=L.filter(s=>s!==lead&&!s.rollout_undated).concat(L.filter(s=>s!==lead&&s.rollout_undated));
  const row=s=>'<a class="row27" href="?story='+encodeURIComponent(s.slug)+'" data-story="'+E(s.slug)+'"><h3 style="font-size:20px!important;line-height:1.25!important">'+E(s.title)+'</h3>'+(s.dek?'<p>'+E(s.dek)+'</p>':'')+(s.rollout_undated?'':'<span class="m">'+day(s.date)+(s.minutes>2?' · '+s.minutes+' min read':'')+'</span>')+'</a>';
  let html='<section id="news27" aria-labelledby="n27h"><h1 id="n27h" style="font-size:clamp(34px,4vw,48px)!important">'+title+'</h1><p class="cnt">'+(L.length?L.length+' stories, newest first':'No current '+(isTech?'tech ':'')+'stories.')+'</p>';
@@ -192,7 +192,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
  const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  let ALL,ar,AR,gcount;
  function refreshEvents(){
-   ALL=dedupeEvents(MU?U.filter(e=>e&&e.date>=td&&e.artists&&gname(e.genre)&&!/\b(bingo|trivia|karaoke|yoga|paint|craft|story ?time|workshop|class)\b/i.test(e.artists)&&!/^(support|worship|sports|family|community|recreation|volunteer|civic|drag)$/i.test(e.genre||'')):U.filter(e=>e&&e.date>=td&&e.artists&&!NO.test(e.genre||'')&&!NOT.test(e.artists)));
+   ALL=dedupeEvents(MU?U.filter(e=>e&&e.date>=td&&e.artists&&gname(e.genre)&&!/\b(bingo|trivia|karaoke|yoga|paint|craft|story ?time|workshop|class)\b/i.test(e.artists)&&!/^(support|worship|sports|family|community|recreation|volunteer|civic|drag)$/i.test(e.genre||'')):U.filter(e=>e&&e.date>=td&&e.artists&&!NO.test(e.genre||'')&&!NOT.test(e.artists)&&!(window.MUSIC27&&MUSIC27(e))));
    ALL.forEach(e=>{if(/^(paid|tba|tbd|varies|see site|n\/a)$/i.test(String(e.price||'').trim()))e.price=''});
    ar=e=>area27(e.hood||e.venue);if(new Set(ALL.map(ar)).size<3)ar=e=>String(e.venue||'').split(' / ')[0];const areas={};ALL.forEach(e=>{const a=ar(e);if(a)areas[a]=(areas[a]||0)+1});
    AR=Object.keys(areas).sort((x,y)=>(/^Nearby/.test(x)-/^Nearby/.test(y))||areas[y]-areas[x]);
@@ -203,7 +203,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
  const GLoptions=()=>GL.map(n=>gcount[n]?'<option value="'+E(n)+'"'+(M27.g===n?' selected':'')+'>'+E(n)+' ('+gcount[n]+')</option>':'').join('');
  let L=[];try{L=STORIES.filter(s=>!MU||s.topic==='music'||/^nat-.*(tour|album|music)/.test(s.slug)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))}catch(_){}
  const tOpt=[['tonight',MU?'Tonight':'Today'],['tomorrow','Tomorrow'],['weekend','This weekend'],['week','Next 7 days'],['all','All upcoming']];
- host.innerHTML='<section id="music27" data-m27="'+K+'" aria-labelledby="m27h"><h1 id="m27h" style="font-size:clamp(34px,4vw,48px)!important">'+(MU?'Music Calendar':'Other Events')+'</h1>'+
+ host.innerHTML='<section id="music27" data-m27="'+K+'" aria-labelledby="m27h"><h1 id="m27h" style="font-size:clamp(34px,4vw,48px)!important">'+(MU?'Music':window.MUSIC27?'Other Events':'Calendar')+'</h1>'+
   '<div class="ctl27" role="group" aria-label="Filter '+W1+'s">'+
   '<div class="dt27" role="group" aria-label="Date">'+tOpt.map(([k,t])=>'<button type="button" data-d="'+k+'" aria-pressed="'+(M27.d===k)+'">'+t+'</button>').join('')+'</div>'+
   '<div class="sel27"><label>Where<select data-k="a"><option value="">Everywhere</option>'+ARoptions()+'</select></label>'+
@@ -213,18 +213,20 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
   (MU&&L.length?'<section class="cov27" aria-labelledby="cov27h"><h2 id="cov27h" class="lh">Latest music coverage</h2>'+L.slice(0,6).map(s=>'<a class="row27" href="?story='+encodeURIComponent(s.slug)+'" data-story="'+E(s.slug)+'"><h3 style="font-size:20px!important">'+E(s.title)+'</h3>'+(s.dek?'<p>'+E(s.dek)+'</p>':'')+'</a>').join('')+'</section>':'')+
   '<p class="note27">Listings come from organizers’ public pages and are updated daily. Times and prices can change, so check with the venue before you go.</p></section>';
  const ctl=host.querySelector('.ctl27');
- const shortcuts=[];
+ const shortcuts=[];if(!MU&&window.MUSIC27)shortcuts.push(['/','Rhode Island Music Calendar']);
  if(!MU && document.querySelector('a[href="/major-events/"]'))shortcuts.push(['/major-events/','Major Events & Tickets']);
- if(MU && document.getElementById('music-links'))shortcuts.push(['/#music-links','Seattle music directory']);
+ if(MU && document.getElementById('music-links'))shortcuts.push(['/#music-links','Rhode Island bands']);
  if(shortcuts.length){
    const links=document.createElement('div');links.className='edition-links';
    for(const [href,title] of shortcuts){const a=document.createElement('a');a.href=href;a.textContent=title;links.append(a)}
    ctl.before(links);
  }
  const di=ctl.querySelector('input[type=date]');if(!CL)ctl.querySelectorAll('select,input').forEach(x=>x.style.setProperty('font-family','Geist,system-ui,sans-serif','important'));di.onchange=()=>{M27.dt=di.value;M27.n=150;if(M27.dt){M27.d='';ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed','false'))}else{M27.d='week';ctl.querySelector('[data-d=week]').setAttribute('aria-pressed','true')}draw()};
- ctl.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{M27.d=b.dataset.d;M27.dt='';di.value='';M27.n=150;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
+ ctl.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{M27.d=b.dataset.d;M27.auto=0;M27.dt='';di.value='';M27.n=150;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
  ctl.querySelectorAll('select').forEach(s=>s.onchange=()=>{M27[s.dataset.k]=s.value;M27.n=150;draw()});
- const qi=ctl.querySelector('input[type=search]');let qt;qi.oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{M27.q=qi.value;draw()},120)};
+ /* typing a search looks through every upcoming date, not just the next 7 days (owner, Dec 21, 2026); clearing it goes back */
+ const wide=()=>{const on=!!qi.value.trim();if(on&&M27.d==='week'&&!M27.dt){M27.d='all';M27.auto=1}else if(!on&&M27.auto){if(M27.d==='all'&&!M27.dt)M27.d='week';M27.auto=0}else return;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.d===M27.d&&!M27.dt)))};
+ const qi=ctl.querySelector('input[type=search]');let qt;qi.oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{M27.q=qi.value;wide();draw()},120)};
  // A slow calendar download must not replace the user's active search field.
  host.querySelector('#music27').addEventListener('calendarfeed',()=>{
    refreshEvents();
@@ -241,11 +243,11 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
  const big=/garden|arena|center|centre|stadium|amphitheat|pavilion|hall|theat|ballroom|paramount|steel|terminal 5|beacon|apollo|town hall|ppac|showbox|moore|paramount|vets/i;
  const foldSearch=s=>String(s||'').normalize('NFD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/['‘’]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
  function draw(){const [f,t]=range();const q=foldSearch(M27.q),terms=q.split(' ');
-  const matches=e=>{const value=foldSearch([e.artists,e.venue,e.hood].filter(Boolean).join(' '));return terms.every(term=>value.includes(term))};
+  const matches=e=>{const value=foldSearch([e.artists,e.venue,e.hood,e.genre,gn(e)].filter(Boolean).join(' '));return terms.every(term=>value.includes(term))};
   const R2=ALL.filter(e=>e.date>=f&&e.date<=t&&(M27.g?gn(e)===M27.g:(MU||q||gn(e)!=='Volunteer'))&&(!M27.a||ar(e)===M27.a)&&(!q||matches(e))).sort((a,b)=>a.date.localeCompare(b.date)||((eventTime(a.time)??9999)-(eventTime(b.time)??9999)));
   /* address keeps the choices */
   try{const u=new URLSearchParams();u.set('section',K);if(M27.dt)u.set('dt',M27.dt);else if(M27.d!=='week')u.set('d',M27.d);if(M27.g)u.set('g',M27.g);if(M27.a)u.set('a',M27.a);if(M27.q)u.set('q',M27.q);history.replaceState(history.state,'','?'+u.toString())}catch(_){}
-  const pk=host.querySelector('.pick27');const tn=ALL.filter(e=>e.date===td);const p=MU&&(M27.d==='tonight'||M27.d==='week')?(tn.find(e=>big.test(e.venue||''))||tn[0]):null;
+  const pk=host.querySelector('.pick27');const tn=ALL.filter(e=>e.date===td);const p=null; /* no picks (owner, Dec 21, 2026) */
   pk.innerHTML=p&&!q&&!M27.g&&!M27.a?'<a class="pk27" href="'+E(p.url||'#')+'"><span class="k">Tonight’s pick</span><span class="t">'+E(p.artists)+'</span><span class="v">'+E([p.time||'Time not listed',p.venue,area27(p.hood)].filter(Boolean).join(' · '))+(p.price?' · '+E(p.price):'')+'</span><span class="go">'+linkLabel(p.url)+' →</span></a>':'';
   const box=host.querySelector('.res27');
   if(!R2.length){const act=[];if(M27.dt)act.push(['d',new Date(M27.dt+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric'})]);else if(M27.d!=='all')act.push(['d',tOpt.find(x=>x[0]===M27.d)[1]]);if(M27.g)act.push(['g',M27.g]);if(M27.a)act.push(['a',M27.a]);if(M27.q)act.push(['q','“'+M27.q+'”']);
@@ -282,7 +284,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
  const gcount={};ALL.forEach(e=>{const n=gn(e);gcount[n]=(gcount[n]||0)+1});
  let L=[];try{L=STORIES.filter(s=>!MU||s.topic==='music'||/^nat-.*(tour|album|music)/.test(s.slug)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))}catch(_){}
  const tOpt=[['tonight',MU?'Tonight':'Today'],['tomorrow','Tomorrow'],['weekend','This weekend'],['week','Next 7 days'],['all','All upcoming']];
- host.innerHTML='<section id="music27" data-m27="'+K+'" aria-labelledby="m27h"><h1 id="m27h" style="font-size:clamp(34px,4vw,48px)!important">'+(MU?'Music Calendar':'Other Events')+'</h1>'+
+ host.innerHTML='<section id="music27" data-m27="'+K+'" aria-labelledby="m27h"><h1 id="m27h" style="font-size:clamp(34px,4vw,48px)!important">'+(MU?'Music':'Calendar')+'</h1>'+
   '<div class="ctl27" role="group" aria-label="Filter '+W1+'s">'+
   '<div class="dt27" role="group" aria-label="Date">'+tOpt.map(([k,t])=>'<button type="button" data-d="'+k+'" aria-pressed="'+(M27.d===k)+'">'+t+'</button>').join('')+'</div>'+
   '<div class="sel27"><label>Where<select data-k="a"><option value="">Everywhere</option>'+AR.map(a=>'<option'+(M27.a===a?' selected':'')+'>'+E(a)+'</option>').join('')+'</select></label>'+
@@ -293,9 +295,11 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
   '<p class="note27">Listings come from organizers’ public pages and are updated daily. Times and prices can change, so check with the venue before you go.</p></section>';
  const ctl=host.querySelector('.ctl27');
  const di=ctl.querySelector('input[type=date]');if(!CL)ctl.querySelectorAll('select,input').forEach(x=>x.style.setProperty('font-family','Geist,system-ui,sans-serif','important'));di.onchange=()=>{M27.dt=di.value;M27.n=150;if(M27.dt){M27.d='';ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed','false'))}else{M27.d='week';ctl.querySelector('[data-d=week]').setAttribute('aria-pressed','true')}draw()};
- ctl.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{M27.d=b.dataset.d;M27.dt='';di.value='';M27.n=150;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
+ ctl.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{M27.d=b.dataset.d;M27.auto=0;M27.dt='';di.value='';M27.n=150;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
  ctl.querySelectorAll('select').forEach(s=>s.onchange=()=>{M27[s.dataset.k]=s.value;M27.n=150;draw()});
- const qi=ctl.querySelector('input[type=search]');let qt;qi.oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{M27.q=qi.value;draw()},120)};
+ /* typing a search looks through every upcoming date, not just the next 7 days (owner, Dec 21, 2026); clearing it goes back */
+ const wide=()=>{const on=!!qi.value.trim();if(on&&M27.d==='week'&&!M27.dt){M27.d='all';M27.auto=1}else if(!on&&M27.auto){if(M27.d==='all'&&!M27.dt)M27.d='week';M27.auto=0}else return;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.d===M27.d&&!M27.dt)))};
+ const qi=ctl.querySelector('input[type=search]');let qt;qi.oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{M27.q=qi.value;wide();draw()},120)};
  host.querySelectorAll('.cov27 a[data-story]').forEach(a=>a.addEventListener('click',ev=>{if(!(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button)){ev.preventDefault();setTimeout(()=>{try{history.replaceState(history.state,'','?story='+encodeURIComponent(a.dataset.story))}catch(_){}},300)}}));
  const linkLabel=u=>'Event details';const aLab=e=>' aria-label="'+E('Event details: '+(e.artists||'')+(e.date?', '+new Date(e.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):''))+'"';
  const range=()=>{const n=new Date(),t=ymd(n),a=k=>ymd(new Date(n.getTime()+k*864e5));const dow=new Date(t+'T12:00:00').getDay();
@@ -305,7 +309,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
   const R2=ALL.filter(e=>e.date>=f&&e.date<=t&&(M27.g?gn(e)===M27.g:(MU||q||gn(e)!=='Volunteer'))&&(!M27.a||ar(e)===M27.a)&&(!q||(e.artists+' '+e.venue+' '+(e.hood||'')).toLowerCase().includes(q))).sort((a,b)=>a.date.localeCompare(b.date)||(window.__tm?(__tm(a.time)??9999)-(__tm(b.time)??9999):0));
   /* address keeps the choices */
   try{const u=new URLSearchParams();u.set('section',K);if(M27.dt)u.set('dt',M27.dt);else if(M27.d!=='week')u.set('d',M27.d);if(M27.g)u.set('g',M27.g);if(M27.a)u.set('a',M27.a);if(M27.q)u.set('q',M27.q);history.replaceState(history.state,'','?'+u.toString())}catch(_){}
-  const pk=host.querySelector('.pick27');const tn=ALL.filter(e=>e.date===td);const p=MU&&(M27.d==='tonight'||M27.d==='week')?(tn.find(e=>big.test(e.venue||''))||tn[0]):null;
+  const pk=host.querySelector('.pick27');const tn=ALL.filter(e=>e.date===td);const p=null; /* no picks (owner, Dec 21, 2026) */
   pk.innerHTML=p&&!q&&!M27.g&&!M27.a?'<a class="pk27" href="'+E(p.url||'#')+'"><span class="k">Tonight’s pick</span><span class="t">'+E(p.artists)+'</span><span class="v">'+E([p.time||'Time not listed',p.venue,area27(p.hood)].filter(Boolean).join(' · '))+(p.price?' · '+E(p.price):'')+'</span><span class="go">'+linkLabel(p.url)+' →</span></a>':'';
   const box=host.querySelector('.res27');
   if(!R2.length){const act=[];if(M27.dt)act.push(['d',new Date(M27.dt+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric'})]);else if(M27.d!=='all')act.push(['d',tOpt.find(x=>x[0]===M27.d)[1]]);if(M27.g)act.push(['g',M27.g]);if(M27.a)act.push(['a',M27.a]);if(M27.q)act.push(['q','“'+M27.q+'”']);
@@ -341,7 +345,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
  const gcount={};ALL.forEach(e=>{const n=gn(e);gcount[n]=(gcount[n]||0)+1});
  let L=[];try{L=STORIES.filter(s=>!MU||s.topic==='music'||/^nat-.*(tour|album|music)/.test(s.slug)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))}catch(_){}
  const tOpt=[['tonight',MU?'Tonight':'Today'],['tomorrow','Tomorrow'],['weekend','This weekend'],['week','Next 7 days'],['all','All upcoming']];
- host.innerHTML='<section id="music27" data-m27="'+K+'" aria-labelledby="m27h"><h1 id="m27h" style="font-size:clamp(34px,4vw,48px)!important">'+(MU?'Music Calendar':'Other Events')+'</h1>'+
+ host.innerHTML='<section id="music27" data-m27="'+K+'" aria-labelledby="m27h"><h1 id="m27h" style="font-size:clamp(34px,4vw,48px)!important">'+(MU?'Music':'Calendar')+'</h1>'+
   '<div class="ctl27" role="group" aria-label="Filter '+W1+'s">'+
   '<div class="dt27" role="group" aria-label="Date">'+tOpt.map(([k,t])=>'<button type="button" data-d="'+k+'" aria-pressed="'+(M27.d===k)+'">'+t+'</button>').join('')+'</div>'+
   '<div class="sel27"><label>Where<select data-k="a"><option value="">Everywhere</option>'+AR.map(a=>'<option'+(M27.a===a?' selected':'')+'>'+E(a)+'</option>').join('')+'</select></label>'+
@@ -353,16 +357,18 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
  const ctl=host.querySelector('.ctl27');
  const shortcuts=[];
  if(!MU && document.querySelector('a[href="/major-events/"]'))shortcuts.push(['/major-events/','Major Events & Tickets']);
- if(MU && document.getElementById('music-links'))shortcuts.push(['/#music-links','Seattle music directory']);
+ if(MU && document.getElementById('music-links'))shortcuts.push(['/#music-links','Rhode Island bands']);
  if(shortcuts.length){
    const links=document.createElement('div');links.className='edition-links';
    for(const [href,title] of shortcuts){const a=document.createElement('a');a.href=href;a.textContent=title;links.append(a)}
    ctl.before(links);
  }
  const di=ctl.querySelector('input[type=date]');if(!CL)ctl.querySelectorAll('select,input').forEach(x=>x.style.setProperty('font-family','Geist,system-ui,sans-serif','important'));di.onchange=()=>{M27.dt=di.value;M27.n=150;if(M27.dt){M27.d='';ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed','false'))}else{M27.d='week';ctl.querySelector('[data-d=week]').setAttribute('aria-pressed','true')}draw()};
- ctl.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{M27.d=b.dataset.d;M27.dt='';di.value='';M27.n=150;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
+ ctl.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{M27.d=b.dataset.d;M27.auto=0;M27.dt='';di.value='';M27.n=150;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
  ctl.querySelectorAll('select').forEach(s=>s.onchange=()=>{M27[s.dataset.k]=s.value;M27.n=150;draw()});
- const qi=ctl.querySelector('input[type=search]');let qt;qi.oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{M27.q=qi.value;draw()},120)};
+ /* typing a search looks through every upcoming date, not just the next 7 days (owner, Dec 21, 2026); clearing it goes back */
+ const wide=()=>{const on=!!qi.value.trim();if(on&&M27.d==='week'&&!M27.dt){M27.d='all';M27.auto=1}else if(!on&&M27.auto){if(M27.d==='all'&&!M27.dt)M27.d='week';M27.auto=0}else return;ctl.querySelectorAll('[data-d]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.d===M27.d&&!M27.dt)))};
+ const qi=ctl.querySelector('input[type=search]');let qt;qi.oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{M27.q=qi.value;wide();draw()},120)};
  host.querySelectorAll('.cov27 a[data-story]').forEach(a=>a.addEventListener('click',ev=>{if(!(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button)){ev.preventDefault();setTimeout(()=>{try{history.replaceState(history.state,'','?story='+encodeURIComponent(a.dataset.story))}catch(_){}},300)}}));
  const linkLabel=u=>'Event details';
  const range=()=>{const n=new Date(),t=ymd(n),a=k=>shiftDay(t,k);const dow=new Date(t+'T12:00:00').getDay();
@@ -372,7 +378,7 @@ function music27(){let v='';try{v=STATE.view}catch(_){}const K=cur==='Music'?'mu
   const R2=ALL.filter(e=>e.date>=f&&e.date<=t&&(M27.g?gn(e)===M27.g:(MU||q||gn(e)!=='Volunteer'))&&(!M27.a||ar(e)===M27.a)&&(!q||(e.artists+' '+e.venue+' '+(e.hood||'')).toLowerCase().includes(q))).sort((a,b)=>a.date.localeCompare(b.date)||((eventTime(a.time)??9999)-(eventTime(b.time)??9999)));
   /* address keeps the choices */
   try{const u=new URLSearchParams();u.set('section',K);if(M27.dt)u.set('dt',M27.dt);else if(M27.d!=='week')u.set('d',M27.d);if(M27.g)u.set('g',M27.g);if(M27.a)u.set('a',M27.a);if(M27.q)u.set('q',M27.q);history.replaceState(history.state,'','?'+u.toString())}catch(_){}
-  const pk=host.querySelector('.pick27');const tn=ALL.filter(e=>e.date===td);const p=MU&&(M27.d==='tonight'||M27.d==='week')?(tn.find(e=>big.test(e.venue||''))||tn[0]):null;
+  const pk=host.querySelector('.pick27');const tn=ALL.filter(e=>e.date===td);const p=null; /* no picks (owner, Dec 21, 2026) */
   pk.innerHTML=p&&!q&&!M27.g&&!M27.a?'<a class="pk27" href="'+E(p.url||'#')+'"><span class="k">Tonight’s pick</span><span class="t">'+E(p.artists)+'</span><span class="v">'+E([p.time||'Time not listed',p.venue,area27(p.hood)].filter(Boolean).join(' · '))+(p.price?' · '+E(p.price):'')+'</span><span class="go">'+linkLabel(p.url)+' →</span></a>':'';
   const box=host.querySelector('.res27');
   if(!R2.length){const act=[];if(M27.dt)act.push(['d',new Date(M27.dt+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric'})]);else if(M27.d!=='all')act.push(['d',tOpt.find(x=>x[0]===M27.d)[1]]);if(M27.g)act.push(['g',M27.g]);if(M27.a)act.push(['a',M27.a]);if(M27.q)act.push(['q','“'+M27.q+'”']);
@@ -405,7 +411,8 @@ function pool2(){let P=[];try{P=window.jtEvPool?jtEvPool():[]}catch(_){}let U=[]
  U.filter(e=>e&&e.date>=td&&e.artists&&!SK.test(e.genre||'')).slice(0,80).forEach(e=>{const t=String(e.artists).trim();if(have.has(t.toLowerCase()))return;have.add(t.toLowerCase());P.push({bigText:t,name:e.venue||'',when:e.time||'',href:e.url||'#',ext:1,ev:e})});return P}
 let R27sig='';
 function fitRails(){const box=document.getElementById('rails27'),w=document.querySelector('.wrap'),c=document.getElementById('main27')||document.getElementById('view');if(!box||!w||!c)return;
- if(document.getElementById('cw27')){/* the crime page holds Crime Watch only, as in Seattle (owner, Dec 21, 2026) */['max-width','margin-left','margin-right'].forEach(k=>c.style.removeProperty(k));box.style.setProperty('display','none','important');return}
+ if(document.getElementById('cw27')){/* the crime page holds Crime Watch only (owner, Dec 21, 2026) */['max-width','margin-left','margin-right'].forEach(k=>c.style.removeProperty(k));box.style.setProperty('display','none','important');return}
+ if(R.hasAttribute('data-p1')){/* page one is the Music page: no side cards (owner, Dec 21, 2026) */['max-width','margin-left','margin-right'].forEach(k=>c.style.removeProperty(k));box.style.setProperty('display','none','important');return}
  const W=w.getBoundingClientRect();if(innerWidth<900||W.width<760){c.style.removeProperty('max-width');box.style.setProperty('display','none','important');return}
  const want=Math.round(Math.max(150,Math.min(250,W.width*.17)));c.style.setProperty('max-width',Math.round(W.width-2*(want+30))+'px','important');c.style.setProperty('margin-left','auto','important');c.style.setProperty('margin-right','auto','important');
  const M=c.getBoundingClientRect();const gl=M.left-W.left-16,gr=W.right-M.right-16;const cw=Math.min(250,gl,gr);
@@ -427,7 +434,7 @@ function refitRails(){try{watchRails();const box=document.getElementById('rails2
 addEventListener('load',refitRails);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(refitRails);
 [300,1200,2600].forEach(ms=>setTimeout(refitRails,ms));
-function rails27(){const w=document.querySelector('.wrap');if(!w)return;let box=document.getElementById('rails27');
+function rails27(){/* music site: no event cards beside the page */if(window.MUSIC27)return;const w=document.querySelector('.wrap');if(!w)return;let box=document.getElementById('rails27');
  const P=pool2();
  const anchor=(!ED.town&&document.getElementById('hero27'))||document.getElementById('main27')||document.getElementById('view');if(!anchor)return;
  const top=Math.max(0,Math.round(anchor.getBoundingClientRect().top-w.getBoundingClientRect().top));
@@ -506,7 +513,7 @@ addEventListener('popstate',()=>{const was=inRead,s=lastRead;if(!was||!s)return;
  [450,900,1600,2600].forEach(t=>setTimeout(put,t))})})();
 
 /* Business Directory: a small link in the top strip that opens the directory */
-(()=>{const add=()=>{const bar=document.querySelector('.clsbar.top');if(!bar||bar.querySelector('.biz27'))return;const a=document.createElement('a');a.className='biz27';a.href='#';a.textContent='Business Directory';a.addEventListener('click',e=>{e.preventDefault();const d=document.querySelector('button[data-dir]')||document.getElementById('dirNb');if(d)d.click()});const u=bar.querySelector('.upd27');bar.insertBefore(a,u||null)};
+(()=>{const add=()=>{const bar=document.querySelector('.clsbar.top');if(!bar||bar.querySelector('.biz27'))return;const a=document.createElement('a');a.className='biz27';a.href='#';a.textContent=window.MUSIC27?'Music Directory':'Business Directory';a.addEventListener('click',e=>{e.preventDefault();const d=document.querySelector('button[data-dir]')||document.getElementById('dirNb');if(d)d.click()});const u=bar.querySelector('.upd27');bar.insertBefore(a,u||null)};
 new MutationObserver(add).observe(document.documentElement,{childList:true,subtree:true});add()})();
 
 /* Keep the direct publisher email as a fallback when native dialogs are unavailable. */

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><link rel="stylesheet" href="/network-type.css?v=20261214a">
-<style>@layer tilefit;</style><script src="/onecase.js?v=1222c"></script>
+<style>@layer gdrPrint;</style><style>@layer tilefit;</style><script src="/onecase.js?v=1222c"></script>
 <script src="fpns.js?v=2"></script><meta charset="utf-8"><script id="sharedTime">window.__tm=function(t){t=String(t||"").trim().toLowerCase();if(!t)return null;if(/^noon\b/.test(t))return 720;if(/^midnight\b/.test(t))return 0;var m=/^(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?/.exec(t);if(!m)return null;var h=+m[1],mi=+(m[2]||0);if(h>23||mi>59)return null;if(m[3]){if(h<1||h>12)return null;h=h%12+(m[3][0]==="p"?12:0)}else if(!m[2])return null;return h*60+mi};</script>
 <base href="/">
 <script id="fetchOnce">/* Page scripts share one download of each data file per minute. */(()=>{const f=window.fetch,m=new Map(),re=/^(?:\/|\.\/)?data\/[\w-]+\.json(?:\?\d+)?$/;window.fetch=function(u,o){if(typeof u!=='string'||(o&&o.method&&o.method!=='GET')||!re.test(u))return f.apply(this,arguments);const k=u.split('?')[0].replace(/^\.?\//,''),t=Date.now(),h=m.get(k);if(h&&t-h.t<6e4)return h.p.then(r=>r.clone());const p=f.call(this,u,o);m.set(k,{t,p});p.catch(()=>m.delete(k));return p.then(r=>r.clone())}})();</script>
@@ -425,7 +425,7 @@ html body *[style*="background:#FFFFFF"],html body *[style*="background-color:#F
 }
 </style>
 <link rel="stylesheet" href="press.css?v=03d2524b55a1">
-<script src="edition27.js?v=c1594cd344e0"></script>
+<script src="edition27.js?v=1222m"></script>
 <script src="press.js?v=d6645e7ab7e9" data-edition="hurricane" defer></script>
 <style id="dg-archive-banner">
 /* Front page archive search banner */
@@ -443,7 +443,7 @@ html body .mid>a.dg-archive-link{width:100%!important}
 <link rel="stylesheet" href="/radio-watch.css?v=1"></head>
 <body>
 <noscript><p style="margin:0;padding:10px 14px;background:#E8000B;color:#fff;font:16px/1.5 Georgia,serif">Emergency: call 911. Crisis counseling 24/7: call or text 988 (988lifeline.org). Rhode Island BH Link, adults 18+: 401-414-5465. Kids&#8217; Link RI: 855-543-5465.</p></noscript>
-<title>Rhode Island Hurricane</title><script>window.T27={"a": "#E8000B", "k": "Rhode Island", "n": "HURRICANE", "tz": "America/New_York", "skin": "nautical", "sec": {"now": "#FF2D2D", "news": "#2F8CFF", "music": "#FF8A00", "tech": "#22C55E", "calendar": "#B65CFF", "explore": "#FFD400"}, "secFill": {"now": "#D41C1C", "news": "#1F66D1", "tech": "#13853F", "calendar": "#8A3FD6"}, "kTop": true}</script><script src="theme27.js?v=1222a"></script>
+<title>Rhode Island Hurricane</title><script>window.T27={"a": "#E8000B", "k": "Rhode Island", "n": "HURRICANE", "tz": "America/New_York", "skin": "nautical", "sec": {"now": "#FF2D2D", "news": "#2F8CFF", "music": "#FF8A00", "tech": "#22C55E", "calendar": "#B65CFF", "explore": "#FFD400"}, "secFill": {"now": "#D41C1C", "news": "#1F66D1", "tech": "#13853F", "calendar": "#8A3FD6"}, "kTop": true, "newsTab": "Rhode Island Arts and Music News"}</script><script src="theme27.js?v=1222m"></script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2044,23 +2044,24 @@ document.addEventListener('click',async e=>{
     try{await DB.doc('stories/'+CM.slug+'/comments/'+id).delete();for(const k of CM.list.filter(x=>x.parent===id)){await DB.doc('stories/'+CM.slug+'/comments/'+k.id).delete()}}catch(x){}return}
 },true);
 
-function render(){if(typeof STATE!=='undefined'&&['tech','bands','venues','scene','bars','inbox'].includes(STATE.view)&&!(STATE.view==='inbox'&&window.OWNER))STATE.view='front';
+function render(){if(typeof STATE!=='undefined'&&['tech','venues','scene','bars','inbox'].includes(STATE.view)&&!(STATE.view==='inbox'&&window.OWNER))STATE.view='front';
   const v=STATE.view;
   {const cs=document.getElementById('coverSlot');if(cs)cs.innerHTML=v==='front'?vCover(CUR):''}
   {const sb=document.getElementById('seaBanner');if(sb){const CV=new Set(((typeof CUR!=='undefined'&&CUR&&CUR.lines)||[]).map(l=>l[0]));const L=STORIES.find(x=>!CV.has(x.slug)&&!(typeof FEATURES!=='undefined'&&FEATURES.has(x.slug)));sb.innerHTML=false&&L?`<button type="button" class="spr sea-spr${L.breaking?' brk':''}" data-story="${L.slug}"><span class="spr-tag">${L.breaking?'BREAKING NEWS · RHODE ISLAND':'RHODE ISLAND · TOP STORY'}</span><span><b>${esc(L.title)}</b><small>${esc(L.dek)}</small></span><span class="spr-go">Read it →</span></button>`:''}}
   try{window['ga-disable-G-0SRZ2YPEXK']=v==='mh'}catch(_){}
-  $('#view').innerHTML=`<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:16px">${v==='recovery'?(window.vRecovery?(window.helpBar?'<div class="hp" style="padding:0 4px">'+helpBar('recovery')+'</div>':'')+vRecovery():''):v==='front'?vFront():v==='stories'?vStories():v==='bars'?vBars():v==='venues'?vVenues():v==='bands'?vBands():v==='holiday'?(window.vHoliday?vHoliday():''):v==='help'?(window.vHelp?vHelp():''):v==='mh'?(window.vMH?vMH():''):v==='gov'?(window.vGov?vGov():''):v==='ccri'?(window.vCcri?vCcri():''):v==='emails'?(window.vEmails?vEmails():''):v==='jobs'?(window.vJobs?vJobs():''):v==='majors'?(window.vMajors?vMajors():''):v==='seniorjobs'?(window.vSeniorJobs?vSeniorJobs():''):v==='techjobs'?(window.vTechJobs?vTechJobs():''):v==='aijobs'?(window.vAIJobs?vAIJobs():''):v==='remotejobs'?(window.vRemoteJobs?vRemoteJobs():''):v==='alljobs'?(window.vAllJobs?vAllJobs():''):v==='grants'?(window.vGrants?vGrants():''):v==='visit'?vVisit():v==='tech'?vTech():v==='politics'?(window.vPolitics?vPolitics():''):v==='ent'?(window.vEnt?vEnt():''):v==='crime'?vCrime():v==='cal'?vCal():v==='scene'?vScene():v==='privacy'?vPrivacy():v==='submit'?vSubmit():v==='inbox'?vInbox():v==='read'?vReader(STATE.story):v==='search'?vSearch(STATE.q||''):vFront()}</div>`;
+  $('#view').innerHTML=`<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:16px">${v==='recovery'?(window.vRecovery?(window.helpBar?'<div class="hp" style="padding:0 4px">'+helpBar('recovery')+'</div>':'')+vRecovery():''):v==='front'?vFront():v==='stories'?vStories():v==='bars'?vBars():v==='venues'?vVenues():v==='bands'?'<div id="bandsHost"></div>':v==='dir'?'<div id="dirHost"></div>':v==='holiday'?(window.vHoliday?vHoliday():''):v==='help'?(window.vHelp?vHelp():''):v==='mh'?(window.vMH?vMH():''):v==='gov'?(window.vGov?vGov():''):v==='ccri'?(window.vCcri?vCcri():''):v==='emails'?(window.vEmails?vEmails():''):v==='jobs'?(window.vJobs?vJobs():''):v==='majors'?(window.vMajors?vMajors():''):v==='seniorjobs'?(window.vSeniorJobs?vSeniorJobs():''):v==='techjobs'?(window.vTechJobs?vTechJobs():''):v==='aijobs'?(window.vAIJobs?vAIJobs():''):v==='remotejobs'?(window.vRemoteJobs?vRemoteJobs():''):v==='alljobs'?(window.vAllJobs?vAllJobs():''):v==='grants'?(window.vGrants?vGrants():''):v==='visit'?vVisit():v==='tech'?vTech():v==='politics'?(window.vPolitics?vPolitics():''):v==='ent'?(window.vEnt?vEnt():''):v==='crime'?vCrime():v==='cal'?vCal():v==='scene'?vScene():v==='privacy'?vPrivacy():v==='submit'?vSubmit():v==='inbox'?vInbox():v==='read'?vReader(STATE.story):v==='search'?'<div id="searchHost"></div>':vFront()}</div>`;
   document.querySelectorAll('#nav .nb').forEach(b=>b.toggleAttribute('aria-current',b.dataset.go===(v==='read'?STATE.prev:v))||b.setAttribute('aria-current','page'));
   document.querySelectorAll('#nav .nb').forEach(b=>{if(b.dataset.go===(v==='read'?STATE.prev:(v==='mh'||v==='seniors'||v==='recovery')?'help':v))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
   if(v==='submit') wireSubmit();
   if(v==='advertise') wireAd();
   if(v==='venues'&&!STATE.vsel) paintVenues();
-  if(v==='bands'&&!STATE.bsel) paintBands();
+  if(v==='dir'&&window.DIR27) DIR27.mount(document.getElementById('dirHost'));
+  if(v==='search'&&window.SEARCH27) SEARCH27.mount();
   if(v==='read') watchCmts(STATE.story);
   if(v==='read'){const vd=document.querySelector('.reader.emma video');if(vd){vd.preload='auto';const p=vd.play();if(p&&p.catch)p.catch(()=>{vd.muted=true;vd.play().catch(()=>{})})}}
 }
 function top_(){const y=$('#view').getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo({top:Math.max(0,y),behavior:'instant'})}
-function go(v){if(v!=='read'&&v!=='search')STATE.prev=v;STATE.view=v;render();top_();}
+function go(v){/* the simple Seattle layout (owner, Dec 21, 2026): bands, news and the music calendar live on page one only */if(/^(visit|tech|ent|bars|scene|venues)$/.test(v))v='front';if(v==='bands'||v==='covers'){window.BKIND=v==='covers'?'cover':'original';if(window.BANDS27)BANDS27.kind(BKIND);v='front';window.P1JUMP='#bandsHost'}else if(v==='stories'){v='front';window.P1JUMP='#page1 .p1-news'}else if(v==='gigs'){v='front';window.P1JUMP='#page1 .p1-gigs'}if(v!=='read'&&v!=='search')STATE.prev=v;STATE.view=v;render();top_();}
 document.addEventListener('click',e=>{
   const zm=e.target.closest('[data-zoom]'); if(zm){const d=document.createElement('div');d.className='zoom';d.innerHTML=`<img src="${zm.dataset.zoom}" alt="Rhode Island Hurricane, full size">`;d.onclick=()=>d.remove();document.body.appendChild(d);return}
   if(e.target.closest('.zoom'))return;
@@ -2256,7 +2257,7 @@ const SFX=(function(){let ctx=null,out=null,on=true,last=0;try{on=localStorage.g
 (()=>{let last=null;setInterval(()=>{const t=[...document.querySelectorAll('.vtile')];if(!t.length||document.hidden)return;if(last)last.classList.remove('lit');const n=t[Math.floor(Math.random()*t.length)];if(n.matches(':hover'))return;n.classList.add('lit');last=n;setTimeout(()=>n.classList.remove('lit'),1600)},900)})();
 </script>
 <script>
-(()=>{const P=new URLSearchParams(location.search),g=P.get('go')||location.hash.slice(1);if(g&&['advertise','tech','recovery','stories','bars','cal','scene','venues','bands','front','holiday','gov','ccri','emails','jobs','majors','seniorjobs','techjobs','aijobs','remotejobs','alljobs','grants','help','mh','visit','crime','seniors'].includes(g)){go(g)}})();
+(()=>{const P=new URLSearchParams(location.search),g=P.get('go')||location.hash.slice(1);if(g==='directory'){go('dir')}else if(g&&['covers','gigs','politics','advertise','tech','recovery','stories','bars','cal','scene','venues','bands','front','holiday','gov','ccri','emails','jobs','majors','seniorjobs','techjobs','aijobs','remotejobs','alljobs','grants','help','mh','visit','crime','seniors'].includes(g)){go(g)}})();
 (()=>{const q=new URLSearchParams(location.search).get('story');if(!q||typeof STORIES==='undefined')return;const open=()=>{STATE.story=q;STATE.prev='front';STATE.view='read';render();scrollTo(0,0)};if(STORIES.some(s=>s.slug===q)||(window.ALL_STORIES||[]).some(s=>s.slug===q))return open();fetch('data/archive.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>{if(!Array.isArray(a))return;window.ALL_STORIES=(window.ALL_STORIES||[]).concat(a);if(a.some(s=>s.slug===q))open()}).catch(()=>{})})();
 </script>
 <script>
@@ -2519,7 +2520,7 @@ const load=()=>{
  ]).then(results=>{if(results.some(r=>r.status==='rejected'))loading=null});
 };
 const stories=()=>{try{return typeof STORIES!=="undefined"&&Array.isArray(STORIES)?STORIES:[]}catch(_){return[]}};
-const go=()=>{const n=document.getElementById("nav");if(!n||document.getElementById("nbSearch"))return;
+const go=()=>{const n=document.getElementById("nav");if(!n||n)return;/* search27.js draws the search box */
 const f=document.createElement("form");f.id="nbSearch";f.setAttribute("role","search");f.innerHTML='<input type="search" id="nbQ" placeholder="Search" aria-label="Search articles" autocomplete="off">';
 const sis=document.getElementById("nbSis");sis&&sis.nextSibling?n.insertBefore(f,sis.nextSibling):n.appendChild(f);
 const p=document.createElement("div");p.id="srPop";p.hidden=true;document.body.appendChild(p);
@@ -3205,7 +3206,7 @@ a.np-book img{height:100%!important;width:auto!important;max-width:72px!importan
 <script src="cw27.js?v=1217e"></script>
 <link rel="stylesheet" href="/crimepage.css?v=1222c">
 <script src="/crimephotos.js?v=1221a"></script>
-<script src="/city.js?v=1222b" defer></script>
+<script src="/city.js?v=1222m" defer></script>
 <script src="/crimepage.js?v=1222d" defer></script>
 <link rel="stylesheet" href="/crimemap.css?v=1221t">
 <script src="/crimemap.js?v=1222b" defer></script>
@@ -3213,5 +3214,16 @@ a.np-book img{height:100%!important;width:auto!important;max-width:72px!importan
 <script src="pol27.js?v=1217c"></script>
 <script id="ent27cfg">window.ENT27C={"tz": "America/New_York", "kw": true};</script>
 <script src="ent27.js?v=1217a"></script>
+<link rel="stylesheet" href="/bands27.css?v=1222m"><link rel="stylesheet" href="/player27.css?v=1222m"><link rel="stylesheet" href="/page1.css?v=1222m"><link rel="stylesheet" href="/search27.css?v=1222m">
+<script src="/bandlist27.js?v=1222m" defer></script><script src="/bands27.js?v=1222m" defer></script><script src="/dir27.js?v=1222m" defer></script><script src="/player27.js?v=1222m" defer></script><script src="/page1.js?v=1222m" defer></script><script src="/search27.js?v=1222m" defer></script>
+<script id="nav27ri">/* The Seattle menu for Rhode Island (owner, Dec 21, 2026). */
+(function(){var T=[['now','Music'],['gigs','Rhode Island Music Calendar','gigs'],['news','Rhode Island Arts and Music News'],['bands','Bands','bands'],['covers','Cover Bands','covers'],['directory','Music Directory','dir'],['calendar','Other Events'],['crime','Crime Watch']];
+function el(n,x){return x[0]==='crime'?n.querySelector('.cw27t'):n.querySelector('.nb27[data-k="'+x[0]+'"]')}
+function run(){var n=document.getElementById('nav');if(!n||!n.querySelector('.nb27'))return;
+T.forEach(function(x,i){var b=el(n,x);if(!b&&x[2]){b=document.createElement('button');b.type='button';b.className='nb27';b.dataset.k=x[0];b.textContent=x[1];b.onclick=function(){n.classList.remove('open27');go(x[2])};n.appendChild(b)}
+if(!b)return;if(x[0]!=='crime'&&b.textContent!==x[1])b.textContent=x[1];if(b.style.order!==String(i-60)){b.style.setProperty('order',String(i-60),'important');b.style.setProperty('display','inline-flex','important')}});
+var m=n.querySelector('.nb27[data-k="music"]');if(m)m.style.setProperty('display','none','important');
+var v='';try{v=STATE.view}catch(e){}var on={front:'now',dir:'directory',cal:'calendar'}[v];n.querySelectorAll('.nb27[data-k]').forEach(function(b){if(b.classList.contains('cw27t'))return;if(b.dataset.k===on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
+run();setInterval(run,300)})();</script>
 </body>
 </html>

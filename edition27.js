@@ -83,3 +83,8 @@ window.EDITION27={
     "url": "https://islandnewsmedia.com/"
   }
 };
+
+/* Which calendar an event belongs to, as in Seattle: music runs in the Rhode Island Music Calendar on page one, everything else under Other Events. */
+window.MUSIC27=e=>/^(live|music|concert|jazz|blues|rock|hard rock|hardcore|metal|industrial|goth|indie|alternative|punk|rockabilly|country|americana|bluegrass|acoustic|folk|pop|soul|r&b|funk|rap|hip-hop|reggae|latin|world|classical|choral|chamber|opera|experimental)$/i.test(e.genre||'')||(!/^(worship|festival|film|volunteer|recreation|civic|support|recovery)$/i.test(e.genre||'')&&/\b(big band|concert|live music|old time music|opera|open mic|symphony|philharmonic|jazz)\b/i.test(e.artists||''));
+/* Which stories page one lists: arts, music, shows and film. Utility and civic items stay in All Stories. */
+window.ART27=s=>!!s&&!/^today-(and-tonight|on-the-island)-/.test(s.slug)&&(/^(music|stage|culture|nightlife|film)$/.test(s.topic||'')||s.music===true||(s.topic==='news'&&/\b(music|concerts?|bands?|tour|rock|jazz|blues|philharmonic|symphony|orchestra|theat(er|re)|ballet|musical|comedy|film|movie|gallery|museum|exhibit\w*|art|festival|show|shows|club|clubs|new year|holiday)\b/i.test([s.title,s.dek].join(' '))));

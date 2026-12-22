@@ -1,6 +1,8 @@
 /* City settings. To set up another city, change this file, the data folder (crime, town and neighborhood files) and the file photos in crimephotos.js.
    log: a Socrata police log with case_number, location, arrest_date, offense_desc and statute_desc. roads: a TIGER roads map service. */
 window.CITY={
+ "name": "Rhode Island",
+ "mail": "publisher@islandnewsmedia.com",
  "state": "Rhode Island",
  "city": "Providence",
  "site": "https://rhodeislandhurricane.com/",
