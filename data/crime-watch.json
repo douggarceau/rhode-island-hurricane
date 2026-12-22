@@ -388,7 +388,8 @@
    "sources": [
     "https://turnto10.com/news/local/providence-police-investigating-two-separate-assaults-near-pedestrian-bridge-one-woman-stabbed-one-woman-kicked-dec-15-26",
     "https://turnto10.com/news/local/police-arrest-man-in-connection-to-assault-on-south-water-street-in-providence-dec-16-2026"
-   ]
+   ],
+   "match": "pedestrian bridge"
   },
   {
    "id": "ri-north-providence-police-shooting",
@@ -406,7 +407,8 @@
    "next": "",
    "sources": [
     "https://94hjy.iheart.com/content/2026-12-09-north-providence-probe-into-officer-involved-shooting-continues/"
-   ]
+   ],
+   "match": "north providence.*(shot|shoot|gas station)|mineral spring.*(shot|shoot)"
   },
   {
    "id": "ri-colfax-st-shooting",
@@ -425,7 +427,8 @@
    "next": "",
    "sources": [
     "https://ppd.providenceri.gov/2026/12/08/providence-police-arrest-four-individuals-in-connection-with-november-shooting-on-colfax-street/"
-   ]
+   ],
+   "match": "colfax"
   },
   {
    "id": "ri-pawtucket-stabbing",
@@ -443,7 +446,8 @@
    "next": "",
    "sources": [
     "https://turnto10.com/newsletter-daily/suspect-in-pawtucket-stabbing-ordered-held-without-bail"
-   ]
+   ],
+   "match": "pawtucket.*stab"
   },
   {
    "id": "ri-harris-ave-case",
@@ -461,7 +465,8 @@
    "next": "",
    "sources": [
     "https://turnto10.com/news/local/superior-court-judge-finds-murder-defendant-not-guilty-by-reason-of-insanity-in-providence-deaths-december-11-2026"
-   ]
+   ],
+   "match": "harris ave"
   },
   {
    "id": "ri-coventry-officer-dui",
@@ -480,7 +485,8 @@
    "next": "",
    "sources": [
     "https://turnto10.com/news/local/police-report-details-arrest-of-coventry-officer-facing-dui-charge"
-   ]
+   ],
+   "match": "coventry (police )?officer.*(dui|driving under|charged)"
   },
   {
    "id": "ri-central-falls-bar-homicide",
@@ -505,7 +511,8 @@
     "https://turnto10.com/news/local/central-falls-man-held-after-fatal-stabbing-at-bar",
     "https://www.yahoo.com/news/us/articles/central-falls-murder-suspect-due-135529159.html",
     "https://coastalabc.com/news/local/man-accused-of-fatal-stabbing-at-central-falls-bar-to-face-a-judge"
-   ]
+   ],
+   "match": "central falls.*(stab|homicide|murder|bar\\b)|hacker.?s pub"
   },
   {
    "id": "ri-gilmore-st-stabbing",
@@ -524,7 +531,8 @@
    "next": "",
    "sources": [
     "https://turnto10.com/news/local/man-stabbed-multiple-times-during-argument-gilmore-street-providence-rhode-island-december-17-2026"
-   ]
+   ],
+   "match": "gilmore"
   }
  ]
 }

@@ -77,3 +77,8 @@ No page shows how many events there are: no front-page count button, no total ab
 - The page shows every city and town (owner, Dec 21, 2026: "its supposed to show every town"): the map is statewide with town outlines and names (data/ri-towns.geojson), never a Providence neighborhood list up front, and By City or Town lists all 39. Each daily run, add a real crime headline to data/crime.json (hood = the town) for towns with none, no victim names.
 - No public 911 call feed exists for Rhode Island. The map shows Providence's police case log (data.providenceri.gov rz3y-pz8v). Never call it live 911, and never use the arrests file, which carries names.
 - No scheduled task: it all runs in the reader's browser.
+
+## Front page is entertainment only; no repeats: owner, Dec 22, 2026 ("we need the front all entertainment", "be careful not to keep repeating stories. the central fals story ran three ways")
+- No crime, police, court or civic news on the front page. Crime stays in Crime Watch and News.
+- One case, one listing: lists show only the newest story of a case (onecase.js). A follow-up names the earlier ids in "follows". Every openCases entry has a "match" pattern so other outlets' headlines and statements on that case stay out; add it when opening a case.
+- Never add a headline for a case or event already listed. The front-page Headlines box never repeats an Entertainment News story or a finished event, and no event is entered in the calendar twice.
