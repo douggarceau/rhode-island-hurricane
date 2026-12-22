@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "hub": "rhode-island",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 76,
+  "verified_source_individuals": 80,
   "verified_source_collectives": 1,
   "candidates": 1,
   "records": [
@@ -770,8 +770,8 @@
       "evidence": "Official 94 HJY biography identifies Doug Palmieri by full name; the official Doug & Jenn profile and current schedule confirm the recurring Providence-station role.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_schedule_and_profile"
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_on_air_navigation"
     },
     {
       "canonical_id": "whjy-94-1-fm-jenn-94-hjy",
@@ -788,8 +788,8 @@
       "evidence": "Official station co-host profile; local recurring show.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_on_air_navigation"
     },
     {
       "canonical_id": "whjy-94-1-fm-scarpetti",
@@ -1156,7 +1156,7 @@
       ],
       "evidence": "Current official WPRO schedule lists Don Sowa's MoneyTalk weekdays from 6 to 7 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
+      "last_checked_at": "2026-12-22",
       "last_check_state": "verified_primary_current_schedule",
       "status": "verified_source"
     },
@@ -1306,6 +1306,78 @@
       "verified_at": "2026-12-21",
       "last_checked_at": "2026-12-21",
       "last_check_state": "verified_primary_current_schedule",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "ashish-avikunthak",
+      "public_professional_name": "Ashish Avikunthak",
+      "subject_type": "individual",
+      "categories": [
+        4
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://arts.ri.gov/press-releases/state-arts-agency-awards-multi-year-arts-grants-3-artists-0"
+      ],
+      "evidence": "Official Rhode Island State Council on the Arts release identifies Avikunthak as a Providence filmmaker and 2026–2028 multi-year arts grant recipient required to remain a Rhode Island resident during the grant period.",
+      "verified_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_multi_year_grant",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "laura-cetilia",
+      "public_professional_name": "Laura Cetilia",
+      "subject_type": "individual",
+      "categories": [
+        3,
+        61,
+        62
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://arts.ri.gov/press-releases/state-arts-agency-awards-multi-year-arts-grants-3-artists-0"
+      ],
+      "evidence": "Official Rhode Island State Council on the Arts release identifies Cetilia as a Providence cellist, composer and educator and a 2026–2028 multi-year arts grant recipient.",
+      "verified_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_multi_year_grant",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "lois-harada",
+      "public_professional_name": "Lois Harada",
+      "subject_type": "individual",
+      "categories": [
+        10,
+        34
+      ],
+      "public_location": "North Providence, RI",
+      "public_source_urls": [
+        "https://arts.ri.gov/press-releases/state-arts-agency-awards-multi-year-arts-grants-3-artists-0"
+      ],
+      "evidence": "Official Rhode Island State Council on the Arts release identifies Harada as a North Providence printmaker and graphic artist and a 2026–2028 multi-year arts grant recipient.",
+      "verified_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_multi_year_grant",
+      "status": "verified_source"
+    },
+    {
+      "canonical_id": "elizabeth-lizzy-jweinat",
+      "public_professional_name": "Elizabeth \"Lizzy\" Jweinat (Lizzy Sour)",
+      "subject_type": "individual",
+      "categories": [
+        10,
+        34
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://arts.ri.gov/staff-directory/Elizabeth-Lizzy-Jweinat-bio"
+      ],
+      "evidence": "Current official RISCA staff biography, updated Oct. 22, 2026, identifies Jweinat/Lizzy Sour as a Providence-based interdisciplinary artist, educator, curator and community organizer working across murals, printmaking, painting, sculpture and design.",
+      "verified_at": "2026-12-22",
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_staff_biography",
       "status": "verified_source"
     }
   ],
