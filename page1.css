@@ -10,7 +10,7 @@ html:not([data-p1]):not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6
 :root[data-p1][data-p1]:not(.dir27):not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7):not(#t8) body{padding-left:0!important}
 html[data-p1]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7) #main27{grid-column:1/-1!important;width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;min-width:0!important}
 html:not([data-p1]) #page1{display:none!important}
-#page1{min-width:0;color:#fff;font:500 16px/1.5 "Libre Franklin",system-ui,sans-serif;text-align:left}
+#page1{box-sizing:border-box!important;padding:0 16px!important;min-width:0;color:#fff;font:500 16px/1.5 "Libre Franklin",system-ui,sans-serif;text-align:left}
 #page1 [hidden]{display:none!important}
 #page1 #bands27 .bn-list{max-height:520px;overflow:auto;overscroll-behavior:auto;border-bottom:1px solid rgba(143,184,234,.4);padding-right:8px}
 #page1 :is(.p1-gigs,.p1-news){margin:22px 0 10px;border-top:1px solid rgba(143,184,234,.4);padding-top:14px}

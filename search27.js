@@ -61,7 +61,7 @@ function look(t,part){
  const B=window.BANDS27,G=[],add=(t,L)=>{if(L.length)G.push({t,L,top:L.reduce((m,x)=>Math.max(m,x.n),0)})};
  add('Site Pages',rank(PAGES,p=>({t:p[0],m:'Page on this site',go:p[1],u:p[2],n:score(q,p[0],p[3]||'')})).sort(best));
  if(B){
-  add('Bands and Artists',rank(B.list(),b=>({t:b.name,m:'',u:b.url,band:b,n:score(q,b.name,[b.style,b.genre,b.also,b.area==='Seattle'?'':b.area,b.about,b.shows.map(s=>s.venue).join(' ')].join(' '))})).sort(best));
+  add('Bands and Artists',rank(B.list(),b=>({t:b.name,m:b.of?'Plays '+b.of:'',u:b.url,band:b,n:score(q,b.name,[b.group,b.style,b.genre,b.also,b.area==='Seattle'?'':b.area,b.about,b.shows.map(s=>s.venue).join(' ')].join(' '))})).sort(best));
   add(''+CN+' music',B._t.rest.flatMap(r=>rank(r.L,x=>({t:x.name,m:x.t,u:x.url,n:score(q,x.name,x.t+' '+r.t)}))).sort(best));
  }
  let S=[];try{S=(window.ALL_STORIES||STORIES).filter(s=>s.topic==='crime'||(s.photo&&s.photo.pro))}catch(_){}

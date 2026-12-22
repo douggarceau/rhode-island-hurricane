@@ -14,7 +14,7 @@ cover:[
 ["Blue Drew and the Magoos"],
 ["Blurred Vision Band"],
 ["Carolyn & the Cable Car Crew","https://cablecarcrew.bandcamp.com"],
-["Changes in Latitudes","","Jimmy Buffett"],
+["Changes in Latitudes","https://www.changesinlatitudes.com/","Jimmy Buffett"],
 ["The Contenders"],
 ["David Tessier's All-Star Stars"],
 ["Dead Blues Society","","Grateful Dead"],
@@ -36,7 +36,7 @@ cover:[
 ["Green Sabbath","","Black Sabbath"],
 ["He Said She Said"],
 ["Heavy Rescue"],
-["Hey Nineteen","","Steely Dan"],
+["Hey Nineteen","https://www.hey19band.com/","Steely Dan"],
 ["In A Jam"],
 ["Island Time Steel Band"],
 ["The Jimbo Harris Duo","","Grateful Dead"],
@@ -55,7 +55,7 @@ cover:[
 ["The Mary Janes Collective"],
 ["Midnight Metaphor"],
 ["My One Friend Tom","https://www.myonefriendtom.com/"],
-["Mystic Dead","","Grateful Dead"],
+["Mystic Dead","https://mysticdead.com/","Grateful Dead"],
 ["Never in Vegas"],
 ["Next Stop Band"],
 ["Nickel Jukebox"],
@@ -87,7 +87,7 @@ cover:[
 ["Swamp Yankee"],
 ["Sweetner Band"],
 ["Sybil Disobedience"],
-["Take It to the Bridge"],
+["Take It to the Bridge","https://www.takeittothebridgeband.com/"],
 ["Tanya McIntyre & the Professors"],
 ["The Billy Shears Band"],
 ["The Carson Daily"],
@@ -683,5 +683,5 @@ places:[
 ["Music Writers and Press","Motif Magazine","https://motifri.com/",""],
 ["Music Writers and Press","What'sUpNewp","https://whatsupnewp.com/","Newport County"]
 ],
-clips:{"alexkehm":1476753071,"allysencallery":274514462,"ancienttorment":1788263613,"armoredmanticore":1834854784,"asherwhite":1144102938,"ashishvyas":1881392629,"atlanticthrills":680803974,"babymuffler":1863663350,"balloonthief":1676347879,"benlevin":190688227,"blackpus":313468136,"blueshiftsignal":25238552,"bochek":1059395687,"boredyouth":1067911453,"breachway":1480164484,"brookeannibale":216034963,"bryanreynoldsgroup":1895217807,"carlintripp":376801342,"chadnevola":1683408471,"chanthehuman":1435201326,"charleschristopher":1871667480,"charliemarie":1012491798,"chaseceglie":1271139267,"cheapcity":1435728471,"chriscapaldi":171827360,"chrisprincipe":1887318588,"circlebrooke":1229505778,"cityofdis":1245815729,"clancyconlin":1622624739,"consuelosrevenge":637829148,"convincedfriend":1642779534,"courtneyswain":793737064,"crossbite":1678345767,"crucifear":1839753722,"damienbaby":1517692335,"daughters":19350241,"daverabinow":1607620716,"deertick":261945061,"demonchrome":1455372395,"departmentofteleportation":1673757347,"disgruntle":1889026581,"distantboom":1750333120,"dogsdownstate":1817560889,"dogsonshadylane":1330031926,"dreamwell":1273056340,"dukerobillard":2489744,"dylanmichaelmurphy":1753197432,"eclecticelectric":1368793685,"edict":290960100,"emilybawn":1854279610,"escapefromgalilee":1650965133,"eternalkhan":939496475,"explodingzones":1679253028,"femur":1653272535,"fernsandfiddleheads":1827010109,"followthru":1710063139,"futurestories":1718994096,"gavincastleton":14140383,"georgiaturman":1667014352,"gertrudeatherton":1810124117,"ghostsinthesnow":349044645,"ghostsofexitthree":6786442639,"ginorosati":1890625627,"gracemaffucci":1684718998,"grantmaloysmith":273229127,"hanncassady":1579773929,"harperaustin":6802849947,"heartworm":1873399376,"heavensex":6791703582,"hemlok":538381055,"henrydavidfloyd":1625504671,"humanhuntingtactics":1767708041,"ianarieta":1797591724,"insomnies":6826235218,"isaacms":1802219488,"jacoblizotte":1020789690,"jakeallain":1565315206,"jakeblount":1255661106,"jamiemernick":1889694115,"jerrypines":1584403794,"jetsparks":1502981090,"johnlarsonandthesilverfields":1170380972,"johnphelps":1540120572,"jordaneverettassociates":1097830597,"joshbullard":1884714346,"joyboys":1678402845,"joyseeking":6819824913,"karamckee":1694537455,"liamsouza":1812630437,"lightningbolt":3208711,"lizisenberg":447702960,"longkate":1737483238,"lookers":1792277062,"louderthanbombs":6790150263,"loudsounds":1506014327,"lowbar":1890663205,"lucygreenman":1628554373,"memoryofpilot":1839802648,"michaelcorcoran":1754851790,"minibeast":632498589,"namenames":6844142426,"nathanthao":1756200079,"neolithic":1791873510,"nestarotspsychotropics":1577104526,"nickduane":433038435,"nickpolitelli":1610199718,"nicktoscanoxtet":1803234215,"noahdenzer":1278996486,"noltaylor":1748341307,"novaone":1385840846,"numberonebabe":1492845656,"olderbrother":1493364744,"oliviadolphin":1544189826,"onionslice":1447732980,"openwindowmaniac":1552628687,"pablomoondog":1638461464,"palmslow":1857496068,"papermoonjazzband":6834528985,"passionplay":1566892211,"patsydecline":1709029684,"pauldobbe":1447003452,"paulaclare":1726476443,"pavidvermin":1460157404,"philvincent":6261921}
+clips:{"pinkflicker":1659787818,"plightofthepyre":1808215857,"pobrecito":1741615941,"poppyinthebeetpatch":6813658631,"alexkehm":1476753071,"allysencallery":274514462,"ancienttorment":1788263613,"armoredmanticore":1834854784,"asherwhite":1144102938,"ashishvyas":1881392629,"atlanticthrills":680803974,"babymuffler":1863663350,"balloonthief":1676347879,"benlevin":190688227,"blackpus":313468136,"blueshiftsignal":25238552,"bochek":1059395687,"boredyouth":1067911453,"breachway":1480164484,"brookeannibale":216034963,"bryanreynoldsgroup":1895217807,"carlintripp":376801342,"chadnevola":1683408471,"chanthehuman":1435201326,"charleschristopher":1871667480,"charliemarie":1012491798,"chaseceglie":1271139267,"cheapcity":1435728471,"chriscapaldi":171827360,"chrisprincipe":1887318588,"circlebrooke":1229505778,"cityofdis":1245815729,"clancyconlin":1622624739,"consuelosrevenge":637829148,"convincedfriend":1642779534,"courtneyswain":793737064,"crossbite":1678345767,"crucifear":1839753722,"damienbaby":1517692335,"daughters":19350241,"daverabinow":1607620716,"deertick":261945061,"demonchrome":1455372395,"departmentofteleportation":1673757347,"disgruntle":1889026581,"distantboom":1750333120,"dogsdownstate":1817560889,"dogsonshadylane":1330031926,"dreamwell":1273056340,"dukerobillard":2489744,"dylanmichaelmurphy":1753197432,"eclecticelectric":1368793685,"edict":290960100,"emilybawn":1854279610,"escapefromgalilee":1650965133,"eternalkhan":939496475,"explodingzones":1679253028,"femur":1653272535,"fernsandfiddleheads":1827010109,"followthru":1710063139,"futurestories":1718994096,"gavincastleton":14140383,"georgiaturman":1667014352,"gertrudeatherton":1810124117,"ghostsinthesnow":349044645,"ghostsofexitthree":6786442639,"ginorosati":1890625627,"gracemaffucci":1684718998,"grantmaloysmith":273229127,"hanncassady":1579773929,"harperaustin":6802849947,"heartworm":1873399376,"heavensex":6791703582,"hemlok":538381055,"henrydavidfloyd":1625504671,"humanhuntingtactics":1767708041,"ianarieta":1797591724,"insomnies":6826235218,"isaacms":1802219488,"jacoblizotte":1020789690,"jakeallain":1565315206,"jakeblount":1255661106,"jamiemernick":1889694115,"jerrypines":1584403794,"jetsparks":1502981090,"johnlarsonandthesilverfields":1170380972,"johnphelps":1540120572,"jordaneverettassociates":1097830597,"joshbullard":1884714346,"joyboys":1678402845,"joyseeking":6819824913,"karamckee":1694537455,"liamsouza":1812630437,"lightningbolt":3208711,"lizisenberg":447702960,"longkate":1737483238,"lookers":1792277062,"louderthanbombs":6790150263,"loudsounds":1506014327,"lowbar":1890663205,"lucygreenman":1628554373,"memoryofpilot":1839802648,"michaelcorcoran":1754851790,"minibeast":632498589,"namenames":6844142426,"nathanthao":1756200079,"neolithic":1791873510,"nestarotspsychotropics":1577104526,"nickduane":433038435,"nickpolitelli":1610199718,"nicktoscanoxtet":1803234215,"noahdenzer":1278996486,"noltaylor":1748341307,"novaone":1385840846,"numberonebabe":1492845656,"olderbrother":1493364744,"oliviadolphin":1544189826,"onionslice":1447732980,"openwindowmaniac":1552628687,"pablomoondog":1638461464,"palmslow":1857496068,"papermoonjazzband":6834528985,"passionplay":1566892211,"patsydecline":1709029684,"pauldobbe":1447003452,"paulaclare":1726476443,"pavidvermin":1460157404,"philvincent":6261921}
 };
