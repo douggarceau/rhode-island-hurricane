@@ -112,6 +112,7 @@ No page shows how many events there are: no front-page count button, no total ab
 
 ## Today's ten songs: owner, Dec 22, 2026 ("grab a different set of 10 each days totally randomly. do it for all sites that have the player", "automatic")
 - Every day the Ten Song Player opens with ten songs by ten different bands, drawn at random from the date in the site's own time zone, so every visitor sees the same ten. Nobody picks them and there is no scheduled task (player27.js, today()). It never starts by itself: the reader presses Play.
-- A reader's own changes stay in that reader's browser until the next day. "Today's Ten" brings the day's songs back.
+- Build Your Own List (owner, Dec 22, 2026): a button beside Today's Ten and Random Mix. The reader's own ten songs stay in that reader's browser until they clear them; nobody else sees them. Add beside any song goes to that list. Each new day the player opens on the day's ten.
 - Clicking a band with a play mark starts its first song at once (bands27.js), and so does the name in Today's Featured Band.
 - A band with no Apple match opens its own Bandcamp player on the page ("bc" in bandlist27.js). Bandcamp does not let other sites start its player, so that one takes a second click. These bands are not in the ten song player.
+- Build a Random List (owner, Dec 22, 2026: "give them a build instant random daily list option too"; it was Random Mix): one click gives the reader ten random songs of their own, and a fresh random ten each new day until they press Today's Ten or Build Your Own List. Two short how-to lines sit under the buttons (owner: "maybe a quick explanation how").
