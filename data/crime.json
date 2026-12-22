@@ -2,6 +2,196 @@
  "asof": "2026-10-31T07:30:00-04:00",
  "items": [
   {
+   "kind": "arrest",
+   "headline": "Four arrested on various charges in West Greenwich and Cranston",
+   "blurb": "",
+   "hood": "West Greenwich / Cranston",
+   "spd": [],
+   "date": "2026-12-19",
+   "url": "https://www.newportdispatch.com/2026/12/19/4-arrested-on-various-charges-in-west-greenwich-cranston/",
+   "outlet": "Newport Dispatch"
+  },
+  {
+   "kind": "courts",
+   "headline": "North Smithfield man indicted on federal child sexual abuse material charges",
+   "blurb": "",
+   "hood": "North Smithfield",
+   "spd": [],
+   "date": "2026-12-17",
+   "url": "https://www.valleybreeze.com/news/north_smithfield_and_blackstone/north-smithfield-man-indicted-on-federal-child-exploitation-child-sexual-abuse-material-charges/article_920df6f9-775c-4b23-aa9b-05f553b82c5d.html",
+   "outlet": "Valley Breeze"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Woonsocket police execute numerous search warrants",
+   "blurb": "",
+   "hood": "Woonsocket",
+   "spd": [],
+   "date": "2026-12-17",
+   "url": "https://www.valleybreeze.com/news/woonsocket/woonsocket-police-execute-numerous-search-warrants/article_f99b367c-83fb-47d9-a16f-17c34f0a3092.html",
+   "outlet": "Valley Breeze"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Man arrested on DUI and chemical test refusal charges in Exeter",
+   "blurb": "",
+   "hood": "Exeter",
+   "spd": [],
+   "date": "2026-12-16",
+   "url": "https://www.newportdispatch.com/2026/12/17/man-arrested-on-dui-chemical-test-refusal-charges-in-exeter/",
+   "outlet": "Newport Dispatch"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Man arrested on DUI charge in East Greenwich",
+   "blurb": "",
+   "hood": "East Greenwich",
+   "spd": [],
+   "date": "2026-12-14",
+   "url": "https://www.newportdispatch.com/2026/12/15/man-arrested-on-dui-charge-in-east-greenwich-3/",
+   "outlet": "Newport Dispatch"
+  },
+  {
+   "kind": "arrest",
+   "headline": "East Providence man arrested in New Hampshire on child sexual abuse image charges",
+   "blurb": "",
+   "hood": "East Providence",
+   "spd": [],
+   "date": "2026-12-14",
+   "url": "https://turnto10.com/news/local/east-providence-man-arrested-in-new-hampshire-for-possession-of-child-sexual-abuse-images",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Man charged in theft of three vehicles from Middletown dealership",
+   "blurb": "",
+   "hood": "Middletown",
+   "spd": [],
+   "date": "2026-12-14",
+   "url": "https://whatsupnewp.com/2026/12/fall-river-man-charged-in-theft-of-three-vehicles-from-saccucci-honda/",
+   "outlet": "What's Up Newp"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Three arrested after incidents in Lincoln, Warwick and on Route 116",
+   "blurb": "",
+   "hood": "Lincoln / Warwick",
+   "spd": [],
+   "date": "2026-12-12",
+   "url": "https://www.newportdispatch.com/2026/12/13/3-arrested-after-incidents-in-lincoln-warwick-on-route-116/",
+   "outlet": "Newport Dispatch"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Police: Bomb threat to Westerly Library was a hoax",
+   "blurb": "",
+   "hood": "Westerly",
+   "spd": [],
+   "date": "2026-12-12",
+   "url": "https://www.thewesterlysun.com/news/westerly/police-bomb-threat-to-westerly-library-was-a-hoax/article_c786f93d-951b-47d3-8e9d-43c85b2c1975.html",
+   "outlet": "The Westerly Sun"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Three arrested on fraud and DUI charges",
+   "blurb": "",
+   "hood": "Bristol",
+   "spd": [],
+   "date": "2026-12-10",
+   "url": "https://www.newportdispatch.com/2026/12/11/3-arrested-on-fraud-dui-charges-in-rhode-island/",
+   "outlet": "Newport Dispatch"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Glocester police arrest juvenile in connection with threat to elementary school",
+   "blurb": "",
+   "hood": "Glocester",
+   "spd": [],
+   "date": "2026-12-10",
+   "url": "https://turnto10.com/news/local/glocester-police-arrest-juvenile-in-connection-with-threat-to-elementary-school-anonymous-email-potential-person-interest-december-10-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "courts",
+   "headline": "Former Hopkinton man pleads not guilty in 2005 sexual assault case",
+   "blurb": "",
+   "hood": "Hopkinton",
+   "spd": [],
+   "date": "2026-12-10",
+   "url": "https://www.msn.com/en-us/news/other/former-hopkinton-man-pleads-not-guilty-in-2005-sexual-assault-case/ar-AA2jj0bB",
+   "outlet": "WPRI 12"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Coventry police officer charged with DUI after West Warwick crash",
+   "blurb": "",
+   "hood": "Coventry",
+   "spd": [],
+   "date": "2026-12-08",
+   "url": "https://turnto10.com/news/local/coventry-police-officer-charged-with-dui-in-west-warwick-department-suspended-with-pay-investigation-december-8-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Man charged with DUI after crashing into off-duty trooper during chase",
+   "blurb": "",
+   "hood": "Scituate",
+   "spd": [],
+   "date": "2026-12-08",
+   "url": "https://www.wpri.com/news/local-news/northwest/man-charged-with-dui-after-crashing-into-off-duty-trooper-during-chase/",
+   "outlet": "WPRI 12"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Driver arrested for DUI after collision on Dyer Avenue in Cranston",
+   "blurb": "",
+   "hood": "Cranston",
+   "spd": [],
+   "date": "2026-12-04",
+   "url": "https://turnto10.com/news/local/crews-respond-to-a-collision-on-dyer-avenue-in-cranston",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "courts",
+   "headline": "North Kingstown police officer charged with sexual assault",
+   "blurb": "",
+   "hood": "North Kingstown",
+   "spd": [],
+   "date": "2026-11-10",
+   "url": "https://turnto10.com/news/local/north-kingstown-police-officer-charged-with-sexual-assault-second-degree-washington-county-court-state-police-attorney-general-november-10-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "courts",
+   "headline": "Newport police release bodycam video of shootout on stolen sailboat",
+   "blurb": "",
+   "hood": "Newport",
+   "spd": [],
+   "date": "2026-10-30",
+   "url": "https://turnto10.com/news/local/newport-police-department-release-officer-bodycam-video-deadly-shooting-stolen-sailboat-october-30-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "courts",
+   "headline": "Two South Kingstown police lieutenants sue town and chief after misconduct charges dropped",
+   "blurb": "",
+   "hood": "South Kingstown",
+   "spd": [],
+   "date": "2026-10-30",
+   "url": "https://www.wpri.com/news/local-news/south-county/2-south-kingstown-police-lieutenants-sue-town-chief-after-dropped-misconduct-charges/",
+   "outlet": "WPRI 12"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Portsmouth man arrested after Tiverton campaign sign thefts",
+   "blurb": "",
+   "hood": "Portsmouth / Tiverton",
+   "spd": [],
+   "date": "2026-10-28",
+   "url": "https://turnto10.com/news/local/tiverton-police-recover-22-signs-after-arresting-man-accused-of-campaign-sign-thefts-political-candidate-taken-longplex-sports-center-larceny-october-28-2026",
+   "outlet": "WJAR"
+  },
+  {
    "kind": "courts",
    "headline": "Warwick traffic stop turns into chase onto I-95; detective punched",
    "blurb": "",
@@ -23,6 +213,16 @@
   },
   {
    "kind": "arrest",
+   "headline": "Tiverton police arrest two after sports center altercation",
+   "blurb": "",
+   "hood": "Tiverton",
+   "spd": [],
+   "date": "2026-10-26",
+   "url": "https://turnto10.com/news/local/tiverton-police-arrest-2-after-sports-center-altercation-investigate-separate-incident-longplex-assault-basketball-game-referee-october-26-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "arrest",
    "headline": "Weekend DUI arrests on Route 6 and I-95",
    "blurb": "",
    "hood": "Providence / Warwick",
@@ -33,6 +233,36 @@
   },
   {
    "kind": "courts",
+   "headline": "Burrillville postal worker accused of stealing firearms and stockpiling drugs",
+   "blurb": "",
+   "hood": "Burrillville",
+   "spd": [],
+   "date": "2026-10-23",
+   "url": "https://turnto10.com/news/local/burrillville-postal-worker-accused-of-stealing-firearms-drug-trafficking-providence-usps-investigation-packages-pocketing-guns-october-23-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Warren police log: shoplifters given no-trespass order, items returned",
+   "blurb": "",
+   "hood": "Warren",
+   "spd": [],
+   "date": "2026-10-21",
+   "url": "https://www.eastbayri.com/stories/warren-police-log-shoplifters-sent-away-with-no-trespass-order-items-returned,143402",
+   "outlet": "East Bay Newspapers"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Suspect arrested in Block Island stabbing",
+   "blurb": "",
+   "hood": "New Shoreham",
+   "spd": [],
+   "date": "2026-10-20",
+   "url": "https://www.wpri.com/news/local-news/south-county/suspect-arrested-block-island-stabbing/",
+   "outlet": "WPRI 12"
+  },
+  {
+   "kind": "courts",
    "headline": "State Police detective charged with DUI in Jamestown",
    "blurb": "",
    "hood": "Jamestown",
@@ -40,6 +270,86 @@
    "date": "2026-10-15",
    "url": "https://turnto10.com/news/local/rhode-island-state-trooper-charges-dui-refusal-submit-chemical-test-north-main-road-jamestown-october-15-2026",
    "outlet": "NBC 10 WJAR"
+  },
+  {
+   "kind": "courts",
+   "headline": "Teen charged after fatal UTV crash in Little Compton",
+   "blurb": "",
+   "hood": "Little Compton",
+   "spd": [],
+   "date": "2026-10-05",
+   "url": "https://www.msn.com/en-us/news/news/5-year-old-killed-teen-charged-in-little-compton-utv-crash/ar-AA2dCn5S",
+   "outlet": "MSN"
+  },
+  {
+   "kind": "courts",
+   "headline": "Woman says Flock camera misidentified her, leading to arrest in Cumberland",
+   "blurb": "",
+   "hood": "Cumberland",
+   "spd": [],
+   "date": "2026-08-08",
+   "url": "https://www.providencejournal.com/story/news/politics/courts/2026/08/08/flock-camera-lawsuit-cumberland-rhode-island-woman-says-camera-misidentified-her-leading-to-arrest/91218705007/",
+   "outlet": "The Providence Journal"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Johnston police arrest two on drug charges after traffic stop",
+   "blurb": "",
+   "hood": "Johnston",
+   "spd": [],
+   "date": "2026-08-03",
+   "url": "https://turnto10.com/news/local/johnston-police-arrest-2-men-on-drug-charges-after-traffic-stop-violation-conceal-suspected-drugs-cocaine-mouth-possession-aci-august-3-2026",
+   "outlet": "WJAR"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Fugitive task force arrests man on Smithfield police assault warrant",
+   "blurb": "",
+   "hood": "Smithfield",
+   "spd": [],
+   "date": "2026-07-29",
+   "url": "https://apps.ri.gov/press/view/51226",
+   "outlet": "Rhode Island State Police"
+  },
+  {
+   "kind": "courts",
+   "headline": "New criminal charges filed against former Barrington school teacher and coach",
+   "blurb": "",
+   "hood": "Barrington",
+   "spd": [],
+   "date": "2026-07-20",
+   "url": "https://www.wpri.com/news/local-news/blackstone-valley/new-criminal-charges-filed-against-ex-bca-teacher-coach/",
+   "outlet": "WPRI 12"
+  },
+  {
+   "kind": "arrest",
+   "headline": "State Police report two warrant arrests during traffic stops in Richmond",
+   "blurb": "",
+   "hood": "Richmond",
+   "spd": [],
+   "date": "2026-07-20",
+   "url": "https://www.ri.gov/press/view/51183",
+   "outlet": "Rhode Island State Police"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Man charged with DUI after ramming Charlestown police cruiser",
+   "blurb": "",
+   "hood": "Charlestown",
+   "spd": [],
+   "date": "2026-06-15",
+   "url": "https://www.wpri.com/news/local-news/south-county/man-arrested-after-ramming-into-charlestown-police-cruiser/",
+   "outlet": "WPRI 12"
+  },
+  {
+   "kind": "arrest",
+   "headline": "Man charged in Narragansett Town Beach stabbing",
+   "blurb": "",
+   "hood": "Narragansett",
+   "spd": [],
+   "date": "2026-05-22",
+   "url": "https://www.wpri.com/news/local-news/south-county/man-charged-in-narragansett-town-beach-stabbing/",
+   "outlet": "WPRI 12"
   }
  ]
 }
