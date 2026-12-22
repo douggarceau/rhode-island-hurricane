@@ -1,0 +1,132 @@
+{
+  "run_date": "2026-12-22",
+  "hub": "rhode-island",
+  "timezone": "America/New_York",
+  "canonical_rules": {
+    "repository": "douggarceau/islandnewsmedia",
+    "path": "research/local-source-discovery.json",
+    "blob_sha": "144b88f978e3ddf746fc9c7099e7ea6336e1fa7d",
+    "version": "2026-12-16.7",
+    "local_copy_match": true,
+    "categories_loaded": 68,
+    "starting_phrases_loaded": 572
+  },
+  "execution": {
+    "paid_scraping": false,
+    "apify": false,
+    "private_accounts": false,
+    "geography": "Rhode Island statewide",
+    "sports_excluded": true,
+    "rotation_categories": [
+      3,
+      4,
+      7,
+      10,
+      34,
+      61,
+      62
+    ],
+    "rotation_note": "Applied all 68 categories and 572 phrases as the governing taxonomy. This incremental pass rotated priority-radio, filmmaker, composer/producer and graphic/print artist combinations through official station and Rhode Island state arts sources; it did not claim 572 separate live queries."
+  },
+  "priority_sources_checked": [
+    {
+      "priority": 1,
+      "name": "94 HJY official event calendar",
+      "url": "https://94hjy.iheart.com/calendar/",
+      "state": "checked_first"
+    },
+    {
+      "priority": 1,
+      "name": "94 HJY current on-air navigation",
+      "url": "https://94hjy.iheart.com/calendar/",
+      "state": "verified_existing_hosts"
+    },
+    {
+      "priority": 2,
+      "name": "WHJJ official schedule",
+      "url": "https://www.iheart.com/live/newsradio-920-whjj-3223/",
+      "state": "verified_current_jim_polito"
+    },
+    {
+      "priority": 3,
+      "name": "WPRO official shows",
+      "url": "https://www.997wpro.com/shows/",
+      "state": "checked_existing_hosts"
+    },
+    {
+      "priority": 4,
+      "name": "RISCA multi-year artist awards",
+      "url": "https://arts.ri.gov/press-releases/state-arts-agency-awards-multi-year-arts-grants-3-artists-0",
+      "state": "verified_current_multi_year_local_activity"
+    },
+    {
+      "priority": 5,
+      "name": "RISCA staff artist biography",
+      "url": "https://arts.ri.gov/staff-directory/Elizabeth-Lizzy-Jweinat-bio",
+      "state": "verified_current"
+    },
+    {
+      "priority": 6,
+      "name": "The Providence Journal",
+      "url": "https://www.providencejournal.com/",
+      "state": "public search visibility only; paywall not bypassed"
+    }
+  ],
+  "new_verified": {
+    "individuals": [
+      "Ashish Avikunthak",
+      "Laura Cetilia",
+      "Lois Harada",
+      "Elizabeth \"Lizzy\" Jweinat (Lizzy Sour)"
+    ],
+    "collectives": [],
+    "promoted_candidates": [
+      "Jim Polito"
+    ],
+    "candidates": []
+  },
+  "roster_after": {
+    "verified_individuals": 81,
+    "verified_collectives": 1,
+    "candidates": 0,
+    "total_records": 82,
+    "target_individuals": 500,
+    "individual_shortfall": 419
+  },
+  "exclusions": [
+    {
+      "item": "Bud Light/NUTRL & Patriots Event, Dec. 27, 2026, Westerly",
+      "reason": "Official 94 HJY station event is sports-centered; excluded by the publication's permanent no-sports rule."
+    },
+    {
+      "item": "Metal Zone Presents: Purchase Street Records Holiday Party, Jan. 10, 2027",
+      "reason": "Official 94 HJY listing places the event in New Bedford, Massachusetts; outside Rhode Island statewide scope."
+    },
+    {
+      "item": "iHeartRadio ALTer EGO 2027",
+      "reason": "Not a Rhode Island local event; no local publication entry created."
+    },
+    {
+      "item": "WHJJ national syndicated hosts",
+      "reason": "Excluded from Rhode Island local-person counts."
+    }
+  ],
+  "source_links": {
+    "verified_public_source_urls_added": 4,
+    "roster_category_assignments_added": 9
+  },
+  "publishing": {
+    "calendar_events_added": 0,
+    "stories_added": 0,
+    "public_category_pages_changed": 0,
+    "events_updated": 0,
+    "events_cancelled": 0,
+    "deduplicated_existing": 0,
+    "reason": "No genuinely new qualifying in-state non-sports event or fresh source-backed news development was found; roster evidence alone was not turned into filler profiles."
+  },
+  "unresolved": [
+    "The roster remains 419 verified individuals short of the 500-person goal.",
+    "The Providence Journal could not be checked beyond public search visibility because subscription access was not available; no bypass was attempted.",
+    "WPRO and 94 HJY current local hosts were rechecked, but no additional safe, distinct local identity beyond the verified WHJJ candidate promotion was established."
+  ]
+}
