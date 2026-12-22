@@ -5,9 +5,9 @@
   "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 80,
+  "verified_source_individuals": 81,
   "verified_source_collectives": 1,
-  "candidates": 1,
+  "candidates": 0,
   "records": [
     {
       "canonical_id": "gwen-kavanaugh",
@@ -988,14 +988,16 @@
       "categories": [
         7
       ],
-      "public_location": "Rhode Island — documented station/program affiliation; no residential claim",
+      "public_location": "Rhode Island-serving WHJJ program affiliation; residence not asserted",
       "station": "WHJJ 920 AM",
       "public_source_urls": [
         "https://www.iheart.com/live/newsradio-920-whjj-3223/"
       ],
-      "evidence": "Official WHJJ listing; regional program, verify individual Rhode Island-based or distinctly local reporting before counting.",
+      "evidence": "The current official NewsRadio 920 WHJJ schedule lists The Jim Polito Show; national syndicated shows on the schedule remain excluded from local counts.",
       "verified_at": "2026-12-16",
-      "status": "candidate"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-22",
+      "last_check_state": "verified_primary_current_schedule"
     },
     {
       "canonical_id": "whjy-94-1-fm-kayla",
