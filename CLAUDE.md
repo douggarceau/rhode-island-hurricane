@@ -82,3 +82,8 @@ No page shows how many events there are: no front-page count button, no total ab
 - No crime, police, court or civic news on the front page. Crime stays in Crime Watch and News.
 - One case, one listing: lists show only the newest story of a case (onecase.js). A follow-up names the earlier ids in "follows". Every openCases entry has a "match" pattern so other outlets' headlines and statements on that case stay out; add it when opening a case.
 - Never add a headline for a case or event already listed. The front-page Headlines box never repeats an Entertainment News story or a finished event, and no event is entered in the calendar twice.
+
+## Seattle is the template: owner, Dec 22, 2026 ("lets use seattle as the template for the news sites. we will use the exact set up for all except jamestown")
+- Copy the Seattle Guitar Doug Report setup (douggarceau/seattlesinner): tabs, page one, Music Directory, Crime Watch. This replaces the NYC-as-template rule and the Politics, Tech and Entertainment News tabs.
+- Tabs now: Front Page, Music Calendar, Music News, Other Events, Crime Watch. Still to build from Seattle: the Bands list, Music Directory and ten song player, which need a verified Rhode Island band list with official links.
+- Music News shows only stories with "topic": "music" (Rhode Island bands, musicians and concerts). File every music story that way.
