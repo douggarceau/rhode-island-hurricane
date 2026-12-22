@@ -94,3 +94,4 @@ No page shows how many events there are: no front-page count button, no total ab
 ## One template for all cities: owner, Dec 22, 2026 ("we are trying to build a template as close as we can to all cities for the github")
 - Build every page so another city can be set up by changing settings and data, not code. Keep city names, sources, links and boundaries in one settings file. Audit each change for this as you go.
 - City settings are in city.js (window.CITY), used by crimepage.js and crimemap.js. Never write a city name, data address, map bounds, scanner feed or police phone back into those two files. Still city-specific: data/, crimephotos.js (file photos), comments at the top of the scripts, and index.html, theme27.js (not yet audited).
+- Law Enforcement Links (owner, Dec 22, 2026): a Crime Watch dropdown of official agency pages as name tiles. No agency seals or logos.

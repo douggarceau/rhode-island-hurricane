@@ -58,3 +58,9 @@
 @media(max-width:860px){#cw27 .cwx-focus,#cw27 .cwx-more{grid-template-columns:minmax(0,1fr)}}
 #cw27 #pvlMore{background:none;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:8px 14px;font:600 14px/1.2 "Libre Franklin",system-ui,sans-serif;cursor:pointer}
 #cw27 .cwx-focus .cwx-d>summary{padding-block:8px}
+
+/* official agency links as plain name tiles; agency seals are restricted by federal law (Dec 22, 2026) */
+#cw27 .lel{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:4px 0 6px}
+#cw27 .lel a{display:block;border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:12px;text-decoration:none;color:#fff;background:#122440}
+#cw27 .lel b{display:block;font:800 18px/1.15 "Libre Franklin",system-ui,sans-serif}
+#cw27 .lel span{display:block;margin-top:4px;font:400 13px/1.35 "Libre Franklin",system-ui,sans-serif;color:#C9D6E6}
