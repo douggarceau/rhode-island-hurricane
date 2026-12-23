@@ -1,7 +1,71 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1221-block-hawkins-webber",
+   "date": "2026-12-21",
+   "kind": "Governor-elect",
+   "follows": [
+    "ri-pol-1218-foulkes-cabinet",
+    "ri-pol-1215-ocean-deputy",
+    "ri-pol-1214-romano-chief-of-staff"
+   ],
+   "headline": "Foulkes names former rival Ken Block chief digital officer, with Hawkins at Administration and Webber at the budget office",
+   "body": [
+    "Gov.-elect Helena Buonanno Foulkes named Ken Block, who ran against her as an independent in November, the state's chief digital officer at a Dec. 21 news conference in Providence, Rhode Island Current and NBC 10 reported. She also named Courtney Hawkins director of the Department of Administration and Rebecca Webber director of the Office of Management and Budget, which Webber has led on an interim basis since Dec. 11. “I want the best and the brightest in my administration, and I think that's what we see in these three individuals,” Foulkes said. Block succeeds Brian Tardiff, who left the post Nov. 25 for a private sector job.",
+    "A transition spokesperson, Jon Carvalho, put the salaries at $275,074 for Block, $194,888 for Hawkins and $205,207 for Webber, Rhode Island Current reported; NBC 10 reported that Carvalho said the pay ranges are set by statute. Foulkes tied the hires to the state's troubled technology projects, including its payroll system. “The state is not doing these major technology projects correctly and needs to change how it is doing them,” she said, according to NBC 10. Block said he will keep his private business but will not run it day to day. “My desire to help Rhode Island did not end on election day,” he said. Cabinet directors need Senate confirmation, which has not been scheduled; Foulkes takes office Jan. 5."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current",
+     "https://www.newsfromthestates.com/node/443409"
+    ],
+    [
+     "NBC 10",
+     "https://turnto10.com/politics/governor-elect-helena-foulkes-to-announce-key-roles-in-her-new-administration"
+    ],
+    [
+     "The Boston Globe",
+     "https://www.bostonglobe.com/2026/12/21/metro/foulkes-names-former-rival-ken-block-chief-digital-officer-ri/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-foulkes-block.svg",
+    "alt": "Graphic: Block named chief digital officer, Governor-elect Helena Foulkes, Providence, Dec. 21, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1220-rivas-lugo-mayor",
+   "date": "2026-12-20",
+   "kind": "Central Falls",
+   "follows": [
+    "ri-pol-1216-rivera-foulkes"
+   ],
+   "headline": "Central Falls Council President Pro Tempore Alberto Rivas Lugo announces run for mayor",
+   "body": [
+    "Central Falls City Council President Pro Tempore Alberto Rivas Lugo has announced he will run for mayor in the special election that follows Mayor Maria Rivera's departure, GoLocalProv and El Nuevo Día reported. Rivera is leaving office Jan. 4, 2027, to become deputy chief of staff for public engagement to Gov.-elect Helena Buonanno Foulkes. “I love this city, and its future means a great deal to me,” Rivas Lugo said in his announcement. “That is why I want to share with all of you that I will be running for Mayor of Central Falls.”",
+    "GoLocalProv cited the city charter, which requires the City Council to call a special election within 50 days when the mayor's office is vacated more than 180 days before the next regular election, and provides that the council president acts as mayor until the vacancy is filled. No special election date had been announced, and no other candidate had been reported."
+   ],
+   "sources": [
+    [
+     "GoLocalProv",
+     "https://www.golocalprov.com/politics/central-falls-city-councilor-alberto-rivas-lugo-announces-run-for-mayor"
+    ],
+    [
+     "El Nuevo Día",
+     "https://www.elnuevodia.com/english/news/story/puerto-rican-alberto-rivas-lugo-is-running-to-replace-maria-rivera-as-mayor-of-central-falls-rhode-island/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-central-falls-race.svg",
+    "alt": "Graphic: Central Falls mayoral race, Alberto Rivas Lugo, December 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1221-council-perez",
    "date": "2026-12-21",
@@ -467,18 +531,20 @@
     "ri-pol-1214-romano-chief-of-staff",
     "ri-pol-1215-ocean-deputy",
     "ri-pol-1216-rivera-foulkes",
-    "ri-pol-1218-foulkes-cabinet"
+    "ri-pol-1218-foulkes-cabinet",
+    "ri-pol-1221-block-hawkins-webber"
    ],
    "status": "open",
    "watch": "Cabinet and staff appointments, including education commissioner, budget director, chief digital officer and labor director; inaugural committee donors if disclosed; Jan. 5 swearing-in",
-   "next": "Cabinet hires so far: Crowley (Labor and Training), Kadish (Energy Resources), Gray kept at DEM; Globe reports Block (chief digital officer), Hawkins (Administration), Webber (OMB). Senate confirmation not scheduled. Inauguration Jan. 5, 2027.",
+   "next": "Cabinet hires so far: Crowley (Labor and Training), Kadish (Energy Resources), Gray kept at DEM, Hawkins (Administration), Webber (OMB), Block (chief digital officer). Senate confirmation not scheduled. Inauguration Jan. 5, 2027.",
    "sources": [
     "https://www.newsfromthestates.com/node/442123",
     "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026",
     "https://rhodeislandcurrent.com/2026/12/15/gov-elect-foulkes-names-chief-of-staff-deputy-as-first-hires-of-her-administration/",
     "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election",
     "https://www.newsfromthestates.com/article/foulkes-names-new-state-energy-commissioner-while-keeping-dem-director-place",
-    "https://www.bostonglobe.com/2026/12/21/metro/foulkes-names-former-rival-ken-block-chief-digital-officer-ri/"
+    "https://www.bostonglobe.com/2026/12/21/metro/foulkes-names-former-rival-ken-block-chief-digital-officer-ri/",
+    "https://www.newsfromthestates.com/node/443409"
    ]
   },
   {
@@ -501,13 +567,15 @@
    "title": "Central Falls mayoral vacancy and special election",
    "opened": "2026-12-16",
    "storyIds": [
-    "ri-pol-1216-rivera-foulkes"
+    "ri-pol-1216-rivera-foulkes",
+    "ri-pol-1220-rivas-lugo-mayor"
    ],
    "status": "open",
    "watch": "Council president selection (acting mayor); special election date; candidates",
-   "next": "Rivera leaves office Jan. 4, 2027; special election within 50 days",
+   "next": "Rivera leaves office Jan. 4, 2027; council to set a special election within 50 days. Declared candidate: Alberto Rivas Lugo.",
    "sources": [
-    "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election"
+    "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election",
+    "https://www.golocalprov.com/politics/central-falls-city-councilor-alberto-rivas-lugo-announces-run-for-mayor"
    ]
   },
   {
