@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "hub": "rhode-island",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 81,
+  "verified_source_individuals": 105,
   "verified_source_collectives": 1,
   "candidates": 0,
   "records": [
@@ -770,8 +770,8 @@
       "evidence": "Official 94 HJY biography identifies Doug Palmieri by full name; the official Doug & Jenn profile and current schedule confirm the recurring Providence-station role.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_on_air_navigation"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "whjy-94-1-fm-jenn-94-hjy",
@@ -788,8 +788,8 @@
       "evidence": "Official station co-host profile; local recurring show.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_on_air_navigation"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "whjy-94-1-fm-scarpetti",
@@ -806,8 +806,8 @@
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "whjy-94-1-fm-kevin-mulhern",
@@ -890,8 +890,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-tara-granahan",
@@ -908,8 +908,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-matt-allen",
@@ -926,8 +926,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-dan-yorke",
@@ -944,8 +944,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-bill-haberman",
@@ -962,8 +962,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "wnri-1380-am-99-9-fm-jeff-gamache",
@@ -996,8 +996,8 @@
       "evidence": "The current official NewsRadio 920 WHJJ schedule lists The Jim Polito Show; national syndicated shows on the schedule remain excluded from local counts.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_schedule"
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile"
     },
     {
       "canonical_id": "whjy-94-1-fm-kayla",
@@ -1140,8 +1140,8 @@
       ],
       "evidence": "Current official 94 HJY weekend schedules identify Ryan O'Callahan in multiple on-air shifts; no residential claim or national-syndication claim is made.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile",
       "status": "verified_source"
     },
     {
@@ -1158,8 +1158,8 @@
       ],
       "evidence": "Current official WPRO schedule lists Don Sowa's MoneyTalk weekdays from 6 to 7 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile",
       "status": "verified_source"
     },
     {
@@ -1176,8 +1176,8 @@
       ],
       "evidence": "Current official WPRO schedule lists Bartholomewtown on Saturdays from 3 to 4 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "verified_primary_current_schedule_or_profile",
       "status": "verified_source"
     },
     {
@@ -1381,6 +1381,414 @@
       "last_checked_at": "2026-12-22",
       "last_check_state": "verified_primary_current_staff_biography",
       "status": "verified_source"
+    },
+    {
+      "canonical_id": "wickford-bob-adams",
+      "public_professional_name": "Bob Adams",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Bob Adams for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-bonnie-jaffe",
+      "public_professional_name": "Bonnie Jaffe",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Bonnie Jaffe for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-carol-beatrice",
+      "public_professional_name": "Carol Beatrice",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Carol Beatrice for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-catherine-kaiser",
+      "public_professional_name": "Catherine Kaiser",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Catherine Kaiser for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-christopher-clancy",
+      "public_professional_name": "Christopher Clancy",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Christopher Clancy for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-cindy-klein",
+      "public_professional_name": "Cindy Klein",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Cindy Klein for photography and watercolor.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-cindy-horovitz-wilson",
+      "public_professional_name": "Cindy Horovitz Wilson",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Cindy Horovitz Wilson for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-david-zapatka",
+      "public_professional_name": "David Zapatka",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists David Zapatka for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-denise-boisvert",
+      "public_professional_name": "Denise Boisvert",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Denise Boisvert for pastel and photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-donna-st-amant",
+      "public_professional_name": "Donna St Amant",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Donna St Amant for photography (scanography).",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-donna-marie-horan",
+      "public_professional_name": "Donna Marie Horan",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Donna Marie Horan for photography and paper sculpture.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-eileen-mccarney-muldoon",
+      "public_professional_name": "Eileen McCarney Muldoon",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Eileen McCarney Muldoon for photographic art and portraiture.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-erin-walsh",
+      "public_professional_name": "Erin Walsh",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Erin Walsh for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-fred-blau",
+      "public_professional_name": "Fred Blau",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Fred Blau for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-gary-carlson",
+      "public_professional_name": "Gary Carlson",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Gary Carlson for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-gene-st-pierre",
+      "public_professional_name": "Gene St Pierre",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Gene St Pierre for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-george-salter",
+      "public_professional_name": "George Salter",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists George Salter for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-gerry-grabowski",
+      "public_professional_name": "Gerry Grabowski",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Gerry Grabowski for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-howard-schlesinger",
+      "public_professional_name": "Howard Schlesinger",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Howard Schlesinger for photography and digital print.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-janet-maccausland",
+      "public_professional_name": "Janet MacCausland",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Janet MacCausland for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-jean-duffy",
+      "public_professional_name": "Jean Duffy",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Jean Duffy for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-jeff-potter",
+      "public_professional_name": "Jeff Potter",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Jeff Potter for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-john-pitocco",
+      "public_professional_name": "John Pitocco",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists John Pitocco for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
+    },
+    {
+      "canonical_id": "wickford-susan-graefe",
+      "public_professional_name": "Susan Graefe",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Rhode Island artistic engagement via Wickford Art Association, North Kingstown; residence not asserted",
+      "public_source_urls": [
+        "https://wickfordart.org/connect/jamdirectory/"
+      ],
+      "evidence": "Official Wickford Art Association juried artist directory lists Susan Graefe for photography.",
+      "verified_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "status": "verified_source",
+      "last_check_state": "verified_primary_current_association_directory"
     }
   ],
   "priority_media_sources": [
@@ -1392,7 +1800,9 @@
       "site": "https://94hjy.iheart.com/",
       "official_live_player": "https://www.iheart.com/live/94-hjy-2049/?embed=true",
       "official_logo": "https://i.iheart.com/v3/catalog/live/2049?ops=ratio%281%2C1%29%2Cscale%28166%2C0%29&cacheable=true",
-      "watch": "Check first daily: local concerts, station-hosted appearances, community events, interviews, competitions, giveaways and schedule changes. No sports or out-of-state listing unless existing editorial rules permit."
+      "watch": "Check first daily: local concerts, station-hosted appearances, community events, interviews, competitions, giveaways and schedule changes. No sports or out-of-state listing unless existing editorial rules permit.",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "checked_first_official_calendar_no_new_eligible_in_state_non_sports_item"
     },
     {
       "name": "WHJJ 920 AM",
@@ -1400,7 +1810,9 @@
       "format": "news/talk",
       "site": "https://www.iheart.com/live/newsradio-920-whjj-3223/",
       "official_live_player": "https://www.iheart.com/live/newsradio-920-whjj-3223/?embed=true",
-      "watch": "Local reporting, community appearances and broadcast personalities. National syndicated shows do not count as local people."
+      "watch": "Local reporting, community appearances and broadcast personalities. National syndicated shows do not count as local people.",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "checked_public_official_or_supplementary_source"
     },
     {
       "name": "WPRO 630 AM / 99.7 FM",
@@ -1409,7 +1821,9 @@
       "site": "https://www.997wpro.com/",
       "official_live_player": "https://www.997wpro.com/player",
       "schedule": "https://www.997wpro.com/shows/",
-      "watch": "Local on-air personalities, local interviews and station events."
+      "watch": "Local on-air personalities, local interviews and station events.",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "checked_public_official_or_supplementary_source"
     },
     {
       "name": "106.3 The Wolf",
@@ -1442,7 +1856,9 @@
       "priority": 8,
       "format": "local newspaper",
       "site": "https://www.providencejournal.com/",
-      "watch": "Use as supplementary local press source; link to the original, no republishing or paywall bypass."
+      "watch": "Use as supplementary local press source; link to the original, no republishing or paywall bypass.",
+      "last_checked_at": "2026-12-23",
+      "last_check_state": "checked_public_official_or_supplementary_source"
     }
   ]
 }
