@@ -7247,6 +7247,121 @@
      "https://jobs.lever.co/weloglobal/96c5eb55-c078-418c-812c-04254b06ff44"
     ]
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anduril",
+    "Senior Robotics Software Engineer",
+    "3",
+    "Robotics / vision / autonomy",
+    "Waltham, Massachusetts, United States",
+    1,
+    "Not published",
+    "Role posting",
+    "$191,000—$253,000 USD",
+    "8+ years of experience in algorithm design, software development, and mathematical modeling with programming expertise in C/C++ and/or Rust.",
+    "",
+    "2026-09-29T20:16:31-04:00",
+    "https://boards.greenhouse.io/andurilindustries/jobs/5252663007?gh_jid=5252663007",
+    "Security clearance mentioned; inspect role-specific requirement",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Klaviyo",
+    "Engineering Manager, Marketing Engineering & AI Agents - Amplify ",
+    "5",
+    "AI business / adoption / technical content",
+    "Boston, MA",
+    1,
+    "Not published",
+    "Role posting",
+    "$176,000—$264,000 USD",
+    "You have 8+ years of hands-on software development experience building and operating high-traffic web products at scale, including 4+ years as an",
+    "",
+    "2026-09-30T11:21:53-04:00",
+    "https://www.klaviyo.com/careers/jobs/8004625003?gh_jid=8004625003",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Snorkel AI",
+    "Senior Software Engineer",
+    "3",
+    "AI software / engineering",
+    "United States (Remote)",
+    2,
+    "Remote",
+    "Role posting",
+    "$208,000—$315,000 USD",
+    "Senior/lead title; editorial level mapping",
+    "",
+    "2026-11-11T08:35:28-05:00",
+    "https://job-boards.greenhouse.io/snorkelai/jobs/6254291004",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Welo Global / Welo Data",
+    "Hindi Content Specialist (US)",
+    "U",
+    "AI software / engineering",
+    "United States",
+    2,
+    "Remote",
+    "Role posting",
+    "$23",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-10-09T03:59:43.029000+00:00",
+    "https://jobs.lever.co/weloglobal/3f57a8fd-6527-41e9-9215-d8f033fd83a8/apply",
+    "",
+    "Full Time"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anthropic",
+    "Applied AI Engineer, Startups (Physical AI)",
+    "2",
+    "Applied AI / customer solutions",
+    "San Francisco, CA",
+    3,
+    "On-site",
+    "Role posting",
+    "$280,000—$320,000 USD",
+    "4+ years of technical experience as a software engineer, ML or research engineer, robotics or controls engineer, hardware or systems engineer, or",
+    "",
+    "2026-10-15T18:50:02-04:00",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
+    "",
+    "Not published"
+   ]
   }
  ]
 }
