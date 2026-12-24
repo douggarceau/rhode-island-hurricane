@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "hub": "rhode-island",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 105,
-  "verified_source_collectives": 1,
+  "verified_source_individuals": 108,
+  "verified_source_collectives": 3,
   "candidates": 0,
   "records": [
     {
@@ -22,7 +22,9 @@
       ],
       "evidence": "Public portfolio documents live-music photography in Rhode Island.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "rick-farrell",
@@ -37,7 +39,9 @@
       ],
       "evidence": "Organizing arts center documents Providence-based concert photographer and regional work.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "richard-mccaffrey",
@@ -53,7 +57,9 @@
       ],
       "evidence": "Exhibiting arts center identifies Providence-based music industry photographer.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "vinnie-bellows",
@@ -71,7 +77,9 @@
       ],
       "evidence": "Own production site names Bellows and documents local live-event videography and sound work.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "kerry-quinn",
@@ -86,7 +94,9 @@
       ],
       "evidence": "Local publication documents public Rhode Island exhibit; artist portfolio and organizer listing to be followed.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "mary-gazda",
@@ -101,7 +111,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "nancy-nielsen",
@@ -116,7 +128,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "nina-ackmann",
@@ -131,7 +145,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "patricia-newell",
@@ -146,7 +162,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "paul-murray",
@@ -161,7 +179,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "sandra-king",
@@ -176,7 +196,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "timothy-murphy",
@@ -191,7 +213,9 @@
       ],
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "timeless",
@@ -207,7 +231,9 @@
       ],
       "evidence": "Official band press kit identifies Rhode Island roots and local live performance.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-jim-macnie",
@@ -223,7 +249,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Hip Hop @ Nite",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-ricky-j",
@@ -239,7 +267,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Sunday Morning Jazz",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-pj-eastman",
@@ -255,7 +285,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Shades of Blue",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-matt-mania",
@@ -271,7 +303,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Shades of Blue / The Trip",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-larry-phillips",
@@ -287,7 +321,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Shades of Blue",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-peter-dante",
@@ -303,7 +339,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Reggae Showcase",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-wayne-cresser",
@@ -319,7 +357,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Picture This",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-just-nate",
@@ -335,7 +375,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Layin’ In The Groove",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-bill-melone",
@@ -351,7 +393,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Swing Shift",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-allen-lawton",
@@ -367,7 +411,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Divertimento",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-erika-huntley",
@@ -383,7 +429,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Jazz Journey",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-gordon-foreman",
@@ -399,7 +447,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Jazz Explorer",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-david-house",
@@ -415,7 +465,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Divertimento",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-liam-diadamo",
@@ -431,7 +483,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Named program host",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-jacob-iacobucci",
@@ -447,7 +501,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Long Live Rock & Roll",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-liz-oconnor",
@@ -463,7 +519,9 @@
       ],
       "evidence": "Named on the official URI station program guide: The Graveyard Shift",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-tom-oconnell",
@@ -479,7 +537,9 @@
       ],
       "evidence": "Named on the official URI station program guide: 47 North Adventures",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-mark-radigan",
@@ -495,7 +555,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Marks Remarks",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-isaac-gonzalez",
@@ -511,7 +573,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Hour of Power",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-kaylee-good",
@@ -527,7 +591,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Named program host",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-dino-d",
@@ -543,7 +609,9 @@
       ],
       "evidence": "Named on the official URI station program guide: The Garage",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-tish-adams",
@@ -559,7 +627,9 @@
       ],
       "evidence": "Named on the official URI station program guide: The Vocalists & Localists Show",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-ron-marsh",
@@ -575,7 +645,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Divertimento",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-dj-lawrence",
@@ -591,7 +663,9 @@
       ],
       "evidence": "Named on the official URI station program guide: The Show",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-dan-ferguson",
@@ -607,7 +681,9 @@
       ],
       "evidence": "Named on the official URI station program guide: The Boudin Barndance",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-aidan-cahill",
@@ -623,7 +699,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Record Shop Radio",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-james-thompson",
@@ -639,7 +717,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Jazz",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-jim-brows",
@@ -655,7 +735,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Real Rap Radio",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-glenn-lawrence",
@@ -671,7 +753,9 @@
       ],
       "evidence": "Named on the official URI station program guide: The Bluegrass Breakdown",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-jim-morgan",
@@ -687,7 +771,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Delirium",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-joe-mooney",
@@ -703,7 +789,9 @@
       ],
       "evidence": "Named on the official URI station program guide: After Hours",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-dj-big-joe",
@@ -719,7 +807,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Cape Verdean Afro Beat",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-dj-baby-matt",
@@ -735,7 +825,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Top Rank Radio Show",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wriu-90-3-fm-greg-young",
@@ -751,7 +843,9 @@
       ],
       "evidence": "Named on the official URI station program guide: Alchemy",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-doug-94-hjy",
@@ -770,8 +864,8 @@
       "evidence": "Official 94 HJY biography identifies Doug Palmieri by full name; the official Doug & Jenn profile and current schedule confirm the recurring Providence-station role.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-jenn-94-hjy",
@@ -788,8 +882,8 @@
       "evidence": "Official station co-host profile; local recurring show.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-scarpetti",
@@ -806,8 +900,8 @@
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-kevin-mulhern",
@@ -824,8 +918,8 @@
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wwkx-106-3-the-wolf-will-gilbert",
@@ -841,7 +935,9 @@
       ],
       "evidence": "Listed in official station schedule; regional station affiliation.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wwkx-106-3-the-wolf-heather-gersten",
@@ -857,7 +953,9 @@
       ],
       "evidence": "Listed in official station schedule; regional station affiliation.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wwkx-106-3-the-wolf-mike-english",
@@ -873,7 +971,9 @@
       ],
       "evidence": "Listed in official station schedule; regional station affiliation.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-gene-valicenti",
@@ -890,8 +990,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-tara-granahan",
@@ -908,8 +1008,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-matt-allen",
@@ -926,8 +1026,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-dan-yorke",
@@ -944,8 +1044,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-bill-haberman",
@@ -962,8 +1062,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wnri-1380-am-99-9-fm-jeff-gamache",
@@ -979,7 +1079,9 @@
       ],
       "evidence": "Official station identifies a named local news program.",
       "verified_at": "2026-12-16",
-      "status": "verified_source"
+      "status": "verified_source",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjj-920-am-jim-polito",
@@ -996,8 +1098,8 @@
       "evidence": "The current official NewsRadio 920 WHJJ schedule lists The Jim Polito Show; national syndicated shows on the schedule remain excluded from local counts.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-kayla",
@@ -1014,8 +1116,8 @@
       "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
       "verified_at": "2026-12-17",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "whjy-94-1-fm-steph",
@@ -1032,8 +1134,8 @@
       "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
       "verified_at": "2026-12-17",
       "status": "verified_source",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-tony-dejesus",
@@ -1048,9 +1150,9 @@
       ],
       "evidence": "Official WPRO show page and current schedule identify Tony DeJesus as host of Big Blue Bug.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-19",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-paul-zangari",
@@ -1065,9 +1167,9 @@
       ],
       "evidence": "Official WPRO show page identifies Paul Zangari as a longtime Rhode Island broadcaster and Drive-thru Radio co-host.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-19",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wpro-john-zangari",
@@ -1082,9 +1184,9 @@
       ],
       "evidence": "Official WPRO show page identifies John Zangari as a Drive-thru Radio co-host.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-19",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "official_schedule_or_profile_rechecked"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "whjy-94-1-fm-kat-vance",
@@ -1102,8 +1204,8 @@
       ],
       "evidence": "Official 94 HJY profile and current weekend schedules identify Kat Vance as an on-air personality serving the Providence station.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1121,8 +1223,8 @@
       ],
       "evidence": "Official 94 HJY profile and current Sunday schedule identify Rob Anthony as an on-air personality serving the Providence station.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-19",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1140,8 +1242,8 @@
       ],
       "evidence": "Current official 94 HJY weekend schedules identify Ryan O'Callahan in multiple on-air shifts; no residential claim or national-syndication claim is made.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1158,8 +1260,8 @@
       ],
       "evidence": "Current official WPRO schedule lists Don Sowa's MoneyTalk weekdays from 6 to 7 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1176,8 +1278,8 @@
       ],
       "evidence": "Current official WPRO schedule lists Bartholomewtown on Saturdays from 3 to 4 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "verified_primary_current_schedule_or_profile",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1195,8 +1297,8 @@
       ],
       "evidence": "Official WRIU program guide lists Hannah's Show, and the current 2026–2027 executive board identifies Hannah Oliver as FM Program Director.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_schedule_and_staff_page",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1214,8 +1316,8 @@
       ],
       "evidence": "Official WRIU program guide lists Thomas Duksta as host of Traditions; a current station playlist identifies the host as Tom Duksta.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1233,8 +1335,8 @@
       ],
       "evidence": "Official WRIU program guide lists Michael Stevenson, and the station's 2026 profile confirms Mike Stevenson as host of The Kingston Coffee House.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_schedule_and_profile",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1252,8 +1354,8 @@
       ],
       "evidence": "Current official WRIU pages identify Michael Duffy as Specialty Programs music director and non-student representative.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_staff_pages",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1270,8 +1372,8 @@
       ],
       "evidence": "Current official WRIU music-directors page identifies Brendan Kelley as the RPM/Dance/Electronic music director.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_staff_page",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1288,8 +1390,8 @@
       ],
       "evidence": "Current official WRIU music-directors page identifies Toni P as the World music director; this public professional name is retained without guessing a private/legal name.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-20",
-      "last_check_state": "verified_primary_current_staff_page",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1306,8 +1408,8 @@
       ],
       "evidence": "Official WPRO pages identify Cortney Nicolato as host of United in 401, a current Saturday 1 p.m. public-affairs program spotlighting Rhode Island people, programs and partnerships.",
       "verified_at": "2026-12-21",
-      "last_checked_at": "2026-12-21",
-      "last_check_state": "verified_primary_current_schedule",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1323,8 +1425,8 @@
       ],
       "evidence": "Official Rhode Island State Council on the Arts release identifies Avikunthak as a Providence filmmaker and 2026–2028 multi-year arts grant recipient required to remain a Rhode Island resident during the grant period.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_multi_year_grant",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1342,8 +1444,8 @@
       ],
       "evidence": "Official Rhode Island State Council on the Arts release identifies Cetilia as a Providence cellist, composer and educator and a 2026–2028 multi-year arts grant recipient.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_multi_year_grant",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1360,8 +1462,8 @@
       ],
       "evidence": "Official Rhode Island State Council on the Arts release identifies Harada as a North Providence printmaker and graphic artist and a 2026–2028 multi-year arts grant recipient.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_multi_year_grant",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1378,8 +1480,8 @@
       ],
       "evidence": "Current official RISCA staff biography, updated Oct. 22, 2026, identifies Jweinat/Lizzy Sour as a Providence-based interdisciplinary artist, educator, curator and community organizer working across murals, printmaking, painting, sculpture and design.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-22",
-      "last_check_state": "verified_primary_current_staff_biography",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
     {
@@ -1395,9 +1497,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Bob Adams for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-bonnie-jaffe",
@@ -1412,9 +1514,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Bonnie Jaffe for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-carol-beatrice",
@@ -1429,9 +1531,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Carol Beatrice for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-catherine-kaiser",
@@ -1446,9 +1548,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Catherine Kaiser for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-christopher-clancy",
@@ -1463,9 +1565,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Christopher Clancy for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-cindy-klein",
@@ -1480,9 +1582,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Cindy Klein for photography and watercolor.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-cindy-horovitz-wilson",
@@ -1497,9 +1599,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Cindy Horovitz Wilson for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-david-zapatka",
@@ -1514,9 +1616,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists David Zapatka for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-denise-boisvert",
@@ -1531,9 +1633,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Denise Boisvert for pastel and photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-donna-st-amant",
@@ -1548,9 +1650,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Donna St Amant for photography (scanography).",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-donna-marie-horan",
@@ -1565,9 +1667,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Donna Marie Horan for photography and paper sculpture.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-eileen-mccarney-muldoon",
@@ -1582,9 +1684,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Eileen McCarney Muldoon for photographic art and portraiture.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-erin-walsh",
@@ -1599,9 +1701,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Erin Walsh for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-fred-blau",
@@ -1616,9 +1718,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Fred Blau for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-gary-carlson",
@@ -1633,9 +1735,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Gary Carlson for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-gene-st-pierre",
@@ -1650,9 +1752,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Gene St Pierre for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-george-salter",
@@ -1667,9 +1769,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists George Salter for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-gerry-grabowski",
@@ -1684,9 +1786,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Gerry Grabowski for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-howard-schlesinger",
@@ -1701,9 +1803,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Howard Schlesinger for photography and digital print.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-janet-maccausland",
@@ -1718,9 +1820,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Janet MacCausland for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-jean-duffy",
@@ -1735,9 +1837,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Jean Duffy for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-jeff-potter",
@@ -1752,9 +1854,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Jeff Potter for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-john-pitocco",
@@ -1769,9 +1871,9 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists John Pitocco for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "wickford-susan-graefe",
@@ -1786,9 +1888,100 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Susan Graefe for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-24",
       "status": "verified_source",
-      "last_check_state": "verified_primary_current_association_directory"
+      "last_check_state": "stored_public_source_unresolved"
+    },
+    {
+      "canonical_id": "mary-dorsey-brewster",
+      "public_professional_name": "Mary Dorsey Brewster",
+      "subject_type": "individual",
+      "categories": [
+        10
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://providenceartclub.org/fleur-de-lys-studios/",
+        "https://providenceartclub.org/exhibitions/"
+      ],
+      "evidence": "The Providence Art Club lists Brewster among its studio artists and schedules her solo exhibition Into Japan for January 24 through February 11.",
+      "verified_at": "2026-12-24",
+      "last_checked_at": "2026-12-24",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "craig-masten",
+      "public_professional_name": "Craig Masten",
+      "subject_type": "individual",
+      "categories": [
+        10
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://www.craigmasten.com/AbouttheArtist.html",
+        "https://providenceartclub.org/exhibitions/"
+      ],
+      "evidence": "Masten identifies his Providence Art Club studio and work as an instructor. The club lists his February 14 gallery opening.",
+      "verified_at": "2026-12-24",
+      "last_checked_at": "2026-12-24",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "nick-paciorek",
+      "public_professional_name": "Nick Paciorek",
+      "subject_type": "individual",
+      "categories": [
+        10
+      ],
+      "public_location": "Pawtucket, RI",
+      "public_source_urls": [
+        "https://paciorek.com/the-gallery/artists/",
+        "https://providenceartclub.org/exhibitions/"
+      ],
+      "evidence": "The artist’s gallery lists his work and Pawtucket studio connection. The Providence Art Club schedules his February 14 gallery opening.",
+      "verified_at": "2026-12-24",
+      "last_checked_at": "2026-12-24",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "providence-art-club",
+      "public_professional_name": "Providence Art Club",
+      "subject_type": "collective",
+      "categories": [
+        9
+      ],
+      "public_location": "Providence, RI",
+      "public_source_urls": [
+        "https://providenceartclub.org/exhibitions/",
+        "https://providenceartclub.org/galleries/"
+      ],
+      "evidence": "The club maintains a public schedule for its three Providence galleries and gives the address at 11 Thomas Street.",
+      "verified_at": "2026-12-24",
+      "last_checked_at": "2026-12-24",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "greenwich-odeum",
+      "public_professional_name": "Greenwich Odeum",
+      "subject_type": "collective",
+      "categories": [
+        9,
+        67
+      ],
+      "public_location": "East Greenwich, RI",
+      "public_source_urls": [
+        "https://www.greenwichodeum.com/events/all-squier-all-sinners-perform-the-music-of-billy-squier",
+        "https://94hjy.iheart.com/calendar/content/2027-03-26-final-vinyl-and-purchase-street-records-welcome-all-squier/"
+      ],
+      "evidence": "The venue’s public concert listing and 94 HJY’s event announcement identify the East Greenwich venue as the host of the March 26 show.",
+      "verified_at": "2026-12-24",
+      "last_checked_at": "2026-12-24",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
     }
   ],
   "priority_media_sources": [
@@ -1801,8 +1994,8 @@
       "official_live_player": "https://www.iheart.com/live/94-hjy-2049/?embed=true",
       "official_logo": "https://i.iheart.com/v3/catalog/live/2049?ops=ratio%281%2C1%29%2Cscale%28166%2C0%29&cacheable=true",
       "watch": "Check first daily: local concerts, station-hosted appearances, community events, interviews, competitions, giveaways and schedule changes. No sports or out-of-state listing unless existing editorial rules permit.",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "checked_first_official_calendar_no_new_eligible_in_state_non_sports_item"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "checked_first_official_concert_calendar_in_state_all_squier_verified"
     },
     {
       "name": "WHJJ 920 AM",
@@ -1811,8 +2004,8 @@
       "site": "https://www.iheart.com/live/newsradio-920-whjj-3223/",
       "official_live_player": "https://www.iheart.com/live/newsradio-920-whjj-3223/?embed=true",
       "watch": "Local reporting, community appearances and broadcast personalities. National syndicated shows do not count as local people.",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "checked_public_official_or_supplementary_source"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "direct_public_station_page_unresolved_full_schedule_unverified"
     },
     {
       "name": "WPRO 630 AM / 99.7 FM",
@@ -1822,34 +2015,42 @@
       "official_live_player": "https://www.997wpro.com/player",
       "schedule": "https://www.997wpro.com/shows/",
       "watch": "Local on-air personalities, local interviews and station events.",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "checked_public_official_or_supplementary_source"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "direct_station_schedule_unresolved_official_show_pages_indexed"
     },
     {
       "name": "106.3 The Wolf",
       "priority": 4,
       "format": "classic rock",
       "site": "https://www.thewolf1063.com/",
-      "schedule": "https://www.thewolf1063.com/shows/"
+      "schedule": "https://www.thewolf1063.com/shows/",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "direct_schedule_unresolved"
     },
     {
       "name": "WRIU 90.3 FM",
       "priority": 5,
       "format": "community/college",
       "site": "https://wriu.org/",
-      "schedule": "https://wriu.org/program-guide/"
+      "schedule": "https://wriu.org/program-guide/",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "official_public_program_guide_checked"
     },
     {
       "name": "WBRU",
       "priority": 6,
       "format": "student-run radio and multimedia",
-      "site": "https://www.wbru.com/about"
+      "site": "https://www.wbru.com/about",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "official_about_page_checked_current_personnel_not_reassessed"
     },
     {
       "name": "WNRI",
       "priority": 7,
       "format": "community/news/talk",
-      "site": "https://wnri.com/"
+      "site": "https://wnri.com/",
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "official_station_site_checked_current_personnel_not_reassessed"
     },
     {
       "name": "The Providence Journal",
@@ -1857,8 +2058,8 @@
       "format": "local newspaper",
       "site": "https://www.providencejournal.com/",
       "watch": "Use as supplementary local press source; link to the original, no republishing or paywall bypass.",
-      "last_checked_at": "2026-12-23",
-      "last_check_state": "checked_public_official_or_supplementary_source"
+      "last_checked_at": "2026-12-24",
+      "last_check_state": "direct_public_homepage_unresolved"
     }
   ]
 }
