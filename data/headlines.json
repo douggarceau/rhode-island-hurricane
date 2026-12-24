@@ -1,115 +1,6 @@
 {
- "asof": "2026-12-23T07:30:00-05:00",
+ "asof": "2026-12-24T07:30:00-05:00",
  "items": [
-  {
-   "h": "Rhode Island Today and Tonight: Nutcracker, Disney On Ice and Holiday Lights",
-   "sum": "The Nutcracker at The VETS and Disney On Ice at Amica Mutual Pavilion are on tonight's calendar, with light displays in Newport and Warwick.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=today-and-tonight-2026-12-23",
-   "story": "today-and-tonight-2026-12-23",
-   "lead": true,
-   "box": true,
-   "town": "Statewide",
-   "date": "2026-12-23",
-   "rank": 1
-  },
-  {
-   "h": "Passion Pit announces March date at Providence's Strand",
-   "sum": "The Strand has added a March 27, 2027 show to its calendar, with doors at 7 p.m. and the concert at 8 p.m. All ages are admitted.",
-   "outlet": "The Strand Ballroom & Theatre",
-   "url": "https://thestrandri.com/event/passion-pit-spring-tour-2027/the-strand/",
-   "town": "Providence",
-   "date": "2026-12-16",
-   "rank": 4
-  },
-  {
-   "h": "Josh Turner announces Cranston date on 25th anniversary tour",
-   "sum": "The Historic Park Theatre lists the country singer’s performance for Saturday, April 10, 2027 at 8 p.m., with a presale beginning December 17.",
-   "outlet": "Historic Park Theatre",
-   "url": "https://theparkri.com/event/josh-turner-25th-anniversary-tour/the-historic-park-theatre-event-center/",
-   "town": "Cranston",
-   "date": "2026-12-16",
-   "rank": 4
-  },
-  {
-   "h": "Artificial, the OpenAI film with Andrew Garfield, is due Christmas Day",
-   "sum": "Luca Guadagnino directs the drama about the five days in 2023 when Sam Altman was fired and rehired. Neon is releasing it in select theaters.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=nat-artificial-andrew-garfield-openai-film-christmas-day-2026-12-15",
-   "town": "National",
-   "date": "2026-12-15",
-   "rank": 3
-  },
-  {
-   "h": "Ballet RI's Nutcracker Opens Its Run at The VETS in Providence",
-   "sum": "Yury Yanowsky's production of Tchaikovsky's holiday ballet plays seven days at the Veterans Memorial Auditorium in Providence.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=ballet-ri-nutcracker-vets-2026",
-   "story": "ballet-ri-nutcracker-vets-2026",
-   "town": "",
-   "date": "2026-12-16",
-   "rank": 2
-  },
-  {
-   "h": "Bon Jovi, Poison and Beatles Tributes Open 2027 at Woonsocket's Stadium Theatre",
-   "sum": "Always Jovi, with Trixter's Steve Brown, shares a Jan.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=stadium-theatre-woonsocket-bon-jovi-poison-beatles-tributes-january-2027",
-   "story": "stadium-theatre-woonsocket-bon-jovi-poison-beatles-tributes-january-2027",
-   "town": "",
-   "date": "2026-12-15",
-   "rank": 4
-  },
-  {
-   "h": "Hearthside House in Lincoln Sets Final Holiday Tours, With Live Music, Dec. 19–29",
-   "sum": "The 1810 stone mansion opens two more afternoons of decade-by-decade Christmas rooms, then a guided low-light evening tour on Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=hearthside-house-lincoln-decades-of-decking-the-halls-evening-tour-dec-19-29-2026",
-   "story": "hearthside-house-lincoln-decades-of-decking-the-halls-evening-tour-dec-19-29-2026",
-   "town": "",
-   "date": "2026-12-15",
-   "rank": 5
-  },
-  {
-   "h": "Lydia Lunch at Alchemy, Winter Solstice at Fête: Providence Rock Before Christmas",
-   "sum": "Lydia Lunch plays Alchemy on Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=providence-rock-before-christmas-lydia-lunch-alchemy-winter-solstice-fete-dec-2026",
-   "story": "providence-rock-before-christmas-lydia-lunch-alchemy-winter-solstice-fete-dec-2026",
-   "town": "",
-   "date": "2026-12-14",
-   "rank": 4
-  },
-  {
-   "h": "The Gamm's 'It's a Wonderful Life' Radio Play Runs in Warwick Through Dec. 27",
-   "sum": "Tony Estrella directs Joe Landry's live radio adaptation, set at the fictional station WGAM in Warwick, with performances Dec.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=gamm-its-a-wonderful-life-live-radio-play-warwick-dec-16-27-2026",
-   "story": "gamm-its-a-wonderful-life-live-radio-play-warwick-dec-16-27-2026",
-   "town": "",
-   "date": "2026-12-14",
-   "rank": 6
-  },
-  {
-   "h": "RISD Museum Marks 150 Years With 'In the Making,' on View Through Aug. 1",
-   "sum": "More than 50 objects trace how and why works entered the museum's collection, in an exhibition curated by Emily Banas.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=risd-museum-in-the-making-150-years-collecting-providence-2026",
-   "story": "risd-museum-in-the-making-150-years-collecting-providence-2026",
-   "town": "",
-   "date": "2026-12-14",
-   "rank": 8
-  },
-  {
-   "h": "Avengers: Doomsday and Dune: Part Three Open on the Same Weekend",
-   "sum": "Forecasters expect the two releases to produce the biggest domestic box office weekend on record.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=nat-avengers-doomsday-dune-part-three-opening-weekend-2026-12-19",
-   "story": "nat-avengers-doomsday-dune-part-three-opening-weekend-2026-12-19",
-   "town": "National",
-   "date": "2026-12-19",
-   "rank": 3
-  },
   {
    "h": "Angry Birds 3 and Jumanji: Open World open in theaters for Christmas",
    "sum": "Two family films arrive this week as Avengers: Doomsday and Dune: Part 3 hold the top of the box office.",
@@ -129,6 +20,34 @@
    "town": "National",
    "date": "2026-12-22",
    "rank": 3
+  },
+  {
+   "h": "Rhode Island Today and Tonight: Zoo Lights and the Lewis Light Show",
+   "sum": "Holiday light displays and a trivia night on Christmas Eve, with times from each venue's listing.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-24",
+   "story": "today-and-tonight-2026-12-24",
+   "town": "Statewide",
+   "date": "2026-12-24",
+   "rank": 1
+  },
+  {
+   "h": "BroadwayWorld Reviews Hell's Kitchen at Providence Performing Arts Center",
+   "sum": "The musical's Providence engagement at PPAC was reviewed on Dec. 17.",
+   "outlet": "BroadwayWorld",
+   "url": "https://www.broadwayworld.com/rhode-island/article/Review-HELLS-KITCHEN-at-Providence-Performing-Arts-Center-20261217",
+   "town": "Providence",
+   "date": "2026-12-17",
+   "rank": 3
+  },
+  {
+   "h": "Final Weeks to Vote in the 2026 BroadwayWorld Rhode Island Awards",
+   "sum": "Voting runs through Dec. 31 for the 2026 Rhode Island theater awards.",
+   "outlet": "BroadwayWorld",
+   "url": "https://www.broadwayworld.com/rhode-island/article/Final-Weeks-To-Vote-For-The-2026-BroadwayWorld-Rhode-Island-Awards-ANASTASIA-Leads-Best-Musical-20261221",
+   "town": "Statewide",
+   "date": "2026-12-21",
+   "rank": 6
   }
  ]
 }
