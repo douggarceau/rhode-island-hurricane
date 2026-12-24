@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-24",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1223-governor-st-robbery",
+   "date": "2026-12-23",
+   "kind": "Robbery",
+   "area": "Providence",
+   "dept": "POLICE",
+   "headline": "Providence police charge man with robbery after phone is taken at gunpoint on Governor Street",
+   "body": [
+    "Providence police arrested a 21-year-old man on a robbery charge after a person reported being robbed at gunpoint outside 12 Governor St. at about 11 p.m. Wednesday, Dec. 23, NBC 10 News reported. According to police, the victim said a man brandished a firearm and took their cell phone.",
+    "Investigators found a man who matched the description near Benevolent and Governor streets, police said. Officers identified him as Michael Anthony McBryde, 21, and recovered a replica gun and the victim's phone, according to the report. McBryde was charged with robbery. The report did not give his hometown, a bail amount or a court date. He is presumed innocent."
+   ],
+   "sources": [
+    [
+     "NBC 10 News, Dec. 24, 2026",
+     "https://turnto10.com/news/local/man-arrested-in-connection-with-robbery-in-providence-brandished-gun-stolen-phone-suspect-december-24-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-ppd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters PPD",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1221-laroche-indictment",
    "date": "2026-12-21",
