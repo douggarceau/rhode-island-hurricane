@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -441,6 +441,84 @@
     "credit": "Rhode Island Hurricane",
     "graphic": true
    }
+  },
+  {
+   "id": "ri-pol-1223-right-on-red-veto",
+   "date": "2026-12-23",
+   "kind": "Mayor",
+   "council": true,
+   "follows": [
+    "ri-pol-1203-council-alpr-ban"
+   ],
+   "headline": "Smiley vetoes the Providence City Council's ban on right turns on red",
+   "body": [
+    "Providence Mayor Brett Smiley said Dec. 23 that he had vetoed the City Council ordinance banning right turns on red, NBC 10 and Providence Business News reported. The ordinance, which won second passage Dec. 17, would bar right turns on red downtown beginning March 1, 2027, and citywide in 2028. In a letter to the council, Smiley wrote that “a blanket citywide prohibition on right turns on red in every neighborhood is not a recognized best practice,” and said the ban would be hard to enforce and would add to congestion and emissions.",
+    "Smiley wrote that he is “supportive of continuing this progress through further prohibitions at targeted intersections,” including downtown and in school zones, and asked the council to work with traffic experts and community leaders on a targeted policy. “This ordinance clearly has the potential to further exacerbate the air-quality concerns for residents,” he said. The council has not announced whether it will take up an override. Smiley leaves office in January."
+   ],
+   "sources": [
+    [
+     "NBC 10",
+     "https://turnto10.com/news/local/providence-mayor-brett-smiley-vetoes-ordinance-banning-right-turns-on-red-city-council-downtown-city-wide-rhode-island-december-23-2026"
+    ],
+    [
+     "Providence Business News",
+     "https://pbn.com/smiley-vetoes-providence-right-turn-on-red-ban"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-right-on-red-veto.svg",
+    "alt": "Graphic: Smiley vetoes right-on-red ban, Mayor Brett Smiley, Providence, Dec. 23, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1222-foulkes-coo",
+   "date": "2026-12-22",
+   "kind": "Governor-elect",
+   "follows": [
+    "ri-pol-1221-block-hawkins-webber",
+    "ri-pol-1218-foulkes-cabinet"
+   ],
+   "headline": "Foulkes names Tony Clapsis chief operating officer and Caitlin Molina his deputy",
+   "body": [
+    "Gov.-elect Helena Buonanno Foulkes announced Dec. 22 that Tony Clapsis, chief executive of Optum Life Sciences, will be the state's chief operating officer and Caitlin Molina will be deputy chief operating officer, Rhode Island Current reported. Clapsis worked with Foulkes at CVS Health. Molina is executive director of the Foulkes transition team and a former deputy director of the Rhode Island Department of Human Services. Transition spokesperson Jon Carvalho put Clapsis's salary at $233,472 and Molina's at $197,693.",
+    "“Rhode Islanders shouldn't have to worry about which agency is responsible for solving a problem,” Foulkes said in a statement. “They should be able to count on their government to get it done.” Former Gov. Gina Raimondo created the chief operating officer post in 2016. The hires bring Foulkes to nine key leadership roles filled two weeks before she takes office; her cabinet picks, including Courtney Hawkins at Administration, Michael Kadish as energy commissioner and Nora Crowley at Labor and Training, still need Senate confirmation."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current",
+     "https://rhodeislandcurrent.com/2026/12/22/foulkes-names-coo-and-deputy-to-bring-private-sector-focus-to-state-government/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-foulkes-coo.svg",
+    "alt": "Graphic: Foulkes names COO and deputy, Governor-elect Helena Foulkes, Dec. 22, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1222-housing-tolls",
+   "date": "2026-12-22",
+   "kind": "General Assembly",
+   "headline": "Legislative leaders voice doubts about Foulkes's housing funding plan and truck tolls",
+   "body": [
+    "House Speaker Chris Blazejewski and Senate President Val Lawson did not voice support for Gov.-elect Helena Buonanno Foulkes's campaign plan to use the new millionaires' tax to help spur 20,000 housing units, NBC 10 reported Dec. 22 after the leaders appeared on its 10 News Conference. That revenue now goes to the state's general fund. “I think the current millionaires' tax is already accounted for,” Lawson said. Foulkes said, “Housing will be the number one thing they grade us on and that is my job to work with the General Assembly.”",
+    "The leaders and the incoming governor also differ on the state's dormant truck tolls. Foulkes does not want to turn them back on, NBC 10 reported; the state has spent more than $10 million readying them, and they are projected to collect $40 million a year for road and bridge repair. Asked whether the tolls should return, Lawson said, “Yes.” Blazejewski said, “I just want to fund roads and bridges adequately and fund public transit as well.” Foulkes said she will work on the budget in the next 30 days."
+   ],
+   "sources": [
+    [
+     "NBC 10",
+     "https://turnto10.com/politics/foulkes-responds-to-skepticism-for-lawmakers-over-housing-and-truck-toll-plans"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-housing-tolls.svg",
+    "alt": "Graphic: Housing plan and truck tolls, Foulkes and legislative leaders, Dec. 22, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -469,14 +547,16 @@
    "opened": "2026-12-03",
    "storyIds": [
     "ri-pol-1203-council-alpr-ban",
-    "ri-pol-1217-alpr-ban-law"
+    "ri-pol-1217-alpr-ban-law",
+    "ri-pol-1223-right-on-red-veto"
    ],
    "status": "open",
-   "watch": "Second passage votes; mayor's action",
-   "next": "Second passage Dec. 17, 2026. Downtown ban starts March 1, 2027; citywide Jan. 1, 2028. Watch the mayor's action.",
+   "watch": "Council override vote; Mayor-elect Morales's position; a targeted alternative",
+   "next": "Smiley vetoed the ordinance Dec. 23, 2026. Watch for a council override vote before or after the January change of mayors.",
    "sources": [
     "https://council.providenceri.gov/2026/12/03/providence-city-council-bans-alprs-looks-ahead-to-2027/",
-    "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/"
+    "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/",
+    "https://turnto10.com/news/local/providence-mayor-brett-smiley-vetoes-ordinance-banning-right-turns-on-red-city-council-downtown-city-wide-rhode-island-december-23-2026"
    ]
   },
   {
@@ -532,11 +612,12 @@
     "ri-pol-1215-ocean-deputy",
     "ri-pol-1216-rivera-foulkes",
     "ri-pol-1218-foulkes-cabinet",
-    "ri-pol-1221-block-hawkins-webber"
+    "ri-pol-1221-block-hawkins-webber",
+    "ri-pol-1222-foulkes-coo"
    ],
    "status": "open",
    "watch": "Cabinet and staff appointments, including education commissioner, budget director, chief digital officer and labor director; inaugural committee donors if disclosed; Jan. 5 swearing-in",
-   "next": "Cabinet hires so far: Crowley (Labor and Training), Kadish (Energy Resources), Gray kept at DEM, Hawkins (Administration), Webber (OMB), Block (chief digital officer). Senate confirmation not scheduled. Inauguration Jan. 5, 2027.",
+   "next": "Cabinet hires so far: Crowley (Labor and Training), Kadish (Energy Resources), Gray kept at DEM, Hawkins (Administration), Webber (OMB), Block (chief digital officer); Clapsis named COO and Molina deputy COO Dec. 22. Senate confirmation not scheduled. Inauguration Jan. 5, 2027.",
    "sources": [
     "https://www.newsfromthestates.com/node/442123",
     "https://turnto10.com/news/local/rhode-island-governor-elect-helena-foulkes-names-jon-romano-chief-of-staff-transition-inauguration-december-14-2026",
@@ -544,7 +625,8 @@
     "https://www.newsfromthestates.com/article/central-falls-mayor-rivera-join-foulkes-administration-setting-city-special-election",
     "https://www.newsfromthestates.com/article/foulkes-names-new-state-energy-commissioner-while-keeping-dem-director-place",
     "https://www.bostonglobe.com/2026/12/21/metro/foulkes-names-former-rival-ken-block-chief-digital-officer-ri/",
-    "https://www.newsfromthestates.com/node/443409"
+    "https://www.newsfromthestates.com/node/443409",
+    "https://rhodeislandcurrent.com/2026/12/22/foulkes-names-coo-and-deputy-to-bring-private-sector-focus-to-state-government/"
    ]
   },
   {
@@ -590,6 +672,20 @@
    "next": "Judiciary hearing Dec. 29, 2026, 3 p.m.; possible special session Jan. 4, 2027, 3 p.m.",
    "sources": [
     "https://rhodeislandcurrent.com/2026/12/18/ri-senate-will-be-back-before-2027-session-begins-to-consider-pardons-ig-confirmation/"
+   ]
+  },
+  {
+   "id": "ri-foulkes-budget",
+   "title": "Foulkes first budget: housing funding and truck tolls",
+   "opened": "2026-12-22",
+   "storyIds": [
+    "ri-pol-1222-housing-tolls"
+   ],
+   "status": "open",
+   "watch": "Budget proposal; housing funding source; truck toll decision; General Assembly response",
+   "next": "Foulkes said she will work on the budget in the next 30 days; she takes office Jan. 5, 2027",
+   "sources": [
+    "https://turnto10.com/politics/foulkes-responds-to-skepticism-for-lawmakers-over-housing-and-truck-toll-plans"
    ]
   }
  ]
