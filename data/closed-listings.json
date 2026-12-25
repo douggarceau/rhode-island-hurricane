@@ -7454,6 +7454,65 @@
     "Doctoral background mentioned; check required versus preferred",
     "Intern"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "file": "majors.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "employer_id": "brown_health",
+    "requisition_id": "JR-113529",
+    "title": "Patient Transporter",
+    "city": "Newport",
+    "state": "RI",
+    "address": "11 Friendship Street",
+    "skill_level": "entry_certificate_required",
+    "requirements": "Current CPR certification; read and follow instructions. Lift 25–50 lb. No minimum experience duration listed.",
+    "pay": {
+     "min": 18,
+     "max": 25.82,
+     "currency": "USD",
+     "period": null,
+     "note": "Numeric employer pay range; period not labeled in extracted page. Confirm hourly basis."
+    },
+    "employment_type": "full_time",
+    "hours_per_week": 40,
+    "shift": "1:00–9:30 p.m.; rotating weekends and holidays",
+    "work_arrangement": "on_site",
+    "posted_date": "2026-08-31",
+    "closing_date": null,
+    "status": "official_listing_available",
+    "application_instructions": "Open the official listing and use its Apply link.",
+    "source_url": "https://jobs.brownhealth.org/search/jobdetails/patient-transporter/40c40add-3ed0-444a-9452-b8b5ea0b14d4",
+    "checked_on": "2026-11-12"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Workable: no longer on the board",
+   "item": [
+    "Pavago",
+    "Licensed Insurance Customer Service Representative (P&C)",
+    4,
+    "1 year experience stated",
+    "Customer service & technical support",
+    "South Africa",
+    "Country / region restricted or not fully specified",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "",
+    "Check any onboarding, event, or travel conditions in the employer posting.; License or certification mentioned; check mandatory requirements",
+    "https://apply.workable.com/pavago/j/322FA0FCB5/",
+    1,
+    "Not published / not normalized",
+    [
+     "https://apply.workable.com/pavago/j/322FA0FCB5/"
+    ]
+   ]
   }
  ]
 }
