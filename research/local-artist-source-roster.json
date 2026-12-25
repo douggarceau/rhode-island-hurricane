@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "hub": "rhode-island",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "matrix_version": "2026-12-16.7",
   "target_individuals": 500,
   "notes": "Initial source records only. Confirm ongoing professional activity and public profiles before counting an individual as actively monitored. A collective counts once separately, not as five people. Candidate records are not verified active subjects. Station-schedule records establish public professional activity at a Rhode Island-serving station, not residency; reconfirm current activity and resolve aliases before claiming all are actively monitored. National syndicated personalities excluded from active counts.",
-  "verified_source_individuals": 108,
-  "verified_source_collectives": 3,
+  "verified_source_individuals": 113,
+  "verified_source_collectives": 5,
   "candidates": 0,
   "records": [
     {
@@ -23,8 +23,8 @@
       "evidence": "Public portfolio documents live-music photography in Rhode Island.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "rick-farrell",
@@ -40,8 +40,8 @@
       "evidence": "Organizing arts center documents Providence-based concert photographer and regional work.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "richard-mccaffrey",
@@ -58,8 +58,8 @@
       "evidence": "Exhibiting arts center identifies Providence-based music industry photographer.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "vinnie-bellows",
@@ -78,7 +78,7 @@
       "evidence": "Own production site names Bellows and documents local live-event videography and sound work.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -95,8 +95,8 @@
       "evidence": "Local publication documents public Rhode Island exhibit; artist portfolio and organizer listing to be followed.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "mary-gazda",
@@ -112,7 +112,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -129,7 +129,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -146,7 +146,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -163,7 +163,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -180,7 +180,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -197,7 +197,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -214,7 +214,7 @@
       "evidence": "Official juried artist directory lists photography practice; locate individual public professional profile during ongoing discovery.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved"
     },
     {
@@ -232,7 +232,7 @@
       "evidence": "Official band press kit identifies Rhode Island roots and local live performance.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -250,7 +250,7 @@
       "evidence": "Named on the official URI station program guide: Hip Hop @ Nite",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -268,7 +268,7 @@
       "evidence": "Named on the official URI station program guide: Sunday Morning Jazz",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -286,7 +286,7 @@
       "evidence": "Named on the official URI station program guide: Shades of Blue",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -304,7 +304,7 @@
       "evidence": "Named on the official URI station program guide: Shades of Blue / The Trip",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -322,7 +322,7 @@
       "evidence": "Named on the official URI station program guide: Shades of Blue",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -340,7 +340,7 @@
       "evidence": "Named on the official URI station program guide: Reggae Showcase",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -358,7 +358,7 @@
       "evidence": "Named on the official URI station program guide: Picture This",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -376,7 +376,7 @@
       "evidence": "Named on the official URI station program guide: Layin’ In The Groove",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -394,7 +394,7 @@
       "evidence": "Named on the official URI station program guide: Swing Shift",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -412,7 +412,7 @@
       "evidence": "Named on the official URI station program guide: Divertimento",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -430,7 +430,7 @@
       "evidence": "Named on the official URI station program guide: Jazz Journey",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -448,7 +448,7 @@
       "evidence": "Named on the official URI station program guide: Jazz Explorer",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -466,7 +466,7 @@
       "evidence": "Named on the official URI station program guide: Divertimento",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -484,7 +484,7 @@
       "evidence": "Named on the official URI station program guide: Named program host",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -502,7 +502,7 @@
       "evidence": "Named on the official URI station program guide: Long Live Rock & Roll",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -520,7 +520,7 @@
       "evidence": "Named on the official URI station program guide: The Graveyard Shift",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -538,7 +538,7 @@
       "evidence": "Named on the official URI station program guide: 47 North Adventures",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -556,7 +556,7 @@
       "evidence": "Named on the official URI station program guide: Marks Remarks",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -574,7 +574,7 @@
       "evidence": "Named on the official URI station program guide: Hour of Power",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -592,7 +592,7 @@
       "evidence": "Named on the official URI station program guide: Named program host",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -610,7 +610,7 @@
       "evidence": "Named on the official URI station program guide: The Garage",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -628,7 +628,7 @@
       "evidence": "Named on the official URI station program guide: The Vocalists & Localists Show",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -646,7 +646,7 @@
       "evidence": "Named on the official URI station program guide: Divertimento",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -664,7 +664,7 @@
       "evidence": "Named on the official URI station program guide: The Show",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -682,7 +682,7 @@
       "evidence": "Named on the official URI station program guide: The Boudin Barndance",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -700,7 +700,7 @@
       "evidence": "Named on the official URI station program guide: Record Shop Radio",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -718,7 +718,7 @@
       "evidence": "Named on the official URI station program guide: Jazz",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -736,7 +736,7 @@
       "evidence": "Named on the official URI station program guide: Real Rap Radio",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -754,7 +754,7 @@
       "evidence": "Named on the official URI station program guide: The Bluegrass Breakdown",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -772,7 +772,7 @@
       "evidence": "Named on the official URI station program guide: Delirium",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -790,7 +790,7 @@
       "evidence": "Named on the official URI station program guide: After Hours",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -808,7 +808,7 @@
       "evidence": "Named on the official URI station program guide: Cape Verdean Afro Beat",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -826,7 +826,7 @@
       "evidence": "Named on the official URI station program guide: Top Rank Radio Show",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -844,7 +844,7 @@
       "evidence": "Named on the official URI station program guide: Alchemy",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -864,7 +864,7 @@
       "evidence": "Official 94 HJY biography identifies Doug Palmieri by full name; the official Doug & Jenn profile and current schedule confirm the recurring Providence-station role.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -882,7 +882,7 @@
       "evidence": "Official station co-host profile; local recurring show.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -900,7 +900,7 @@
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -918,7 +918,7 @@
       "evidence": "Named in official station show listings.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -936,8 +936,8 @@
       "evidence": "Listed in official station schedule; regional station affiliation.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wwkx-106-3-the-wolf-heather-gersten",
@@ -954,8 +954,8 @@
       "evidence": "Listed in official station schedule; regional station affiliation.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wwkx-106-3-the-wolf-mike-english",
@@ -972,8 +972,8 @@
       "evidence": "Listed in official station schedule; regional station affiliation.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-gene-valicenti",
@@ -990,8 +990,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-tara-granahan",
@@ -1008,8 +1008,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-matt-allen",
@@ -1026,8 +1026,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-dan-yorke",
@@ -1044,8 +1044,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-630-am-99-7-fm-bill-haberman",
@@ -1062,8 +1062,8 @@
       "evidence": "Named local show in the official WPRO schedule.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wnri-1380-am-99-9-fm-jeff-gamache",
@@ -1080,8 +1080,8 @@
       "evidence": "Official station identifies a named local news program.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "whjj-920-am-jim-polito",
@@ -1098,7 +1098,7 @@
       "evidence": "The current official NewsRadio 920 WHJJ schedule lists The Jim Polito Show; national syndicated shows on the schedule remain excluded from local counts.",
       "verified_at": "2026-12-16",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -1116,8 +1116,8 @@
       "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
       "verified_at": "2026-12-17",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-steph",
@@ -1134,7 +1134,7 @@
       "evidence": "Official 94 HJY host page and current station lineup confirm the public professional station role.",
       "verified_at": "2026-12-17",
       "status": "verified_source",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
@@ -1150,7 +1150,7 @@
       ],
       "evidence": "Official WPRO show page and current schedule identify Tony DeJesus as host of Big Blue Bug.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
@@ -1167,9 +1167,9 @@
       ],
       "evidence": "Official WPRO show page identifies Paul Zangari as a longtime Rhode Island broadcaster and Drive-thru Radio co-host.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "wpro-john-zangari",
@@ -1184,9 +1184,9 @@
       ],
       "evidence": "Official WPRO show page identifies John Zangari as a Drive-thru Radio co-host.",
       "verified_at": "2026-12-17",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
-      "last_check_state": "stored_public_source_unresolved"
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "whjy-94-1-fm-kat-vance",
@@ -1204,7 +1204,7 @@
       ],
       "evidence": "Official 94 HJY profile and current weekend schedules identify Kat Vance as an on-air personality serving the Providence station.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1223,7 +1223,7 @@
       ],
       "evidence": "Official 94 HJY profile and current Sunday schedule identify Rob Anthony as an on-air personality serving the Providence station.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1242,7 +1242,7 @@
       ],
       "evidence": "Current official 94 HJY weekend schedules identify Ryan O'Callahan in multiple on-air shifts; no residential claim or national-syndication claim is made.",
       "verified_at": "2026-12-19",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1260,8 +1260,8 @@
       ],
       "evidence": "Current official WPRO schedule lists Don Sowa's MoneyTalk weekdays from 6 to 7 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1278,8 +1278,8 @@
       ],
       "evidence": "Current official WPRO schedule lists Bartholomewtown on Saturdays from 3 to 4 p.m.; national syndicated programs were not counted.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1297,7 +1297,7 @@
       ],
       "evidence": "Official WRIU program guide lists Hannah's Show, and the current 2026–2027 executive board identifies Hannah Oliver as FM Program Director.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1316,7 +1316,7 @@
       ],
       "evidence": "Official WRIU program guide lists Thomas Duksta as host of Traditions; a current station playlist identifies the host as Tom Duksta.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1335,7 +1335,7 @@
       ],
       "evidence": "Official WRIU program guide lists Michael Stevenson, and the station's 2026 profile confirms Mike Stevenson as host of The Kingston Coffee House.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1354,7 +1354,7 @@
       ],
       "evidence": "Current official WRIU pages identify Michael Duffy as Specialty Programs music director and non-student representative.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1372,7 +1372,7 @@
       ],
       "evidence": "Current official WRIU music-directors page identifies Brendan Kelley as the RPM/Dance/Electronic music director.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1390,7 +1390,7 @@
       ],
       "evidence": "Current official WRIU music-directors page identifies Toni P as the World music director; this public professional name is retained without guessing a private/legal name.",
       "verified_at": "2026-12-20",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
@@ -1408,7 +1408,7 @@
       ],
       "evidence": "Official WPRO pages identify Cortney Nicolato as host of United in 401, a current Saturday 1 p.m. public-affairs program spotlighting Rhode Island people, programs and partnerships.",
       "verified_at": "2026-12-21",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "stored_public_source_unresolved",
       "status": "verified_source"
     },
@@ -1425,8 +1425,8 @@
       ],
       "evidence": "Official Rhode Island State Council on the Arts release identifies Avikunthak as a Providence filmmaker and 2026–2028 multi-year arts grant recipient required to remain a Rhode Island resident during the grant period.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1444,8 +1444,8 @@
       ],
       "evidence": "Official Rhode Island State Council on the Arts release identifies Cetilia as a Providence cellist, composer and educator and a 2026–2028 multi-year arts grant recipient.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1462,8 +1462,8 @@
       ],
       "evidence": "Official Rhode Island State Council on the Arts release identifies Harada as a North Providence printmaker and graphic artist and a 2026–2028 multi-year arts grant recipient.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1480,8 +1480,8 @@
       ],
       "evidence": "Current official RISCA staff biography, updated Oct. 22, 2026, identifies Jweinat/Lizzy Sour as a Providence-based interdisciplinary artist, educator, curator and community organizer working across murals, printmaking, painting, sculpture and design.",
       "verified_at": "2026-12-22",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed",
       "status": "verified_source"
     },
     {
@@ -1497,7 +1497,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Bob Adams for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1514,7 +1514,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Bonnie Jaffe for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1531,7 +1531,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Carol Beatrice for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1548,7 +1548,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Catherine Kaiser for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1565,7 +1565,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Christopher Clancy for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1582,7 +1582,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Cindy Klein for photography and watercolor.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1599,7 +1599,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Cindy Horovitz Wilson for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1616,7 +1616,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists David Zapatka for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1633,7 +1633,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Denise Boisvert for pastel and photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1650,7 +1650,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Donna St Amant for photography (scanography).",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1667,7 +1667,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Donna Marie Horan for photography and paper sculpture.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1684,7 +1684,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Eileen McCarney Muldoon for photographic art and portraiture.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1701,7 +1701,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Erin Walsh for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1718,7 +1718,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Fred Blau for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1735,7 +1735,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Gary Carlson for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1752,7 +1752,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Gene St Pierre for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1769,7 +1769,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists George Salter for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1786,7 +1786,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Gerry Grabowski for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1803,7 +1803,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Howard Schlesinger for photography and digital print.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1820,7 +1820,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Janet MacCausland for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1837,7 +1837,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Jean Duffy for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1854,7 +1854,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Jeff Potter for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1871,7 +1871,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists John Pitocco for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1888,7 +1888,7 @@
       ],
       "evidence": "Official Wickford Art Association juried artist directory lists Susan Graefe for photography.",
       "verified_at": "2026-12-23",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "stored_public_source_unresolved"
     },
@@ -1906,9 +1906,9 @@
       ],
       "evidence": "The Providence Art Club lists Brewster among its studio artists and schedules her solo exhibition Into Japan for January 24 through February 11.",
       "verified_at": "2026-12-24",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
-      "last_check_state": "verified_current_public_professional_activity"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "craig-masten",
@@ -1924,9 +1924,9 @@
       ],
       "evidence": "Masten identifies his Providence Art Club studio and work as an instructor. The club lists his February 14 gallery opening.",
       "verified_at": "2026-12-24",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
-      "last_check_state": "verified_current_public_professional_activity"
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "nick-paciorek",
@@ -1942,9 +1942,9 @@
       ],
       "evidence": "The artist’s gallery lists his work and Pawtucket studio connection. The Providence Art Club schedules his February 14 gallery opening.",
       "verified_at": "2026-12-24",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
-      "last_check_state": "verified_current_public_professional_activity"
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
     },
     {
       "canonical_id": "providence-art-club",
@@ -1960,9 +1960,9 @@
       ],
       "evidence": "The club maintains a public schedule for its three Providence galleries and gives the address at 11 Thomas Street.",
       "verified_at": "2026-12-24",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
-      "last_check_state": "verified_current_public_professional_activity"
+      "last_check_state": "stored_public_source_unresolved"
     },
     {
       "canonical_id": "greenwich-odeum",
@@ -1979,7 +1979,130 @@
       ],
       "evidence": "The venue’s public concert listing and 94 HJY’s event announcement identify the East Greenwich venue as the host of the March 26 show.",
       "verified_at": "2026-12-24",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "stored_public_source_retrievable_individual_activity_not_reassessed"
+    },
+    {
+      "canonical_id": "brendan-adams",
+      "public_professional_name": "Brendan Adams",
+      "subject_type": "individual",
+      "categories": [
+        1
+      ],
+      "public_location": "Bristol, RI",
+      "public_source_urls": [
+        "https://www.bristolartmuseum.org/here-and-now-three-perspectives-on-place.html"
+      ],
+      "evidence": "Bristol Art Museum identifies Adams as a Bristol photographer and displays his harbor work.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "john-paul-mccaughey",
+      "public_professional_name": "John Paul McCaughey",
+      "subject_type": "individual",
+      "categories": [
+        10
+      ],
+      "public_location": "Kingston, RI (public exhibition juror role)",
+      "public_source_urls": [
+        "https://www.johnmccaugheyart.com/teaching-portfolio",
+        "https://www.southcountyart.org/call-for-art"
+      ],
+      "evidence": "Artist’s portfolio documents printmaking education and work. South County Art Association names the Providence-born artist as its exhibition juror in Kingston.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "saberah-s-malik",
+      "public_professional_name": "Saberah S. Malik",
+      "subject_type": "individual",
+      "categories": [
+        10
+      ],
+      "public_location": "Warwick, RI",
+      "public_source_urls": [
+        "https://arts.ri.gov/press-releases/new-exhibit-opens-state-health-laboratories-risca-gallery-featuring-warwick-artist"
+      ],
+      "evidence": "RISCA identifies Malik as a Warwick textile artist and documents her current public gallery commission and March reception.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "dj-r-i-k",
+      "public_professional_name": "DJ R-I-K",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Kingston, RI (WRIU broadcast affiliation)",
+      "public_source_urls": [
+        "https://wriu.org/world-wide-waves-december-20-2026-dj-r-i-k/",
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "WRIU credits the public on-air name for its December 20 World Wide Waves broadcast and lists the local program in its schedule.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "dj-madame-b",
+      "public_professional_name": "DJ Madame B",
+      "subject_type": "individual",
+      "categories": [
+        7
+      ],
+      "public_location": "Kingston, RI (WRIU broadcast affiliation)",
+      "public_source_urls": [
+        "https://wriu.org/mujermundial/",
+        "https://wriu.org/program-guide/"
+      ],
+      "evidence": "WRIU lists her as a rotating World Wide Waves host and credits her own November broadcast.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "bristol-art-museum",
+      "public_professional_name": "Bristol Art Museum",
+      "subject_type": "collective",
+      "categories": [
+        9
+      ],
+      "public_location": "Bristol, RI",
+      "public_source_urls": [
+        "https://www.bristolartmuseum.org/here-and-now-three-perspectives-on-place.html"
+      ],
+      "evidence": "The museum operates a public exhibition program and published the Here & Now exhibition dates.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
+      "status": "verified_source",
+      "last_check_state": "verified_current_public_professional_activity"
+    },
+    {
+      "canonical_id": "south-county-art-association",
+      "public_professional_name": "South County Art Association",
+      "subject_type": "collective",
+      "categories": [
+        9
+      ],
+      "public_location": "Kingston, RI",
+      "public_source_urls": [
+        "https://www.southcountyart.org/exhibit-schedule",
+        "https://www.southcountyart.org/call-for-art"
+      ],
+      "evidence": "Organization operates the Helme House gallery and publishes the Winter All Media 2027 exhibition and opening reception schedule.",
+      "verified_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
       "status": "verified_source",
       "last_check_state": "verified_current_public_professional_activity"
     }
@@ -1994,8 +2117,8 @@
       "official_live_player": "https://www.iheart.com/live/94-hjy-2049/?embed=true",
       "official_logo": "https://i.iheart.com/v3/catalog/live/2049?ops=ratio%281%2C1%29%2Cscale%28166%2C0%29&cacheable=true",
       "watch": "Check first daily: local concerts, station-hosted appearances, community events, interviews, competitions, giveaways and schedule changes. No sports or out-of-state listing unless existing editorial rules permit.",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "checked_first_official_concert_calendar_in_state_all_squier_verified"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "official_calendars_checked_first_previously_listed_in_state_concert_reconfirmed"
     },
     {
       "name": "WHJJ 920 AM",
@@ -2004,8 +2127,8 @@
       "site": "https://www.iheart.com/live/newsradio-920-whjj-3223/",
       "official_live_player": "https://www.iheart.com/live/newsradio-920-whjj-3223/?embed=true",
       "watch": "Local reporting, community appearances and broadcast personalities. National syndicated shows do not count as local people.",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "direct_public_station_page_unresolved_full_schedule_unverified"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "official_live_page_checked_no_additional_local_host_verified"
     },
     {
       "name": "WPRO 630 AM / 99.7 FM",
@@ -2015,8 +2138,8 @@
       "official_live_player": "https://www.997wpro.com/player",
       "schedule": "https://www.997wpro.com/shows/",
       "watch": "Local on-air personalities, local interviews and station events.",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "direct_station_schedule_unresolved_official_show_pages_indexed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "official_show_listing_indexed_direct_schedule_unresolved"
     },
     {
       "name": "106.3 The Wolf",
@@ -2024,8 +2147,8 @@
       "format": "classic rock",
       "site": "https://www.thewolf1063.com/",
       "schedule": "https://www.thewolf1063.com/shows/",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "direct_schedule_unresolved"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "public_station_and_host_pages_indexed_existing_local_host"
     },
     {
       "name": "WRIU 90.3 FM",
@@ -2033,24 +2156,24 @@
       "format": "community/college",
       "site": "https://wriu.org/",
       "schedule": "https://wriu.org/program-guide/",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "official_public_program_guide_checked"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "official_program_guide_checked_two_locally_affiliated_hosts_verified"
     },
     {
       "name": "WBRU",
       "priority": 6,
       "format": "student-run radio and multimedia",
       "site": "https://www.wbru.com/about",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "official_about_page_checked_current_personnel_not_reassessed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "official_about_page_rechecked"
     },
     {
       "name": "WNRI",
       "priority": 7,
       "format": "community/news/talk",
       "site": "https://wnri.com/",
-      "last_checked_at": "2026-12-24",
-      "last_check_state": "official_station_site_checked_current_personnel_not_reassessed"
+      "last_checked_at": "2026-12-25",
+      "last_check_state": "official_station_homepage_rechecked"
     },
     {
       "name": "The Providence Journal",
@@ -2058,8 +2181,963 @@
       "format": "local newspaper",
       "site": "https://www.providencejournal.com/",
       "watch": "Use as supplementary local press source; link to the original, no republishing or paywall bypass.",
-      "last_checked_at": "2026-12-24",
+      "last_checked_at": "2026-12-25",
       "last_check_state": "direct_public_homepage_unresolved"
     }
-  ]
+  ],
+  "last_discovery_run": {
+    "date": "2026-12-25",
+    "version": "2026-12-16.7",
+    "category_keyword_locality_queries": [
+      {
+        "category_id": 1,
+        "keyword": "cabaret photographer",
+        "locality": "Central Falls"
+      },
+      {
+        "category_id": 2,
+        "keyword": "editorial model",
+        "locality": "Westerly"
+      },
+      {
+        "category_id": 3,
+        "keyword": "punk band",
+        "locality": "Scituate"
+      },
+      {
+        "category_id": 4,
+        "keyword": "music video director",
+        "locality": "Jamestown"
+      },
+      {
+        "category_id": 5,
+        "keyword": "music podcast",
+        "locality": "Warren"
+      },
+      {
+        "category_id": 6,
+        "keyword": "music journalist",
+        "locality": "Middletown"
+      },
+      {
+        "category_id": 7,
+        "keyword": "local broadcast producer",
+        "locality": "Hopkinton"
+      },
+      {
+        "category_id": 8,
+        "keyword": "bar music coordinator",
+        "locality": "Pawtucket"
+      },
+      {
+        "category_id": 9,
+        "keyword": "burlesque event producer",
+        "locality": "North Kingstown"
+      },
+      {
+        "category_id": 10,
+        "keyword": "music graphic designer",
+        "locality": "Cumberland"
+      },
+      {
+        "category_id": 11,
+        "keyword": "rock producer",
+        "locality": "North Smithfield"
+      },
+      {
+        "category_id": 12,
+        "keyword": "recording engineer",
+        "locality": "Woonsocket"
+      },
+      {
+        "category_id": 13,
+        "keyword": "DIY record label",
+        "locality": "Charlestown"
+      },
+      {
+        "category_id": 14,
+        "keyword": "artist manager",
+        "locality": "Johnston"
+      },
+      {
+        "category_id": 15,
+        "keyword": "audio visual crew",
+        "locality": "Providence"
+      },
+      {
+        "category_id": 16,
+        "keyword": "record store day participating store",
+        "locality": "East Greenwich"
+      },
+      {
+        "category_id": 17,
+        "keyword": "pinup fashion",
+        "locality": "Smithfield"
+      },
+      {
+        "category_id": 18,
+        "keyword": "drag cabaret",
+        "locality": "Exeter"
+      },
+      {
+        "category_id": 19,
+        "keyword": "recording history researcher",
+        "locality": "East Providence"
+      },
+      {
+        "category_id": 20,
+        "keyword": "venue fan page",
+        "locality": "South Kingstown"
+      },
+      {
+        "category_id": 21,
+        "keyword": "classic car club",
+        "locality": "Foster"
+      },
+      {
+        "category_id": 22,
+        "keyword": "custom car painter",
+        "locality": "New Shoreham"
+      },
+      {
+        "category_id": 23,
+        "keyword": "independent tattoo shop",
+        "locality": "Barrington"
+      },
+      {
+        "category_id": 24,
+        "keyword": "editorial makeup artist",
+        "locality": "Tiverton"
+      },
+      {
+        "category_id": 25,
+        "keyword": "corsetry designer",
+        "locality": "Burrillville"
+      },
+      {
+        "category_id": 26,
+        "keyword": "swing dance social",
+        "locality": "Warwick"
+      },
+      {
+        "category_id": 27,
+        "keyword": "burlesque emcee",
+        "locality": "West Warwick"
+      },
+      {
+        "category_id": 28,
+        "keyword": "bar manager",
+        "locality": "North Providence"
+      },
+      {
+        "category_id": 29,
+        "keyword": "screen printing studio",
+        "locality": "West Greenwich"
+      },
+      {
+        "category_id": 30,
+        "keyword": "music street team",
+        "locality": "Newport"
+      },
+      {
+        "category_id": 31,
+        "keyword": "public house show announcement",
+        "locality": "Narragansett"
+      },
+      {
+        "category_id": 32,
+        "keyword": "all ages DIY space",
+        "locality": "Glocester"
+      },
+      {
+        "category_id": 33,
+        "keyword": "DIY print publisher",
+        "locality": "Block Island"
+      },
+      {
+        "category_id": 34,
+        "keyword": "rock poster art",
+        "locality": "Bristol"
+      },
+      {
+        "category_id": 35,
+        "keyword": "concert footage creator",
+        "locality": "Portsmouth"
+      },
+      {
+        "category_id": 36,
+        "keyword": "custom guitar builder",
+        "locality": "Richmond"
+      },
+      {
+        "category_id": 37,
+        "keyword": "music practice room",
+        "locality": "Cranston"
+      },
+      {
+        "category_id": 38,
+        "keyword": "roller derby league",
+        "locality": "Coventry"
+      },
+      {
+        "category_id": 39,
+        "keyword": "sideshow show producer",
+        "locality": "Lincoln"
+      },
+      {
+        "category_id": 40,
+        "keyword": "music media relations",
+        "locality": "Little Compton"
+      },
+      {
+        "category_id": 41,
+        "keyword": "music community accommodation",
+        "locality": "Central Falls"
+      },
+      {
+        "category_id": 42,
+        "keyword": "artist lodging policy",
+        "locality": "Westerly"
+      },
+      {
+        "category_id": 43,
+        "keyword": "venue guest rooms musicians",
+        "locality": "Scituate"
+      },
+      {
+        "category_id": 44,
+        "keyword": "group lodging touring bands",
+        "locality": "Jamestown"
+      },
+      {
+        "category_id": 45,
+        "keyword": "hostel private bunk room",
+        "locality": "Warren"
+      },
+      {
+        "category_id": 46,
+        "keyword": "artist live work space",
+        "locality": "Middletown"
+      },
+      {
+        "category_id": 47,
+        "keyword": "cooperative studio housing",
+        "locality": "Hopkinton"
+      },
+      {
+        "category_id": 48,
+        "keyword": "housing lottery artist program",
+        "locality": "Pawtucket"
+      },
+      {
+        "category_id": 49,
+        "keyword": "artist studio sublease",
+        "locality": "North Kingstown"
+      },
+      {
+        "category_id": 50,
+        "keyword": "creative retreat lodging",
+        "locality": "Cumberland"
+      },
+      {
+        "category_id": 51,
+        "keyword": "affordable passenger van",
+        "locality": "North Smithfield"
+      },
+      {
+        "category_id": 52,
+        "keyword": "musician transportation collective",
+        "locality": "Woonsocket"
+      },
+      {
+        "category_id": 53,
+        "keyword": "band tour chauffeur",
+        "locality": "Charlestown"
+      },
+      {
+        "category_id": 54,
+        "keyword": "band gear trailer rental",
+        "locality": "Johnston"
+      },
+      {
+        "category_id": 55,
+        "keyword": "tour vehicle parking guidance",
+        "locality": "Providence"
+      },
+      {
+        "category_id": 56,
+        "keyword": "concert venue access directions",
+        "locality": "East Greenwich"
+      },
+      {
+        "category_id": 57,
+        "keyword": "stage equipment hire",
+        "locality": "Smithfield"
+      },
+      {
+        "category_id": 58,
+        "keyword": "independent booking network",
+        "locality": "Exeter"
+      },
+      {
+        "category_id": 59,
+        "keyword": "stage manager",
+        "locality": "East Providence"
+      },
+      {
+        "category_id": 60,
+        "keyword": "tour break even calculator",
+        "locality": "South Kingstown"
+      },
+      {
+        "category_id": 61,
+        "keyword": "independent album producer credits",
+        "locality": "Foster"
+      },
+      {
+        "category_id": 62,
+        "keyword": "musician producer",
+        "locality": "New Shoreham"
+      },
+      {
+        "category_id": 63,
+        "keyword": "demo recording workshop",
+        "locality": "Barrington"
+      },
+      {
+        "category_id": 64,
+        "keyword": "low cost recording studio",
+        "locality": "Tiverton"
+      },
+      {
+        "category_id": 65,
+        "keyword": "tape recording workshop",
+        "locality": "Burrillville"
+      },
+      {
+        "category_id": 66,
+        "keyword": "mobile photojournalist",
+        "locality": "Warwick"
+      },
+      {
+        "category_id": 67,
+        "keyword": "coffeehouse music venue",
+        "locality": "West Warwick"
+      },
+      {
+        "category_id": 68,
+        "keyword": "resident live band",
+        "locality": "North Providence"
+      }
+    ],
+    "distinct_existing_public_urls": 36,
+    "existing_public_urls_retrievable": 27,
+    "rechecked_record_endpoint_state": {
+      "reachable": 73,
+      "unresolved": 38
+    },
+    "venue_names_searched": 100,
+    "venue_stored_endpoints": [
+      {
+        "name": "Torpedo Bar & Lounge",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Runway 41",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Wally's Weiners PVD",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Dave's Bar and Grill",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Black Sheep",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Shannon View Inn",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "LJ's Kitchen",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "St Joseph Veterans Association",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Jack's Irish & Italian Pizza Pub",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "River Falls",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Spumoni's Restaurant",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Khoo Restaurant",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Moniker Brewery",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Chan's Fine Oriental Dining",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Miller's Crossing",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "PB & Js",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Foolproof Brewery",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Skeff's Pub",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Sullivans Publick House",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Picasso's Pizza",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Finn's Harborside",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Mirabar",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Koury's Tavern",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "McBride's Pub",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "O'Rourkes Bar & Grill",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Long Live Beerworks",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Twin Willows Restaurant",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Ogie's Trailer Park",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Hometown Tavern",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Providence Eagle",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Newport Vineyards",
+        "url": "https://mccaugheystandardtrivia.com/calendar",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Pivotal Brewing",
+        "url": "https://mccaugheystandardtrivia.com/calendar",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Newport Craft",
+        "url": "https://mccaugheystandardtrivia.com/calendar",
+        "source_type": "official_organizer_schedule",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Escada Bar & Grill",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Brick Pizza Co.",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Harmony Cafe",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "The Malted Barley",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "The Breachway Grill",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Camp Nowhere",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Aidan's Pub",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Our Spot",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Gregg's Restaurant",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Portside Tavern",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Snookers",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Gregg's Restaurant",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Brass Monkey",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "Cool Pickle",
+        "url": "https://thenewenglandtriviacompany.com/?page_id=5",
+        "source_type": "official_organizer_schedule",
+        "state": "unresolved"
+      },
+      {
+        "name": "PPAC",
+        "url": "https://www.ppacri.org/news/detail/ppac-unveils-the-20262027-broadway-season",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Jane Pickens Theater",
+        "url": "https://www.visitrhodeisland.com/event/festive-films-and-concerts-for-the-holidays-at-the-jpt/113055/",
+        "source_type": "existing_calendar_record",
+        "state": "unresolved"
+      },
+      {
+        "name": "The Venue at Wilcox Tavern",
+        "url": "https://purnayogashala.com/practice",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Untapped Games",
+        "url": "https://www.meetup.com/rigaming/events/317001758/",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "New Harvest Café",
+        "url": "https://oceanstatechess.com/event/providence-gambit-chess-club/",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Stadium Theatre",
+        "url": "https://stadiumtheatre.csstix.com/tickets.php?c=4109&d=4243&e=2941&step=1&type=interactive-chart",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Contemporary Theater Company",
+        "url": "https://www.contemporarytheatercompany.com/season",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Historic Park Theatre & Event Center",
+        "url": "https://theparkri.com/venue/the-historic-park-theatre-event-center/",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The VETS",
+        "url": "https://thevets.evenue.net/events/NT26",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Arctic Playhouse",
+        "url": "https://app.arts-people.com/index.php?show=305785",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Granite Theatre",
+        "url": "https://therenaissancecitytheatre.thundertix.com/events/254639",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Chelsea's Restaurant",
+        "url": "https://w1sye.org/",
+        "source_type": "existing_calendar_record",
+        "state": "unresolved"
+      },
+      {
+        "name": "Jack's Place",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Myrtle",
+        "url": "https://www.songkick.com/metro-areas/5274-us-providence/genre/rock",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Narragansett Café",
+        "url": "https://narragansettcaferi.com/event/king-vintage-band-3/",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Trinity Rep, Dowling Theater",
+        "url": "https://www.broadwayworld.com/article/THE-GETAWAY-DRIVER-CYRANO-More-Set-for-Trinity-Rep-2026-27-Season-20260507",
+        "source_type": "existing_calendar_record",
+        "state": "unresolved"
+      },
+      {
+        "name": "Shepherd's Run",
+        "url": "https://swimri.org/practice-schedules",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Roberts Hall, Rhode Island College",
+        "url": "https://www.providenceballet.com/twas-the-night-before-christmas.html",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "George Kent Performance Hall",
+        "url": "https://ci.ovationtix.com/35378/production/1274584",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Homestead Restaurant",
+        "url": "https://www.wrikdj.com/nightlife/schedule",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Cranston Portuguese Club",
+        "url": "https://getinlineri.com/rhode-island-line-dance-lessons-and-events/",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Amica Mutual Pavilion",
+        "url": "https://www.amicamutualpavilion.com/events/detail/disney-on-ice-presents-magic-in-the-stars",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Old Mountain Lanes",
+        "url": "https://w1sye.org/",
+        "source_type": "existing_calendar_record",
+        "state": "unresolved"
+      },
+      {
+        "name": "Rhode Island Philharmonic",
+        "url": "https://www.riphil.org/2026-2027-season",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Jenks Auditorium",
+        "url": "https://app.arts-people.com/index.php?ticketing=tcpri",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "J Studio, URI Fine Arts",
+        "url": "https://app.arts-people.com/index.php?ticketing=uri",
+        "source_type": "existing_calendar_record",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Strand Ballroom and Theatre",
+        "url": "https://www.visitrhodeisland.com/event/blackberry-smoke-providence/112826/",
+        "source_type": "existing_calendar_record",
+        "state": "unresolved"
+      },
+      {
+        "name": "Bally's Twin River Event Center",
+        "url": "https://www.visitrhodeisland.com/event/collective-soul-lincoln/112836/",
+        "source_type": "existing_calendar_record",
+        "state": "unresolved"
+      },
+      {
+        "name": "Pinehouse Kitchen",
+        "url": "https://www.findtrivia.us/ri/monday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Track 15",
+        "url": "https://www.findtrivia.us/ri/monday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Narragansett Brewing Co.",
+        "url": "https://www.findtrivia.us/ri/monday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Guild: Warren",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "McKinley's Pub",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "VFW Post 5390",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Trap",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Stevie D's Riverside Tavern",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Wing Power",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Guild: Pawtucket",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Ave Bar & Grill",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Surf Cantina",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Dev’s Tavern",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "East Providence Yacht Club",
+        "url": "https://www.findtrivia.us/ri/tuesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Flat River Tavern",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Antonio's Pizza by the Slice",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Phantom Farms Brewery",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Gators",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Spritzers",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Ciro’s",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Black Duck Tavern",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "39 West Restaurant & Lounge",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "The Chicken Coop Kitchen and Bar",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Pizza J",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      },
+      {
+        "name": "Providence Coal Fired Pizza",
+        "url": "https://www.findtrivia.us/ri/wednesday",
+        "source_type": "listed_recurring_event",
+        "state": "page_retrieved"
+      }
+    ]
+  }
 }
