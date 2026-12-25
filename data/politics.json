@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -519,6 +519,28 @@
     "credit": "Rhode Island Hurricane",
     "graphic": true
    }
+  },
+  {
+   "id": "ri-pol-1216-infante-green-payout",
+   "date": "2026-12-16",
+   "kind": "Education",
+   "headline": "Infante-Green leaves as education commissioner Jan. 4 with nearly $280,000 in compensation",
+   "body": [
+    "Education Commissioner Angélica Infante-Green will leave the post on Jan. 4, one day before Gov.-elect Helena Foulkes takes office, and will receive nearly $280,000 in compensation and keep her benefits for one year under a change to her contract, NBC 10 News reported Dec. 16. Deputy Commissioner Drew Echelson was named acting commissioner. Infante-Green has led the Rhode Island Department of Education since 2019.",
+    "“The most important thing for Rhode Islanders is that we have a leader of the Department of Education that can move the agenda forward,” Foulkes said, according to NBC 10. She did not directly answer whether the payout is a good use of taxpayer money and has not set terms for the next commissioner's contract. “Taxpayers should always be concerned when people get payouts from the government,” said John Marion, executive director of Common Cause Rhode Island."
+   ],
+   "sources": [
+    [
+     "NBC 10 News",
+     "https://turnto10.com/news/local/rhode-island-education-commissioners-decision-to-step-down-raises-taxpayer-concerns-dec-16-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-infante-green.svg",
+    "alt": "Graphic: Education commissioner leaves, Angélica Infante-Green, Jan. 4, 2027",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -686,6 +708,20 @@
    "next": "Foulkes said she will work on the budget in the next 30 days; she takes office Jan. 5, 2027",
    "sources": [
     "https://turnto10.com/politics/foulkes-responds-to-skepticism-for-lawmakers-over-housing-and-truck-toll-plans"
+   ]
+  },
+  {
+   "id": "ri-education-commissioner",
+   "title": "Education commissioner change",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "ri-pol-1216-infante-green-payout"
+   ],
+   "status": "open",
+   "watch": "Search for a permanent commissioner; contract terms; any board vote",
+   "next": "Infante-Green leaves Jan. 4, 2027; Drew Echelson acting commissioner",
+   "sources": [
+    "https://turnto10.com/news/local/rhode-island-education-commissioners-decision-to-step-down-raises-taxpayer-concerns-dec-16-2026"
    ]
   }
  ]
