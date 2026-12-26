@@ -1,7 +1,62 @@
 {
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1223-roberson-chief",
+   "date": "2026-12-23",
+   "kind": "Mayor-elect",
+   "follows": [
+    "ri-pol-1221-council-perez"
+   ],
+   "headline": "Mayor-elect Morales names Central Falls Chief Anthony Roberson to lead Providence police",
+   "body": [
+    "Providence Mayor-elect David Morales announced Dec. 23 at the Nonviolence Institute that Col. Anthony J. Roberson, the Central Falls police chief, will be the 39th chief of the Providence Police Department, Rhode Island Current and NBC 10 reported. Roberson, 49, worked for the Providence department for 19 years beginning in 2002 as a patrol officer, youth services detective and sergeant, and became Central Falls' chief in January 2021. He succeeds Col. Oscar L. Perez Jr., whose retirement after 32 years takes effect Jan. 4. Morales's transition director, June Rose, told Rhode Island Current that Roberson will be paid Perez's salary of $244,725.59.",
+    "“Providence gave me my beginning,” Roberson said, according to Rhode Island Current. “Today, I have the privilege of giving back.” He said he would begin by listening to officers and staff, and Morales and Roberson named public safety plans for Kennedy Plaza and Cranston Street as goals for the first 100 days. Central Falls Mayor Maria Rivera, who is leaving to join Gov.-elect Helena Foulkes's administration, said in a statement, “While this is certainly a bittersweet day for Central Falls, I couldn't be prouder of Colonel Anthony Roberson.” NBC 10 reported that Morales will swear in Roberson in the new year."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current",
+     "https://www.newsfromthestates.com/article/mayor-elect-morales-names-central-falls-police-chief-roberson-lead-providence-department"
+    ],
+    [
+     "NBC 10",
+     "https://turnto10.com/news/local/mayor-elect-morales-officially-names-anthony-roberson-the-next-providence-police-chief-dec-23-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-roberson-chief.svg",
+    "alt": "Graphic: Morales names Roberson police chief, Providence Police Department, Dec. 23, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1222-doj-opc-suit",
+   "date": "2026-12-22",
+   "kind": "Federal action",
+   "headline": "Justice Department sues to close Providence's state-licensed overdose prevention center",
+   "body": [
+    "The U.S. Justice Department filed suit in federal court Dec. 21 asking a judge to shut down the overdose prevention center that the nonprofit Project Weber/RENEW runs at 45 Willard Ave. in Providence, NBC 10 and Ocean State Media reported. The complaint alleges that the center violates the federal Controlled Substances Act by allowing people to use drugs they bring with them under staff supervision. Rhode Island became the first state to authorize supervised drug-use sites in 2021, and the state has committed at least $5.5 million in opioid settlement funds to the center this year, Ocean State Media reported, citing state financial records.",
+    "“Under the Controlled Substances Act, Congress rationally prohibited maintaining any place for the purpose of facilitating drug use,” Associate Attorney General Stanley E. Woodward Jr. said in a statement. “Rhode Island cannot second guess that rational congressional judgment to promote its own agenda of open illicit drug use.” A Project Weber/RENEW spokesperson told NBC 10, “We will vigorously defend in court this important public health program,” and said the center “has saved many lives during the nearly two years it has operated.” The reports gave no hearing date."
+   ],
+   "sources": [
+    [
+     "NBC 10",
+     "https://turnto10.com/news/local/doj-alleges-providence-overdose-prevention-center-violated-controlled-substances-act-project-weber-renew-investigators-december-21-2026"
+    ],
+    [
+     "Ocean State Media via NHPR",
+     "https://nhpr.org/2026-12-22/trump-administration-seeks-to-shut-down-rhode-islands-overdose-prevention-center"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-doj-opc-suit.svg",
+    "alt": "Graphic: U.S. sues to close overdose center, federal court, Providence, Dec. 21, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1221-block-hawkins-webber",
    "date": "2026-12-21",
@@ -722,6 +777,21 @@
    "next": "Infante-Green leaves Jan. 4, 2027; Drew Echelson acting commissioner",
    "sources": [
     "https://turnto10.com/news/local/rhode-island-education-commissioners-decision-to-step-down-raises-taxpayer-concerns-dec-16-2026"
+   ]
+  },
+  {
+   "id": "ri-doj-opc-suit",
+   "title": "Justice Department suit against the Providence overdose prevention center",
+   "opened": "2026-12-22",
+   "storyIds": [
+    "ri-pol-1222-doj-opc-suit"
+   ],
+   "status": "open",
+   "watch": "Court filings, injunction request, responses from the state, the attorney general and Project Weber/RENEW, hearing dates",
+   "next": "No hearing date reported as of Dec. 26, 2026",
+   "sources": [
+    "https://turnto10.com/news/local/doj-alleges-providence-overdose-prevention-center-violated-controlled-substances-act-project-weber-renew-investigators-december-21-2026",
+    "https://nhpr.org/2026-12-22/trump-administration-seeks-to-shut-down-rhode-islands-overdose-prevention-center"
    ]
   }
  ]
