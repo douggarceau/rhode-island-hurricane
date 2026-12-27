@@ -1,16 +1,6 @@
 {
- "asof": "2026-12-26T07:30:00-05:00",
+ "asof": "2026-12-27T07:30:00-05:00",
  "items": [
-  {
-   "h": "First trailer for The Hunt for Gollum arrives a year before release",
-   "sum": "Andy Serkis directs and returns as Gollum, with Jamie Dornan as a young Aragorn, in Warner Bros.' Lord of the Rings film due December 17, 2027.",
-   "outlet": "Rhode Island Hurricane",
-   "url": "?story=nat-hunt-for-gollum-first-trailer-dornan-serkis-2026-12-22",
-   "story": "nat-hunt-for-gollum-first-trailer-dornan-serkis-2026-12-22",
-   "town": "National",
-   "date": "2026-12-22",
-   "rank": 3
-  },
   {
    "h": "Final Weeks to Vote in the 2026 BroadwayWorld Rhode Island Awards",
    "sum": "Voting runs through Dec. 31 for the 2026 Rhode Island theater awards.",
@@ -49,6 +39,15 @@
    "town": "National",
    "date": "2026-12-26",
    "rank": 3
+  },
+  {
+   "h": "Bob Dilworth's Between Land and Water opens at URI in January",
+   "sum": "The Howard and Mary Frank Main Gallery in Kingston shows the exhibition from January 19 to March 25, 2027, with a reception on February 2.",
+   "outlet": "University of Rhode Island",
+   "url": "https://web.uri.edu/art/bob-dilworth-between-land-and-water/",
+   "town": "Kingston",
+   "date": "2026-12-22",
+   "rank": 5
   }
  ]
 }
