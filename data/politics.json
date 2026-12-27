@@ -1,7 +1,38 @@
 {
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1224-right-on-red-next-council",
+   "date": "2026-12-24",
+   "kind": "City Council",
+   "council": true,
+   "follows": [
+    "ri-pol-1223-right-on-red-veto",
+    "ri-pol-1203-council-alpr-ban"
+   ],
+   "headline": "Providence council leaves Smiley's right-on-red veto to the incoming council",
+   "body": [
+    "Providence City Council President Rachel Miller said Dec. 24 that the current council will not take up Mayor Brett Smiley's veto of the ordinance banning right turns on red. “With the current Council term coming to a close, consideration of the Mayor's veto will be left to the incoming Council,” Miller said in a statement released by the council. She defended the ordinance, saying “the resulting legislation reflects a thoughtful approach to improving pedestrian safety downtown, and we stand by it.”",
+    "The Boston Globe reported Dec. 23 that Miller would not call councilors back before the end of the year to attempt an override, and that the next council could consider one. The ordinance would have barred right turns on red downtown starting March 1, 2027, with a citywide ban by 2028 if the council later passed a resolution. Smiley wrote in his veto letter that a blanket citywide prohibition “is not a recognized best practice.” The new council and Mayor-elect David Morales take office Jan. 4."
+   ],
+   "sources": [
+    [
+     "Providence City Council",
+     "https://council.providenceri.gov/2026/12/24/council-president-miller-issues-statement-following-mayors-veto-of-no-right-on-red/"
+    ],
+    [
+     "The Boston Globe",
+     "https://www.bostonglobe.com/2026/12/23/metro/ri-providence-mayor-vetoes-right-turns-on-red/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-right-on-red-next-council.svg",
+    "alt": "Graphic: Veto left to the next council, Council President Rachel Miller, statement Dec. 24, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1223-roberson-chief",
    "date": "2026-12-23",
@@ -625,15 +656,17 @@
    "storyIds": [
     "ri-pol-1203-council-alpr-ban",
     "ri-pol-1217-alpr-ban-law",
-    "ri-pol-1223-right-on-red-veto"
+    "ri-pol-1223-right-on-red-veto",
+    "ri-pol-1224-right-on-red-next-council"
    ],
    "status": "open",
    "watch": "Council override vote; Mayor-elect Morales's position; a targeted alternative",
-   "next": "Smiley vetoed the ordinance Dec. 23, 2026. Watch for a council override vote before or after the January change of mayors.",
+   "next": "Smiley vetoed the ordinance Dec. 23, 2026. Council President Miller said Dec. 24 the veto is left to the incoming council, which takes office Jan. 4, 2027. Watch for an override vote and Mayor-elect Morales's position.",
    "sources": [
     "https://council.providenceri.gov/2026/12/03/providence-city-council-bans-alprs-looks-ahead-to-2027/",
     "https://council.providenceri.gov/2026/12/17/automated-license-plate-reader-ban-to-become-law-as-city-council-overrides-mayors-veto/",
-    "https://turnto10.com/news/local/providence-mayor-brett-smiley-vetoes-ordinance-banning-right-turns-on-red-city-council-downtown-city-wide-rhode-island-december-23-2026"
+    "https://turnto10.com/news/local/providence-mayor-brett-smiley-vetoes-ordinance-banning-right-turns-on-red-city-council-downtown-city-wide-rhode-island-december-23-2026",
+    "https://council.providenceri.gov/2026/12/24/council-president-miller-issues-statement-following-mayors-veto-of-no-right-on-red/"
    ]
   },
   {
