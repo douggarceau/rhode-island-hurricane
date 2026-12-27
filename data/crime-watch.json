@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-27",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1224-pawtucket-stabbing",
+   "date": "2026-12-24",
+   "kind": "Assault",
+   "area": "Pawtucket",
+   "dept": "POLICE",
+   "headline": "Pawtucket police investigate early-morning stabbing near Smithfield Avenue",
+   "body": [
+    "Pawtucket police are investigating a stabbing that sent a person to a hospital early Thursday, Dec. 24, NBC 10 News reported. Police said they received a report at about 4 a.m. of a person who had been stabbed and was at a local hospital, and investigators said the stabbing happened in the area of 602 Smithfield Avenue.",
+    "The person’s injuries were not life-threatening, according to the report. No arrest had been reported, and police have not described a suspect. The investigation is continuing."
+   ],
+   "sources": [
+    [
+     "NBC 10 News, Dec. 24, 2026",
+     "https://turnto10.com/news/local/investigation-underway-after-person-stabbed-in-pawtucket-police-hospital-report-stabbing-injury-december-24-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the word POLICE",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1223-governor-st-robbery",
    "date": "2026-12-23",
@@ -602,6 +626,26 @@
     "https://www.yahoo.com/news/us/articles/murder-charge-reduced-suspect-deadly-234419592.html"
    ],
    "match": "laroche"
+  },
+  {
+   "id": "ri-pawtucket-smithfield-stabbing",
+   "title": "Stabbing near 602 Smithfield Avenue, Pawtucket (Dec. 24)",
+   "area": "Pawtucket",
+   "opened": "2026-12-27",
+   "storyIds": [
+    "ri-1224-pawtucket-stabbing"
+   ],
+   "status": "open: no arrest reported",
+   "watch": [
+    "arrest",
+    "charges",
+    "Pawtucket police statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/investigation-underway-after-person-stabbed-in-pawtucket-police-hospital-report-stabbing-injury-december-24-2026"
+   ],
+   "match": "smithfield av"
   }
  ]
 }
