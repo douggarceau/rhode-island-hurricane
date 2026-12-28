@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1228-cranston-sexual-assault-arrest",
+   "date": "2026-12-28",
+   "kind": "Arrest",
+   "area": "Cranston",
+   "dept": "POLICE",
+   "headline": "Cranston man charged with first-degree sexual assault of two young women; police say he gave them alcohol",
+   "body": [
+    "Cranston police arrested a 43-year-old man on Tuesday, Dec. 22, in an investigation into alleged sexual assaults of two women, NBC 10 News reported on Monday, Dec. 28. Police allege that Brian McBride gave alcohol to the women, ages 18 and 19, and assaulted them while they were incapacitated. He is charged with two counts of first-degree sexual assault and two counts of procuring alcohol for a person under 21.",
+    "Police described McBride as a Level 2 registered sex offender with a 2015 sexual assault conviction, and said he previously worked as a teacher and guidance counselor, according to the report. The department’s Special Victims Unit is handling the case and asked anyone who may have had a similar experience involving McBride to call 401-942-2211. No court date was reported. McBride is presumed innocent."
+   ],
+   "sources": [
+    [
+     "NBC 10 News, Dec. 28, 2026",
+     "https://turnto10.com/news/local/cranston-man-arrested-on-first-degree-sexual-assault-charges-allegations-alcohol-drunk-two-victims-prior-conviction-december-28-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the word POLICE",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1224-pawtucket-stabbing",
    "date": "2026-12-24",
@@ -646,6 +670,25 @@
     "https://turnto10.com/news/local/investigation-underway-after-person-stabbed-in-pawtucket-police-hospital-report-stabbing-injury-december-24-2026"
    ],
    "match": "smithfield av"
+  },
+  {
+   "id": "ri-cranston-sexual-assault",
+   "title": "Cranston man charged with first-degree sexual assault of two women (Dec. 22 arrest)",
+   "area": "Cranston",
+   "opened": "2026-12-28",
+   "storyIds": [
+    "ri-1228-cranston-sexual-assault-arrest"
+   ],
+   "status": "open: charged; no court date reported",
+   "watch": [
+    "arraignment",
+    "bail ruling",
+    "Cranston police and Attorney General statements"
+   ],
+   "next": "Court date not reported",
+   "sources": [
+    "https://turnto10.com/news/local/cranston-man-arrested-on-first-degree-sexual-assault-charges-allegations-alcohol-drunk-two-victims-prior-conviction-december-28-2026"
+   ]
   }
  ]
 }
