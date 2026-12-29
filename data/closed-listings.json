@@ -7513,6 +7513,55 @@
      "https://apply.workable.com/pavago/j/322FA0FCB5/"
     ]
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Anthropic",
+    "Commercial Legal Specialist, Technical AI Implementation",
+    "3",
+    "Applied AI / customer solutions",
+    "San Francisco, CA | New York City, NY",
+    3,
+    "On-site",
+    "Role posting",
+    "$170,000—$220,000 USD",
+    "At least 5 years of relevant experience in legal operations, legal technology, or technical roles supporting legal teams",
+    "",
+    "2026-09-22T20:23:09-04:00",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5432000008",
+    "",
+    "Not published"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "file": "remotejobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "Muck Rack",
+    "Outbound Sales Development Representative, Strategic Accounts",
+    4,
+    "1+ year experience stated",
+    "Sales & business development",
+    "Remote (United States)",
+    "US or Americas mentioned",
+    0,
+    "Not confirmed; do not assume US remote includes Rhode Island",
+    "",
+    "USD 29.25 per hour base; USD 80,840+ stated OTE",
+    "Remote with occasional travel stated; see employer details.; Sales incentives / OTE mentioned; do not treat OTE as guaranteed base pay",
+    "https://job-boards.greenhouse.io/muckrack/jobs/8927625002",
+    0,
+    "Not published / not normalized",
+    [
+     "https://job-boards.greenhouse.io/muckrack/jobs/8927625002"
+    ]
+   ]
   }
  ]
 }
