@@ -1,15 +1,6 @@
 {
- "asof": "2026-12-28T07:30:00-05:00",
+ "asof": "2026-12-29T07:30:00-05:00",
  "items": [
-  {
-   "h": "Final Weeks to Vote in the 2026 BroadwayWorld Rhode Island Awards",
-   "sum": "Voting runs through Dec. 31 for the 2026 Rhode Island theater awards.",
-   "outlet": "BroadwayWorld",
-   "url": "https://www.broadwayworld.com/rhode-island/article/Final-Weeks-To-Vote-For-The-2026-BroadwayWorld-Rhode-Island-Awards-ANASTASIA-Leads-Best-Musical-20261221",
-   "town": "Statewide",
-   "date": "2026-12-21",
-   "rank": 6
-  },
   {
    "h": "Robert Eggers' Werwulf opens in theaters on Christmas Day",
    "sum": "The Nosferatu director returns with a werewolf film starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, with 35mm prints in select cities.",
@@ -48,6 +39,42 @@
    "town": "National",
    "date": "2026-12-27",
    "rank": 3
+  },
+  {
+   "h": "Providence New Year’s Eve Celebration Set for District Park",
+   "sum": "The free all-ages event on December 31 runs from 5 to 9 PM, with a WaterFire procession, main-stage performances and fireworks.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/providence-new-years-eve-celebration/113187/",
+   "town": "Providence",
+   "date": "2026-12-29",
+   "rank": 4
+  },
+  {
+   "h": "Ship Wrek Plays Medici on January 28",
+   "sum": "The Providence show starts at 9 PM, with tickets from $25 and an 18-plus entry age.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/myplots-%26-peatt-entertainment-present%3a-ship-wrek/113191/",
+   "town": "Providence",
+   "date": "2026-12-29",
+   "rank": 4
+  },
+  {
+   "h": "Boys Go To Jupiter Books Alchemy for January 29",
+   "sum": "The Providence show is listed for 9 PM on January 29, 2027, at Alchemy on Chestnut Street.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/boys-go-to-jupiter/113132/",
+   "town": "Providence",
+   "date": "2026-12-29",
+   "rank": 6
+  },
+  {
+   "h": "Shelby Head’s Exhibition Returns to AS220 in January",
+   "sum": "What Is This? Between Fracture and Wonder reopens January 9 to 23, 2027, in the Aborn Gallery at no charge.",
+   "outlet": "Visit Rhode Island",
+   "url": "https://www.visitrhodeisland.com/event/what-is-this%3f-between-fracture-and-wonder/112875/",
+   "town": "Providence",
+   "date": "2026-12-29",
+   "rank": 8
   }
  ]
 }
