@@ -1,7 +1,41 @@
 {
- "asof": "2026-12-27",
+ "asof": "2026-12-29",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1229-new-laws-jan1",
+   "date": "2026-12-29",
+   "kind": "State",
+   "headline": "Rhode Island minimum wage rises to $17 and payday lending ends on Jan. 1",
+   "body": [
+    "Two state laws passed by the General Assembly in 2025 take effect Jan. 1, 2027. The minimum wage rises from $16 to $17 an hour, the second step of a law sponsored by Rep. David A. Bennett of Warwick and Sen. John Burke of West Warwick and signed by Gov. Dan McKee on Aug. 4, 2025 (2025-H 5029A, 2025-S 0125A). The General Assembly's press bureau said at the signing that about 50,000 Rhode Islanders earned the minimum wage. “Hard work should be met with fair pay,” McKee said then.",
+    "The same day, a law sponsored by Rep. Karen Alzate of Pawtucket and Central Falls and Sen. Ana B. Quezada of Providence (2025-H 5042A, 2025-S 0229A) repeals the exception that allowed payday lenders to charge effective annual rates of 260 percent. State law already caps small loans of $300 or less at 36 percent a year, the press bureau said. “It's time for our state to close this loophole once and for all,” Alzate said when the bill was signed in July 2025. Patch reported Dec. 18 that Rhode Island is among 16 states raising minimum wages on Jan. 1."
+   ],
+   "sources": [
+    [
+     "Office of the Governor",
+     "https://governor.ri.gov/press-releases/governor-mckee-signs-legislation-raising-rhode-island-minimum-wage"
+    ],
+    [
+     "Rhode Island General Assembly",
+     "https://www.rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=375870"
+    ],
+    [
+     "Rhode Island General Assembly",
+     "https://www.rilegislature.gov/pressrelease/Lists/PressReleases/DispForm.aspx?ID=375803"
+    ],
+    [
+     "Patch",
+     "https://patch.com/rhode-island/across-ri/minimum-wage-2027-whats-changing-jan-1-rhode-island"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-new-laws-2027.svg",
+    "alt": "Graphic: $17 minimum wage and the end of payday lending, state laws effective Jan. 1, 2027",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1224-right-on-red-next-council",
    "date": "2026-12-24",
