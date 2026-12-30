@@ -7562,6 +7562,52 @@
      "https://job-boards.greenhouse.io/muckrack/jobs/8927625002"
     ]
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Lever: posting removed",
+   "item": [
+    "Welo Global / Welo Data",
+    "Swedish Content Specialist",
+    "U",
+    "AI software / engineering",
+    "United States",
+    2,
+    "Remote",
+    "Role posting",
+    "$23",
+    "Employer seniority not established; do not label entry-level",
+    "",
+    "2026-10-06T14:10:12.427000+00:00",
+    "https://jobs.lever.co/weloglobal/be895f15-0968-4889-a18e-331e62b77c40/apply",
+    "",
+    "Full Time"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "Greenhouse: posting removed",
+   "item": [
+    "SambaNova",
+    "Design Verification Engineer, New Grad",
+    "1",
+    "AI software / engineering",
+    "San Jose, California, United States",
+    3,
+    "Not published",
+    "Role posting",
+    "$120,000—$150,000 USD",
+    "Early-career designation in employer title",
+    "",
+    "2026-10-27T17:58:56-04:00",
+    "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004",
+    "",
+    "Not published"
+   ]
   }
  ]
 }
