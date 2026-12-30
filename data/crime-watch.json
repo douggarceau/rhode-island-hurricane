@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-28",
+ "asof": "2026-12-30",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1230-coventry-apartment-gunfire",
+   "date": "2026-12-30",
+   "kind": "Arrest",
+   "area": "Coventry",
+   "dept": "POLICE",
+   "headline": "Cranston man, 24, charged after allegedly firing a handgun at a woman inside a Coventry apartment; bystanders disarmed him",
+   "body": [
+    "Coventry police arrested a 24-year-old Cranston man on Tuesday, Dec. 29, after he allegedly fired a handgun at his former girlfriend during an argument inside an apartment on Murray Street, NBC 10 News reported on Wednesday, Dec. 30. According to police, bystanders physically disarmed the man and took apart the weapon, a .45-caliber Glock. No injuries were reported. Police said young children were inside the apartment at the time.",
+    "Police identified the man as Julian Schultz. He is charged with carrying a weapon while intoxicated, firing in a compact area, domestic assault with a dangerous weapon and child endangerment, according to the report, and was held pending arraignment. No court date or bail amount was reported. Schultz is presumed innocent."
+   ],
+   "sources": [
+    [
+     "NBC 10 News, Dec. 30, 2026",
+     "https://turnto10.com/news/local/bystanders-disarm-cranston-man-after-he-allegedly-shoots-gun-inside-coventry-apartment-witnesses-murray-street-apartment-dec-30-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the word POLICE",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1228-cranston-sexual-assault-arrest",
    "date": "2026-12-28",
@@ -688,6 +712,25 @@
    "next": "Court date not reported",
    "sources": [
     "https://turnto10.com/news/local/cranston-man-arrested-on-first-degree-sexual-assault-charges-allegations-alcohol-drunk-two-victims-prior-conviction-december-28-2026"
+   ]
+  },
+  {
+   "id": "ri-coventry-apartment-gunfire",
+   "title": "Gunfire inside a Murray Street apartment, Coventry (Dec. 29)",
+   "area": "Coventry",
+   "opened": "2026-12-30",
+   "storyIds": [
+    "ri-1230-coventry-apartment-gunfire"
+   ],
+   "status": "open: charged; held pending arraignment",
+   "watch": [
+    "arraignment",
+    "bail ruling",
+    "Coventry police statements"
+   ],
+   "next": "Arraignment (date not reported)",
+   "sources": [
+    "https://turnto10.com/news/local/bystanders-disarm-cranston-man-after-he-allegedly-shoots-gun-inside-coventry-apartment-witnesses-murray-street-apartment-dec-30-2026"
    ]
   }
  ]
