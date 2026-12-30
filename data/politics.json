@@ -1,7 +1,58 @@
 {
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-1230-pardons-advance",
+   "date": "2026-12-30",
+   "kind": "General Assembly",
+   "follows": [
+    "ri-pol-1218-senate-ig-pardons"
+   ],
+   "headline": "Senate Judiciary Committee advances McKee's two pardons to the full Senate",
+   "body": [
+    "The Senate Committee on Judiciary voted Dec. 29 to send Gov. Dan McKee's pardons of Chansareth Hong and Thorng Chann to the full Senate after a two-hour hearing before a standing-room-only crowd at the State House, Rhode Island Current reported Dec. 30. The two Providence men, Cambodian refugees who face deportation, pleaded no contest to charges from the late 1990s. Senators Gordon Rogers of Foster, Todd Patalano of Cranston, Jessica de la Cruz of North Smithfield and Thomas Paolino of Lincoln voted against advancing the pardons, the outlet reported; it did not give a vote count. The full Senate is scheduled to take up the pardons and McKee's nomination of David T. Harper as the state's first inspector general in a special session at 3 p.m. on Jan. 4.",
+    "Committee Chairman Matt LaMountain, a Warwick Democrat, said the governor's office had not reviewed at least two police reports from the 1990s involving the men. “It's clear they did not review all the police reports or have access to all the police reports for these two applicants,” LaMountain said, according to the outlet, which reported that he still said the governor made the right call. The Police Chiefs Association wrote in opposition, and no one from the governor's office attended the hearing. “We want to make sure that if we're going to make a vote here, and something's going to change, it's going to matter,” Patalano said. Senate leaders said they are open to new rules for reviewing pardons."
+   ],
+   "sources": [
+    [
+     "Rhode Island Current",
+     "https://rhodeislandcurrent.com/2026/12/30/ri-refugee-pardons-move-forward-as-a-look-back-at-decades-old-charges-raises-questions/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-pardons-advance.svg",
+    "alt": "Graphic: Senate panel advances pardons, full Senate votes Jan. 4, Judiciary hearing Dec. 29, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
+  {
+   "id": "ri-pol-1229-morales-inauguration",
+   "date": "2026-12-29",
+   "kind": "Mayor",
+   "headline": "Mayor-elect Morales sets a public swearing-in on the City Hall steps for Jan. 4",
+   "body": [
+    "Providence Mayor-elect David Morales will take a private oath of office at midnight as Jan. 4 begins and give his inaugural address at a public ceremonial swearing-in at 2 p.m. that day on the steps of City Hall, 25 Dorrance St., his transition team announced, according to RINewsToday and The Boston Globe. Morales, a state representative, defeated Mayor Brett Smiley in the September Democratic primary and becomes the city's 40th mayor. The transition team said the midnight oath is meant to ensure “continuity in the Mayor's Office as his term begins.”",
+    "After the ceremony, a Community Meal for All is planned for about 3 p.m. at Mathewson Street Church, 134 Mathewson St. A celebration, “A Night for Neighbors,” follows Saturday, Jan. 9, from 7 to 11 p.m. at the WaterFire Arts Center, 475 Valley St., with dance and DJ performances, art activities and food from local restaurants. All three events are open to the public at no cost. “Mayor-Elect Morales ran a campaign full of hope, joy, and creativity,” said June Rose, executive director of the transition."
+   ],
+   "sources": [
+    [
+     "RINewsToday",
+     "https://rinewstoday.com/david-morales-invites-providence-residents-to-mayoral-inauguration-celebrations/"
+    ],
+    [
+     "The Boston Globe",
+     "https://www.bostonglobe.com/2026/12/29/metro/david-morales-inaugural-events-community-meal-providence-ri/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-morales-inauguration.svg",
+    "alt": "Graphic: Morales sets inauguration, City Hall steps, Jan. 4, 2 p.m., announced Dec. 29, 2026",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1229-new-laws-jan1",
    "date": "2026-12-29",
@@ -809,13 +860,15 @@
    "title": "Inspector general nomination and McKee pardons in the Senate",
    "opened": "2026-12-18",
    "storyIds": [
-    "ri-pol-1218-senate-ig-pardons"
+    "ri-pol-1218-senate-ig-pardons",
+    "ri-pol-1230-pardons-advance"
    ],
    "status": "open",
    "watch": "Judiciary Committee hearing and votes; Senate special session; confirmation of the inspector general; action on the two pardons",
-   "next": "Judiciary hearing Dec. 29, 2026, 3 p.m.; possible special session Jan. 4, 2027, 3 p.m.",
+   "next": "Judiciary Committee advanced both pardons Dec. 29, 2026 (no committee vote on Harper reported). Full Senate special session Jan. 4, 2027, 3 p.m., on the pardons and the inspector general nomination",
    "sources": [
-    "https://rhodeislandcurrent.com/2026/12/18/ri-senate-will-be-back-before-2027-session-begins-to-consider-pardons-ig-confirmation/"
+    "https://rhodeislandcurrent.com/2026/12/18/ri-senate-will-be-back-before-2027-session-begins-to-consider-pardons-ig-confirmation/",
+    "https://rhodeislandcurrent.com/2026/12/30/ri-refugee-pardons-move-forward-as-a-look-back-at-decades-old-charges-raises-questions/"
    ]
   },
   {
@@ -859,6 +912,22 @@
    "sources": [
     "https://turnto10.com/news/local/doj-alleges-providence-overdose-prevention-center-violated-controlled-substances-act-project-weber-renew-investigators-december-21-2026",
     "https://nhpr.org/2026-12-22/trump-administration-seeks-to-shut-down-rhode-islands-overdose-prevention-center"
+   ]
+  },
+  {
+   "id": "ri-morales-transition",
+   "title": "Morales takes office as Providence mayor",
+   "opened": "2026-12-29",
+   "storyIds": [
+    "ri-pol-1229-morales-inauguration",
+    "ri-pol-1223-roberson-chief"
+   ],
+   "status": "open",
+   "watch": "Swearing-in and inaugural address; first appointments and executive orders; early proposals to the City Council",
+   "next": "Public swearing-in Jan. 4, 2027, 2 p.m., Providence City Hall",
+   "sources": [
+    "https://rinewstoday.com/david-morales-invites-providence-residents-to-mayoral-inauguration-celebrations/",
+    "https://www.bostonglobe.com/2026/12/29/metro/david-morales-inaugural-events-community-meal-providence-ri/"
    ]
   }
  ]
