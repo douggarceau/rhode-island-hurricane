@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T08:00:00-05:00",
+ "asof": "2026-12-31T08:00:00-05:00",
  "items": [
   {
    "h": "Avengers: Doomsday passes $500 million as Christmas films open",
@@ -10,15 +10,6 @@
    "town": "National",
    "date": "2026-12-27",
    "rank": 3
-  },
-  {
-   "h": "Providence New Year’s Eve Celebration Set for District Park",
-   "sum": "The free all-ages event on December 31 runs from 5 to 9 PM, with a WaterFire procession, main-stage performances and fireworks.",
-   "outlet": "Visit Rhode Island",
-   "url": "https://www.visitrhodeisland.com/event/providence-new-years-eve-celebration/113187/",
-   "town": "Providence",
-   "date": "2026-12-29",
-   "rank": 4
   },
   {
    "h": "Ship Wrek Plays Medici on January 28",
@@ -56,6 +47,28 @@
    "town": "National",
    "date": "2026-12-29",
    "rank": 3
+  },
+  {
+   "h": "Providence Rings In 2027 With WaterFire and Illuminate PVD Fireworks",
+   "sum": "The Thursday celebration runs 5 to 9 PM at District Park, with the fireworks listed for 8:30 PM.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=providence-new-years-eve-2026-district-park-waterfire-fireworks",
+   "story": "providence-new-years-eve-2026-district-park-waterfire-fireworks",
+   "lead": true,
+   "box": true,
+   "town": "Providence",
+   "date": "2026-12-31",
+   "rank": 2
+  },
+  {
+   "h": "Rhode Island Today and Tonight: Providence and Newport New Year's Eve",
+   "sum": "Listed events for December 31, from the Providence celebration to Newport parties and light shows.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2026-12-31",
+   "story": "today-and-tonight-2026-12-31",
+   "town": "Statewide",
+   "date": "2026-12-31",
+   "rank": 1
   }
  ]
 }
