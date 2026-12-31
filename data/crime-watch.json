@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-1230-providence-fugitive-illinois-murder",
+   "date": "2026-12-30",
+   "kind": "Arrest",
+   "area": "Providence",
+   "dept": "POLICE",
+   "headline": "Man wanted in Illinois on first-degree murder charge arrested in Providence by federal and state task forces",
+   "body": [
+    "A man wanted in Illinois on charges of first-degree murder and attempted first-degree murder was arrested in Providence at 6 a.m. on Wednesday, Dec. 30, NBC 10 News reported, citing the U.S. Marshals Service for the District of Rhode Island. The arrest was made by the Rhode Island Violent Fugitive Task Force and the FBI’s Rhode Island Safe Streets Task Force, according to the report.",
+    "Police in Wheeling, Ill., say Ivan Mendez is wanted in an August shooting there that killed a man and wounded the man’s son, the station reported. Mendez will be charged by the Rhode Island State Police as a fugitive from justice, pending extradition to Illinois. No bail amount or court date was reported. Mendez is presumed innocent."
+   ],
+   "sources": [
+    [
+     "NBC 10 News, Dec. 30, 2026",
+     "https://turnto10.com/news/local/man-arrested-in-providence-in-connection-with-illinois-murder-december-30-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the word POLICE",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1230-coventry-apartment-gunfire",
    "date": "2026-12-30",
@@ -731,6 +755,25 @@
    "next": "Arraignment (date not reported)",
    "sources": [
     "https://turnto10.com/news/local/bystanders-disarm-cranston-man-after-he-allegedly-shoots-gun-inside-coventry-apartment-witnesses-murray-street-apartment-dec-30-2026"
+   ]
+  },
+  {
+   "id": "ri-providence-illinois-fugitive",
+   "title": "Providence arrest of a man wanted in an Illinois murder (Dec. 30)",
+   "area": "Providence",
+   "opened": "2026-12-31",
+   "storyIds": [
+    "ri-1230-providence-fugitive-illinois-murder"
+   ],
+   "status": "open: held as a fugitive from justice pending extradition",
+   "watch": [
+    "extradition hearing",
+    "return to Illinois",
+    "Illinois court dates"
+   ],
+   "next": "Fugitive hearing, Rhode Island court (date not reported)",
+   "sources": [
+    "https://turnto10.com/news/local/man-arrested-in-providence-in-connection-with-illinois-murder-december-30-2026"
    ]
   }
  ]
