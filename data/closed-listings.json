@@ -7848,6 +7848,49 @@
      "https://apply.workable.com/pavago/j/05CE1C4C83/"
     ]
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "file": "techjobs.json",
+   "section": "jobs",
+   "reason": "page returns 404",
+   "item": {
+    "rank": 7,
+    "employer": "Saab",
+    "title": "Associate IT Support Professional",
+    "location": "Bristol",
+    "experience": "No prior professional experience with bachelor's degree; associate degree + 1 year, or high school + 3 years",
+    "pay": "$59,000–$70,800/year",
+    "education": "See alternative education/experience routes above.",
+    "work": "Windows, Microsoft 365, devices, accounts and user support.",
+    "conditions": "On site; U.S. citizenship; clearance eligibility if required; on-call rotation and up to 10% overnight travel. Technical skills still required.",
+    "verification": "Employer job detail accessible; closing date December 31, 2026.",
+    "url": "https://www.saab.com/career/job-opportunities/associate-it-support-professional",
+    "status": "verified"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "file": "aijobs.json",
+   "section": "jobs",
+   "reason": "deadline 2026-12-31 passed",
+   "item": [
+    "Citizens",
+    "Product Owner, Everyday AI Productivity",
+    "2",
+    "AI product / program leadership",
+    "Johnston, RI, United States; Westwood, Massachusetts, United States",
+    0,
+    "Hybrid",
+    "Role posting",
+    "$110,000 – $147,000 per year",
+    "Employer specifies 3+ years owning enterprise technology products/platforms/programs",
+    "2026-12-31",
+    "2026-11-05",
+    "https://jobs.citizensbank.com/job/johnston/product-owner-everyday-ai-productivity/288/102893224400",
+    "",
+    "Full time"
+   ]
   }
  ]
 }

@@ -64,20 +64,6 @@
    "status": "lead"
   },
   {
-   "rank": 7,
-   "employer": "Saab",
-   "title": "Associate IT Support Professional",
-   "location": "Bristol",
-   "experience": "No prior professional experience with bachelor's degree; associate degree + 1 year, or high school + 3 years",
-   "pay": "$59,000–$70,800/year",
-   "education": "See alternative education/experience routes above.",
-   "work": "Windows, Microsoft 365, devices, accounts and user support.",
-   "conditions": "On site; U.S. citizenship; clearance eligibility if required; on-call rotation and up to 10% overnight travel. Technical skills still required.",
-   "verification": "Employer job detail accessible; closing date December 31, 2026.",
-   "url": "https://www.saab.com/career/job-opportunities/associate-it-support-professional",
-   "status": "verified"
-  },
-  {
    "rank": 8,
    "employer": "SAIC",
    "title": "Junior Configuration Analyst",
@@ -127,8 +113,8 @@
   }
  ],
  "listing_check": {
-  "date": "2026-12-31",
-  "removed": 0,
+  "date": "2027-01-01",
+  "removed": 1,
   "unverified": 1,
   "held": false
  }
