@@ -1,7 +1,37 @@
 {
- "asof": "2026-12-30",
+ "asof": "2027-01-01",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "ri-pol-0101-millionaire-surtax",
+   "date": "2027-01-01",
+   "kind": "State budget",
+   "headline": "Rhode Island's surtax on income over $1 million begins with the 2027 tax year",
+   "body": [
+    "A surtax on personal income over $1 million applies to Rhode Island tax years beginning on or after Jan. 1, 2027, according to the state Division of Taxation. The surtax is 1 percent on income above the threshold for 2027, 2 percent for 2028 and 3 percent for 2029 and later, on top of the existing top rate of 5.99 percent. The division's summary of 2026 legislative changes says the $1 million threshold “is indexed for inflation” and applies to all personal income tax filers, single and married filing jointly included. It was enacted in the fiscal 2027 budget, House Bill 7127 Substitute A, Article 6, which Gov. Dan McKee signed in June 2026.",
+    "Once fully in place, the surtax raises the effective rate on income above $1 million to 8.99 percent. EY Tax News reported that legislative estimates projected it could generate about $142 million a year when fully phased in. Rhode Island Current reported Dec. 30 that roughly 2,300 Rhode Islanders and 5,500 nonresident filers would pay the higher rate. Pass-through entities that elect to pay state income tax at the entity level may also elect to pay the surtax there on the same schedule, the Division of Taxation said."
+   ],
+   "sources": [
+    [
+     "R.I. Division of Taxation",
+     "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-07/2026_summary_of_legislative_changes.pdf"
+    ],
+    [
+     "EY Tax News",
+     "https://taxnews.ey.com/news/2026-1486-rhode-island-law-imposes-a-personal-income-tax-surtax-on-income-exceeding-1-million"
+    ],
+    [
+     "Rhode Island Current",
+     "https://www.newsfromthestates.com/node/444197"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-ri-millionaire-surtax.svg",
+    "alt": "Graphic: 1% surtax on income over $1 million, rising to 3% by 2029, statewide, tax year 2027",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-pol-1230-pardons-advance",
    "date": "2026-12-30",
