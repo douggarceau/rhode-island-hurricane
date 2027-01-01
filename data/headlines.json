@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-31T08:00:00-05:00",
+ "asof": "2027-01-01T08:00:00-05:00",
  "items": [
   {
    "h": "Ship Wrek Plays Medici on January 28",
@@ -59,6 +59,16 @@
    "town": "National",
    "date": "2026-12-31",
    "rank": 3
+  },
+  {
+   "h": "Live music and holiday lights across Rhode Island on New Year's Day",
+   "sum": "Newport, Jamestown, North Kingstown, Pawtucket, Bristol and Providence list listings for Jan. 1.",
+   "outlet": "Rhode Island Hurricane",
+   "url": "?story=today-and-tonight-2027-01-01",
+   "story": "today-and-tonight-2027-01-01",
+   "town": "Statewide",
+   "date": "2027-01-01",
+   "rank": 1
   }
  ]
 }
