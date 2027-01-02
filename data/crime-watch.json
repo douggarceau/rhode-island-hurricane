@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-31",
+ "asof": "2027-01-02",
  "dept": "POLICE",
  "stories": [
+  {
+   "id": "ri-0101-newport-heights-stabbing",
+   "date": "2027-01-01",
+   "kind": "Assault",
+   "area": "Newport",
+   "dept": "POLICE",
+   "headline": "Man stabbed twice in Newport Heights early on New Year’s Day; Newport police investigating",
+   "body": [
+    "A man was stabbed twice in the Newport Heights area of Newport between 3 and 4 a.m. on Friday, Jan. 1, the Newport Police Department said in a news release issued on Saturday, Jan. 2, Newport Buzz reported. Friends took him to Newport Hospital, and he was then transferred to Rhode Island Hospital in Providence for surgery, according to the report. Police said his condition was not known.",
+    "A family member reported the stabbing in person at the Newport police station lobby at about 8:24 a.m., several hours after it happened, police said. No arrest had been announced, and police had not released a description of a suspect or a possible motive. Anyone with information is asked to call Newport police at (401) 847-1306; anonymous tips can be left at (401) 846-2606."
+   ],
+   "sources": [
+    [
+     "Newport Buzz, Jan. 2, 2027",
+     "https://thenewportbuzz.com/newport-heights-stabbing-new-years-day-2027/82449"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the word POLICE",
+    "credit": "Rhode Island Hurricane",
+    "graphic": true
+   }
+  },
   {
    "id": "ri-1230-providence-fugitive-illinois-murder",
    "date": "2026-12-30",
@@ -774,6 +798,25 @@
    "next": "Fugitive hearing, Rhode Island court (date not reported)",
    "sources": [
     "https://turnto10.com/news/local/man-arrested-in-providence-in-connection-with-illinois-murder-december-30-2026"
+   ]
+  },
+  {
+   "id": "ri-newport-heights-stabbing",
+   "title": "Stabbing in the Newport Heights area, Newport (Jan. 1)",
+   "area": "Newport",
+   "opened": "2027-01-02",
+   "storyIds": [
+    "ri-0101-newport-heights-stabbing"
+   ],
+   "status": "open: no arrest announced",
+   "watch": [
+    "arrest",
+    "charges",
+    "Newport police statements"
+   ],
+   "next": "Arrest and charges",
+   "sources": [
+    "https://thenewportbuzz.com/newport-heights-stabbing-new-years-day-2027/82449"
    ]
   }
  ]
